@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { cpus, platform, arch } from 'node:os';
 import { Client, type Room } from '@colyseus/sdk';
-import { distance, type Ack, type CombatView, type WorldView } from '@kanamah/protocol';
+import { HEART_POSITION, RULES, SURVIVAL, distance, type Ack, type CombatView, type WorldView } from '@kanamah/protocol';
 
 const endpoint=process.env.LOAD_URL??'http://127.0.0.1:2567';
-const duration=Number(process.env.LOAD_SECONDS??60)*1000;
+const duration=Number(process.env.LOAD_SECONDS??(SURVIVAL.preparationMs/1000+90))*1000;
 const count=Number(process.env.LOAD_CLIENTS??64);
 const client=new Client(endpoint);
 type Bot={room:Room;state:any;combat:CombatView|null;lastAction:string;sent:number;acks:number};
@@ -57,11 +57,11 @@ try{
       peakCombats=Math.max(peakCombats,Object.keys(world.fights).length);
       for(const f of Object.values(world.fights)){peakCombatPlayers=Math.max(peakCombatPlayers,f.count);if(f.count>6)failures.push('Combat au-delà de 6 joueurs.');}
       if(!me||me.context!=='world')continue;
-      const fight=Object.values(world.fights).find(f=>f.count<6&&f.phase==='planning'&&distance(me,f)<=3);
+      const fight=Object.values(world.fights).find(f=>f.count<RULES.maxCombatPlayers&&f.phase==='planning'&&distance(me,f)<=RULES.joinRadius);
       if(fight){send(bot,{type:'join',combatId:fight.id});continue;}
       const monster=Object.values(world.monsters).sort((a,b)=>distance(a,me)-distance(b,me))[0];
       if(monster)send(bot,{type:'move',x:monster.x,y:monster.y});
-      else if(world.heartHp<450&&distance(me,{x:24,y:16})<=5)send(bot,{type:'repair'});
+      else if(world.heartHp<world.heartMaxHp-50&&distance(me,HEART_POSITION)<=RULES.repairRadius)send(bot,{type:'repair'});
     }
   },600);
   // One deliberate network loss exercises the SDK's automatic recovery after room uptime > 5s.
@@ -73,7 +73,7 @@ try{
     room:first.room.roomId,rejected65th:rejectedExtra,commands,combatActions:actions,acks:latencies.length,
     rejectedCommands:rejections,rejectionReasons,snapshots:states,peakCombats,peakCombatPlayers,reconnects,
     ackMs:{p50:percentile(.5),p95:percentile(.95),max:sorted.at(-1)},
-    finalPhase:world.phase,wave:world.wave,heartHp:world.heartHp,failures,
+    finalPhase:world.phase,survivalPhase:world.survivalPhase,invasionNumber:world.invasionNumber,heartHp:world.heartHp,failures,
     everyClientSentCommands:bots.every(b=>b.sent>3),elapsedMs:Date.now()-start,
     machine:{os:platform(),arch:arch(),cpu:cpus()[0]?.model,logicalCpus:cpus().length},
     note:'Générateur et serveur sur le même ordinateur, processus séparés. Le rendu navigateur est vérifié séparément.'};

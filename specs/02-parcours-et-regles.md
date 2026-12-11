@@ -24,7 +24,7 @@ Si un participant ne termine pas le chargement dans le délai prévu, le lanceme
 
 La carte est en 2D vue du dessus, sur une grille, avec les assets fournis dans `/Graphics`. Chaque joueur contrôle un personnage. La progression et l'acquisition de compétences sont prévues pour une version ultérieure et sont hors V1.
 
-Hors combat, les personnages se déplacent librement. Lorsqu'un joueur entre en combat contre un monstre, son personnage et le monstre disparaissent de la carte et sont remplacés par une **épée représentant cet affrontement**. Les autres joueurs continuent leur activité sur la carte et peuvent être engagés dans d'autres combats.
+Hors combat, les personnages se déplacent en continu dans toutes les directions. Ils marchent en diagonale en combinant deux touches et rejoignent le point précis visé par un clic sur le terrain ou la mini-carte. Les monstres avancent eux aussi en continu. Lorsqu'un joueur intercepte un monstre, les deux disparaissent de la carte et une **épée** marque leur position. Les autres joueurs continuent leur activité sur la carte.
 
 Chaque combat possède son propre chronomètre. Les participants préparent leurs actions dans le temps imparti, puis une phase commune résout les actions. Aucun tour global ne bloque les personnages hors combat ni ne synchronise tous les affrontements.
 
@@ -44,7 +44,7 @@ Proposition : la place d'un participant temporairement déconnecté compte toujo
 
 Les détails suivants restent ouverts :
 
-- Distance de renfort : nombre de cases, distance retenue et éventuelle nécessité d'un chemin praticable.
+- Distance de renfort : le rayon d'essai est de 96 pixels. La nécessité d'un chemin praticable reste à préciser.
 - Moment d'entrée : pendant la préparation en cours ou seulement au prochain tour.
 - Existence éventuelle d'une phase réservée aux renforts et autorisation d'entrer à tout moment de la rencontre.
 - Affichage à l'arrivée, consentement éventuel et possibilité de fuite.
@@ -96,17 +96,23 @@ Les animations illustrent les résultats serveur et doivent pouvoir être rattra
 
 Proposition pour tester les combats : fournir un ensemble fixe d'actions et de compétences dès le début, sans expérience, niveau, récompense de progression ni déblocage. Les actions exactes, leurs coûts et leurs effets restent à choisir. Les futurs systèmes de progression ne bloquent pas le développement de la V1.
 
-## Heart of the City, hordes et fin de partie
+## Heart of the City, invasions et fin de partie
 
-**Confirmé :** le prototype représente la colonie par un bâtiment avec des points de vie, appelé **Heart of the City**. À terme, la colonie principale comprendra quelques bâtiments et PNJ ; construction et améliorations viendront plus tard.
+Le **Heart of the City** est le bâtiment central dont les points de vie déterminent la survie de la colonie. Les défenseurs commencent et réapparaissent sur la place au sud du cœur.
 
-L'objectif collectif de survie et l'arrivée progressive de hordes sont confirmés. Un stock de réparation, la possibilité de réparer, les points de vie initiaux et cinq vagues restent des propositions. Proposition de défaite : destruction du bâtiment commun.
+La place accueille la forge, le comptoir, la Milice et le coffre commun. Des tronçons de muraille bordent les accès nord et sud. Chaque installation dispose d’un vendeur à l’extérieur. Le joueur doit s’approcher pour lui parler et découvrir le service à venir. Les bâtiments sont fermés et les tronçons de muraille forment des obstacles statiques. Les mécaniques associées figurent dans [le backlog des epics](08-backlog-epics.md#colonie).
+
+Le chargement commun se termine par 90 secondes de préparation. Les défenseurs peuvent se déplacer et prendre position pendant cette période sans apparition de monstres ni combat.
+
+La défense commence ensuite. À chaque apparition, le serveur choisit un des quatre coins de la carte et une position aléatoire praticable dans cette zone. La fréquence moyenne augmente avec le temps de jeu écoulé depuis la fin de la préparation et varie proportionnellement au nombre de joueurs connectés dans la partie.
+
+Le compte à rebours annonce chaque invasion. Le réglage initial laisse cinq minutes de défense avant la première invasion, puis cinq minutes entre deux invasions. Une invasion dure 90 secondes et multiplie par cinq le rythme d'apparition en cours. Les déplacements et les chronomètres des combats continuent pendant les changements de phase. Les réglages sont détaillés dans [les paramètres de la V1](05-parametres-v1.md).
 
 **Confirmé :** les monstres avancent sur la carte vers le Heart of the City ; les joueurs les interceptent pour déclencher les combats. Lorsqu'un monstre entre en combat, il disparaît de la carte au profit de l'épée et ne poursuit donc plus sa marche pendant cette rencontre. Les monstres qui restent sur la carte continuent leur progression indépendamment des combats.
 
-Restent à préciser : le geste et la distance exacts d'interception, les dégâts et le comportement d'un monstre arrivant au bâtiment, la cadence des vagues et le retour éventuel des monstres après la défaite de tous leurs adversaires. Proposition pour ce dernier point : les monstres survivants réapparaissent au lieu du combat et reprennent leur marche vers le bâtiment.
+Les monstres survivants réapparaissent au lieu du combat et reprennent leur marche vers le bâtiment. Un défenseur à proximité du bâtiment peut en réparer une partie des points de vie.
 
-Une victoire après un nombre fini de vagues est proposée pour tester une partie complète. Le mode de survie infini et la durée cible restent ouverts. La fin collective doit clore proprement tous les combats encore actifs et annuler les réapparitions en attente.
+La défense continue tant que le bâtiment tient et que la partie n'est pas abandonnée. La destruction du bâtiment entraîne une défaite collective. La fin de partie clôt les combats, annule les réapparitions en attente et affiche la durée de survie.
 
 ## Mort et réapparition à la base
 

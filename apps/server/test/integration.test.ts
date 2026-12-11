@@ -2,11 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Client, type Room } from '@colyseus/sdk';
 import { createGameServer } from '../src/server.ts';
-import type { Ack, CombatView, WorldView } from '@kanamah/protocol';
+import { COLONY_SERVICES, HEART_POSITION, SURVIVAL, type Ack, type CombatView, type WorldView } from '@kanamah/protocol';
 
 const wait=async(check:()=>boolean,timeout=5000)=>{const end=Date.now()+timeout;while(!check()){if(Date.now()>end)throw new Error('Délai de test dépassé.');await new Promise(r=>setTimeout(r,25));}};
 test('réseau réel : lobby, chargement, limite de combat, action et reconnexion',async()=>{
-  const instance=await createGameServer(0,{waveIntervalMs:1_000_000});
+  const instance = await createGameServer(0, { survival: { preparationMs: 1_000, defenseBetweenInvasionsMs: 1_000, maxActiveMonsters: 0 } });
   const client=new Client(`http://127.0.0.1:${instance.port}`);const joined:Room[]=[];
   const snapshots=new Map<string,WorldView>();const pending=new Map<string,(ack:Ack)=>void>();
   const combats=new Map<string,CombatView|null>();
@@ -29,8 +29,26 @@ test('réseau réel : lobby, chargement, limite de combat, action et reconnexion
     await wait(()=>snapshots.get(first.sessionId)?.phase==='loading');
     for(const room of joined)await command(room,{type:'loaded'});
     await wait(()=>snapshots.get(first.sessionId)?.phase==='playing');
-    const core=instance.rooms.get(first.roomId)!.game;core.spawnWave();const monster=[...core.monsters.values()][0];monster.x=20;monster.y=20;
-    for(const p of core.players.values()){p.x=20;p.y=21;}
+    const preparation = snapshots.get(first.sessionId)!;
+    assert.equal(preparation.survivalPhase, 'preparation');
+    assert.equal(preparation.phaseEndsAt - preparation.startedAt, 1_000);
+    const destination = {x: HEART_POSITION.x - 4.375, y: HEART_POSITION.y + 1.875};
+    assert.equal((await command(first, {type: 'move', ...destination})).ok, true);
+    await wait(() => joined.slice(0, 2).every(room => {
+      const observed = snapshots.get(room.sessionId)?.players[first.sessionId];
+      return observed?.x === destination.x && observed.y === destination.y;
+    }));
+    await wait(() => joined.every(room => snapshots.get(room.sessionId)?.survivalPhase === 'invasion'));
+    const invasion = snapshots.get(first.sessionId)!;
+    assert.equal(invasion.invasionNumber, 1);
+    assert.equal(invasion.phaseEndsAt - invasion.startedAt, 2_000 + SURVIVAL.invasionMs);
+    const core = instance.rooms.get(first.roomId)!.game;
+    const forge = COLONY_SERVICES[0];
+    assert.equal((await command(first, {type:'talk', vendorId:forge.id})).ok, false);
+    Object.assign(core.players.get(first.sessionId)!, forge.position);
+    assert.equal((await command(first, {type:'talk', vendorId:forge.id})).vendorId, forge.id);
+    const monster = {id: 'fixture', x: destination.x, y: destination.y, hp: 46, maxHp: 46, moveAfter: core.now, nextAttackAt: core.now};
+    for (const p of core.players.values()) Object.assign(p, {x: monster.x, y: monster.y + 1});
     const fight=core.engage(core.players.get(first.sessionId)!,monster);
     const results=await Promise.all(joined.slice(1,7).map(room=>command(room,{type:'join',combatId:fight.id})));
     assert.equal(results.filter(a=>a.ok).length,5);assert.equal(results.filter(a=>!a.ok).length,1);

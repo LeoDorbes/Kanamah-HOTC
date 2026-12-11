@@ -16,7 +16,7 @@ Mis à jour le 11 décembre 2026. Les choix confirmés sont distingués du péri
 | Renfort | Cliquer sur l'épée en étant suffisamment proche permet de rejoindre un combat allié. |
 | Temps | Déplacement libre hors combat et chronomètres indépendants pour chaque combat. |
 | Style de combat | Approche rétro inspirée de Dragon Quest et d'Octopath Traveler : choix d'actions, compétences et cibles, sans grille de combat. |
-| Colonie au prototype | Un bâtiment avec des points de vie, nommé « Heart of the City ». |
+| Colonie au prototype initial | Un bâtiment avec des points de vie, nommé « Heart of the City ». L’implantation actuelle figure dans le [périmètre fonctionnel](07-perimetre-fonctionnel.md). |
 | Colonie ultérieure | Quelques bâtiments et PNJ ; construction et améliorations plus tard. |
 | Capacité de partie | Cible de 64 joueurs simultanés dans la même partie, avec un sentiment de « swarm ». |
 | Capacité de combat | Maximum de 6 joueurs simultanés dans un affrontement. |
@@ -47,15 +47,15 @@ La cible du prototype inclut ensuite une validation à 64 clients actifs dans un
 | Actions de départ | Ensemble fixe d'actions et de compétences ; progression et acquisition hors V1. |
 | Mort et retour | Compteur de morts, délai croissant de réapparition et retour à la base gérés par le serveur. |
 | Coopération | Intentions visibles dans un combat, signalement des affrontements et état partagé de la colonie. |
-| Ennemis | Un type initial, marche vers le bâtiment, interception en combat et vagues dont la cadence reste à choisir. |
-| Résultat | Défaite collective ou victoire après la dernière vague ; écran de bilan. |
+| Ennemis | Un type initial qui marche vers le bâtiment et peut être intercepté. Apparitions aléatoires de plus en plus fréquentes, avec des invasions temporaires. |
+| Résultat | Défense continue jusqu'à la destruction du bâtiment ou l'abandon. Bilan avec durée de survie. |
 | Réseau | Reconnexion limitée dans le temps, refus lisible des commandes invalides ou expirées. |
 | Visuels | Sélection cohérente des assets existants ; formes temporaires pour les éléments manquants. |
 | Charge | Essais progressifs jusqu'à 64 clients actifs dans la même room, avec plusieurs répartitions entre carte et combats. |
 
 ## Ordre de réalisation proposé
 
-1. Poser les paramètres ajustables de dégâts, de vagues et d'actions de départ.
+1. Poser les paramètres ajustables des dégâts, des apparitions, des invasions et des actions de départ.
 2. Implémenter les renforts, la résolution selon l'initiative et les capacités distinctes de 64 joueurs par partie et 6 par combat.
 3. Construire la carte et le personnage à partir d'une sélection d'assets.
 4. Relier deux clients au même serveur, avec lobby et démarrage commun.
@@ -98,20 +98,21 @@ Système de progression pendant ou entre les parties, expérience, niveaux, acqu
 
 Le prototype vise provisoirement l'ordinateur ; la prise en charge du mobile tactile reste ouverte. L'évolution du personnage appartient à la vision ultérieure et ne fait pas partie de cette V1.
 
+Les évolutions demandées depuis ce cadrage sont suivies dans le [backlog des epics](08-backlog-epics.md).
+
 ## Réglages à réévaluer après les essais
 
 | Priorité | Question | Proposition éventuelle |
 | --- | --- | --- |
-| Renforts | La portée et le moment d'entrée conviennent-ils ? | V1 : 3 cases de Manhattan, entrée pendant la préparation en cours sans modifier le timer. |
+| Renforts | La portée et le moment d'entrée conviennent-ils ? | Rayon de 96 pixels et entrée pendant la préparation en cours sans modifier le timer. |
 | Dégâts au bâtiment | La pression reste-t-elle lisible et équilibrée ? | V1 : dégâts périodiques lorsqu'un monstre libre est proche du bâtiment. |
-| Pendant les essais | Quelle longueur de partie et quelle cadence de vagues ? | 20 secondes par tour confirmées ; cinq vagues espacées de 45 secondes dans le prototype. |
-| Avant la fin de partie | Survie infinie ou victoire après un objectif fini ? | Victoire finie pour le prototype. |
+| Pendant les essais | Les phases et la montée en intensité donnent-elles le rythme voulu ? | 90 secondes de préparation puis 5 minutes de défense entre les invasions de 90 secondes. |
 | Réparation | Faut-il ajouter une ressource partagée ? | V1 : réparation gratuite de 15 PV toutes les 8 secondes par personnage proche. |
 | Avant une fuite éventuelle | Peut-on fuir et que deviennent les monstres si tous les joueurs d'un combat meurent ? | Proposition : les monstres survivants reprennent leur marche ; fuite à définir. |
 | Sortie de combat | Le retour au lieu du combat fonctionne-t-il bien ? | V1 : survivants au lieu de l'épée, monstres survivants de nouveau en marche ; fuite hors périmètre. |
 | Avant l'accueil de grands groupes | Comment lancer sans attendre indéfiniment tous les joueurs d'un lobby pouvant atteindre 64 places ? | Lancement par l'organisateur avec un groupe prêt ; seuil, délais et sort des absents à préciser. |
-| Avant l'équilibre à grande échelle | Quel nombre de monstres actifs et quel ajustement des hordes à l'effectif ? | Budget d'entités et difficulté à définir puis mesurer. |
-| Essais solo | Quels réglages spécifiques seraient utiles pour tester seul ? | V1 : départ solo permis avec les mêmes règles et une taille de vague ajustée à l'effectif. |
+| Avant l'équilibre à grande échelle | Le rythme est-il adapté aux grands groupes sur la durée ? | Cadence proportionnelle au nombre de joueurs connectés. L'équilibrage avec les futurs PNJ reste à tester. |
+| Essais solo | Quels réglages spécifiques seraient utiles pour tester seul ? | Départ solo permis avec une cadence calculée pour un défenseur. |
 | Avant la diffusion | Ordinateur uniquement ou mobile tactile aussi ? | Ordinateur d'abord. |
 | Avant une livraison durable | Faut-il reprendre après arrêt ou sur plusieurs jours ? | Sessions en mémoire pour le prototype. |
 

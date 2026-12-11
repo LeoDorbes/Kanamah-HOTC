@@ -30,7 +30,7 @@ Un jeu de survie coopératif accessible depuis un navigateur. Les joueurs se ret
 | C-20 | L'approche est rétro, avec des combats inspirés de Dragon Quest et d'Octopath Traveler, auxquels s'ajoute un timer. |
 | C-21 | Les combats reposent sur le choix d'actions, de compétences et de cibles, sans grille tactique ni déplacement à l'intérieur du combat. |
 | C-22 | À terme, la colonie comporte quelques bâtiments et PNJ ; construction et amélioration des bâtiments sont des enrichissements ultérieurs. |
-| C-23 | Pour le prototype, un seul bâtiment avec des points de vie, le « Heart of the City », représente la colonie à défendre. |
+| C-23 | Dans le prototype initial, le « Heart of the City » est le seul bâtiment. Ses points de vie déterminent toujours la survie de la colonie. |
 | C-24 | La capacité visée est de 64 joueurs simultanés dans une même partie. Il s'agit d'une cible à vérifier en charge. |
 | C-25 | Un combat accueille au maximum 6 joueurs simultanément ; cette limite est distincte de celle de la partie. |
 | C-26 | Le jeu doit produire un sentiment de « swarm » : de nombreux joueurs coopèrent dans la même session pour défendre la colonie. |
@@ -60,7 +60,7 @@ Le sentiment de groupe vient de la présence des joueurs sur la carte, de la mul
 | --- | --- | --- |
 | Essais | Commencer les essais fonctionnels à deux, puis monter jusqu'à 64 joueurs actifs simulés et des navigateurs réels. | Vérifie la cible confirmée sans attendre de réunir 64 testeurs humains. |
 | Pression | Une fenêtre de décision commune aux participants d'un combat. | Sa durée reste à choisir ; les chronomètres sont indépendants entre combats. |
-| Fin du prototype | Victoire après un nombre fini de vagues ; défaite si le bâtiment central est détruit. | Permet de tester une partie complète. |
+| Fin du prototype | Défense continue jusqu'à la destruction du bâtiment central ou l'abandon de la partie. | Permet de comparer l'intensité à différents moments d'une partie longue. |
 | Session | Réinitialisation de la colonie à chaque partie. | Concentre le travail sur la boucle de survie. |
 
 Ces hypothèses ne fixent pas la conception finale. Les autres bâtiments, les PNJ, la construction, les améliorations et la progression des personnages appartiennent à la vision ultérieure. La V1 se concentre sur l'interception des monstres, les combats, les renforts et la défense du Heart of the City. Des compétences disponibles dès le départ peuvent servir au combat sans système de déblocage.
@@ -68,8 +68,8 @@ Ces hypothèses ne fixent pas la conception finale. Les autres bâtiments, les P
 ## Boucle de jeu proposée
 
 1. Rejoindre un lobby et se déclarer prêt.
-2. Entrer ensemble sur la carte de la colonie.
-3. Observer les monstres qui avancent vers le Heart of the City et décider où intervenir.
+2. Entrer ensemble sur la carte de la colonie et prendre position pendant 90 secondes.
+3. Intercepter les monstres qui avancent vers le Heart of the City, en anticipant les invasions annoncées par le chronomètre.
 4. Intercepter un monstre pour engager un combat ou s'approcher de l'épée d'un allié pour le rejoindre.
 5. Préparer ses actions avant l'échéance, puis assister à la résolution commune du combat.
 6. Après une victoire, reprendre la défense ; après une mort, attendre la réapparition à la base puis repartir.
@@ -78,6 +78,8 @@ Ces hypothèses ne fixent pas la conception finale. Les autres bâtiments, les P
 ## Limites de définition
 
 La gestion de ressources, les classes et les règles d'exploration restent ouvertes. La construction, les améliorations, la progression pendant ou entre les parties et l'acquisition de compétences sont des enrichissements ultérieurs. Aucun gain d'expérience, montée de niveau ou déblocage de compétence n'est requis pour la V1.
+
+Le [backlog des epics](08-backlog-epics.md) détaille les fonctionnalités demandées pour la suite, dont la progression du personnage, la récolte et les bâtiments de la colonie.
 
 La phase commune de résolution suit un ordre d'initiative. La V1 attribue un ordre arbitraire stable aux acteurs du combat ; une statistique déterminera cet ordre dans une version ultérieure. Les actions sont traitées successivement : un acteur vaincu avant son action ne joue plus pendant ce tour. Les réglages de la V1 sont regroupés dans [les paramètres](05-parametres-v1.md).
 

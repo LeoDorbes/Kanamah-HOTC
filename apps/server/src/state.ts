@@ -6,11 +6,12 @@ export const PlayerState=schema({
   hp:t.number(),maxHp:t.number(),mp:t.number(),context:t.string().default('world'),combatId:t.string(),
   deaths:t.number(),respawnAt:t.number(),connected:t.boolean().default(true),ready:t.boolean(),loaded:t.boolean(),order:t.number(),
 },'PlayerState');
-export const MonsterState=schema({id:t.string(),x:t.number(),y:t.number(),hp:t.number(),maxHp:t.number(),wave:t.number()},'MonsterState');
+export const MonsterState=schema({id:t.string(),x:t.number(),y:t.number(),hp:t.number(),maxHp:t.number()},'MonsterState');
 export const FightState=schema({id:t.string(),x:t.number(),y:t.number(),count:t.number(),turn:t.number(),phase:t.string()},'FightState');
 export const SharedState=schema({
   code:t.string(),phase:t.string().default('lobby'),hostId:t.string(),heartHp:t.number(),heartMaxHp:t.number(),
-  wave:t.number(),nextWaveAt:t.number(),serverNow:t.number(),endsAt:t.number(),
+  survivalPhase:t.string().default('preparation'),phaseEndsAt:t.number(),invasionNumber:t.number(),startedAt:t.number(),
+  serverNow:t.number(),endsAt:t.number(),
   players:t.map(PlayerState),monsters:t.map(MonsterState),fights:t.map(FightState),
 },'SharedState');
 export type SharedState=InstanceType<typeof SharedState>;

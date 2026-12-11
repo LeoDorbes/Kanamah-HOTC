@@ -11,7 +11,7 @@ export default function WorldCanvas() {
     <div
       ref={ref}
       className="world-canvas"
-      aria-label="Carte de la colonie. Cliquez pour vous déplacer, approchez les monstres pour combattre."
+      aria-label="Carte de la colonie. Cliquez pour vous déplacer. Approchez les vendeurs pour leur parler."
     />
   );
 }

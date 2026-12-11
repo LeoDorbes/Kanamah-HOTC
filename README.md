@@ -52,7 +52,7 @@ La capacité de 64 joueurs a été testée localement. Vérifie la capacité de 
 | `npm run typecheck` | Vérification TypeScript. |
 | `npm run build` | Vérification TypeScript et compilation du client dans `apps/web/dist`. |
 | `npm start` | Serveur Colyseus ; sert aussi le client compilé sur le port 2567. |
-| `npm run test:load` | 64 clients simulés contre le serveur démarré, pendant 60 secondes. Produit `artifacts/loadtest.json`. |
+| `npm run test:load` | 64 clients simulés contre le serveur démarré, pendant la préparation puis 90 secondes de jeu. Produit `artifacts/loadtest.json`. |
 
 Pour modifier le test de charge, définir `LOAD_URL`, `LOAD_CLIENTS` et `LOAD_SECONDS`. Le générateur et le serveur doivent être des processus distincts ; les résultats locaux ne remplacent pas une mesure sur l'hébergement final.
 

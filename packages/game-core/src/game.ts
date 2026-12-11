@@ -1,25 +1,47 @@
-import { ACTIONS, RULES, distance, walkable, type Ack, type Avatar, type Choice, type CombatActor, type CombatView, type Command, type MonsterView, type PlayerView, type Point, type WorldView } from '@kanamah/protocol';
+import { ACTIONS, COLONY_SERVICES, HEART_POSITION, PLAYER_RALLY, RULES, SURVIVAL, distance, monsterSpawnZones, walkable, type Ack, type Avatar, type Choice, type CombatActor, type CombatView, type Command, type MonsterView, type PlayerView, type Point, type SurvivalPhase, type WorldView } from '@kanamah/protocol';
+import { clearPath, findPath, followPath, steer } from './movement.ts';
+import { phaseAt, spawnCreditBetween, type SurvivalSettings } from './survival.ts';
 
-interface Player extends PlayerView { path: Point[]; nextStep: number; repairAt: number; disconnectedAt: number }
-interface Monster extends MonsterView { nextStep: number }
+interface Player extends PlayerView {
+  path: Point[]; steering: { direction: Point; expiresAt: number } | null;
+  repairAt: number; disconnectedAt: number;
+}
+interface Monster extends MonsterView { path?: Point[]; moveAfter: number; nextAttackAt: number }
 interface Combat extends CombatView { x: number; y: number; resolveAt: number }
-export interface GameOptions { turnMs?: number; waveIntervalMs?: number; totalWaves?: number; monsterStepMs?: number; waveSize?: number }
+export interface GameOptions { turnMs?: number; survival?: Partial<SurvivalSettings>; random?: () => number }
 const hash = (id: string) => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-const heart = { x: RULES.heartX, y: RULES.heartY };
-const neighbors = ({ x, y }: Point): Point[] => [{x:x+1,y},{x:x-1,y},{x,y:y+1},{x,y:y-1}].filter(p => walkable(p.x, p.y));
+const heartApproach = { x: RULES.heartX, y: RULES.heartY + 2 };
+const startSide = Math.ceil(Math.sqrt(RULES.maxPlayers));
+const startPositions = Array.from({ length: startSide ** 2 }, (_, index) => {
+  const center = (startSide - 1) / 2;
+  return {
+    x: PLAYER_RALLY.x + (index % startSide - center) * RULES.playerStartSpacing,
+    y: PLAYER_RALLY.y + (Math.floor(index / startSide) - center) * RULES.playerStartSpacing,
+  };
+}).filter(point => walkable(point.x, point.y)).sort((a, b) => distance(a, PLAYER_RALLY) - distance(b, PLAYER_RALLY));
 
 export class Colony {
   phase: WorldView['phase'] = 'lobby';
   players = new Map<string, Player>();
   monsters = new Map<string, Monster>();
   combats = new Map<string, Combat>();
-  hostId = ''; heartHp: number = RULES.heartHp; wave = 0; nextWaveAt = 0; endsAt = 0;
-  now: number; sequence = 0; private options: Required<GameOptions>;
+  hostId = ''; heartHp: number = RULES.heartHp; endsAt = 0;
+  startedAt = 0; survivalPhase: SurvivalPhase = 'preparation'; phaseEndsAt = 0; invasionNumber = 0;
+  now: number; sequence = 0;
+  private readonly turnMs: number;
+  private readonly survival: SurvivalSettings;
+  private readonly spawnZones: ReturnType<typeof monsterSpawnZones>;
+  private readonly random: () => number;
+  private spawnCredit = 0;
+  private nextSpawnCost: number;
   private commands = new Map<string, Map<string, Ack>>();
   constructor(public code: string, now: number, options: GameOptions = {}) {
     this.now = now;
-    this.options = { turnMs: options.turnMs ?? RULES.turnMs, waveIntervalMs: options.waveIntervalMs ?? RULES.waveIntervalMs,
-      totalWaves: options.totalWaves ?? RULES.totalWaves, monsterStepMs: options.monsterStepMs ?? RULES.monsterStepMs, waveSize: options.waveSize ?? 0 };
+    this.turnMs = options.turnMs ?? RULES.turnMs;
+    this.survival = { ...SURVIVAL, ...options.survival };
+    this.spawnZones = monsterSpawnZones(this.survival.spawnCornerInset, this.survival.spawnCornerSize);
+    this.random = options.random ?? Math.random;
+    this.nextSpawnCost = this.rollSpawnCost() * this.survival.firstSpawnIntervalFraction;
   }
   addPlayer(id: string, name: string, avatar: Avatar) {
     if (this.phase !== 'lobby' || this.players.size >= RULES.maxPlayers) throw new Error('Cette partie ne peut plus accueillir de joueur.');
@@ -27,13 +49,14 @@ export class Colony {
     const order = ++this.sequence; const spawn = this.spawn(order);
     this.players.set(id, { id, name, avatar, ...spawn, hp: RULES.playerHp, maxHp: RULES.playerHp, mp: 6,
       context:'world', combatId:'', deaths:0, respawnAt:0, connected:true, ready:false, loaded:false,
-      order, path:[], nextStep:0, repairAt:0, disconnectedAt:0 });
+      order, path:[], steering:null, repairAt:0, disconnectedAt:0 });
     if (!this.hostId) this.hostId = id;
     for (const p of this.players.values()) p.ready = false;
   }
   setConnected(id: string, connected: boolean) {
     const p = this.players.get(id); if (!p) return;
     p.connected = connected; p.disconnectedAt = connected ? 0 : this.now;
+    if (!connected) { p.path = []; p.steering = null; }
     for (const f of this.combats.values()) { const actor = f.actors.find(a => a.id === id); if (actor) {actor.connected = connected; f.revision++;} }
   }
   leave(id: string) {
@@ -49,7 +72,7 @@ export class Colony {
     let seen = this.commands.get(id); if (!seen) this.commands.set(id, seen = new Map());
     const previous = seen.get(command.commandId); if (previous) return previous;
     let ack: Ack;
-    try { this.apply(id, command); ack = {commandId:command.commandId,ok:true}; }
+    try { ack = {commandId:command.commandId,ok:true,...this.apply(id, command)}; }
     catch (error) { ack = {commandId:command.commandId,ok:false,error:error instanceof Error ? error.message : 'Action refusée.'}; }
     seen.set(command.commandId, ack); if (seen.size > 256) seen.delete(seen.keys().next().value!);
     return ack;
@@ -67,14 +90,32 @@ export class Colony {
     if (c.type === 'loaded') {
       if (this.phase !== 'loading') return;
       p.loaded = true;
-      if ([...this.players.values()].every(p => p.loaded && p.connected)) { this.phase = 'playing'; this.nextWaveAt = this.now + 5_000; this.endsAt = 0; }
+      if ([...this.players.values()].every(p => p.loaded && p.connected)) {
+        this.phase = 'playing';
+        this.startedAt = this.now;
+        this.phaseEndsAt = this.now + this.survival.preparationMs;
+        this.endsAt = 0;
+      }
       return;
     }
     if (this.phase !== 'playing') throw new Error('La partie n’est pas en cours.');
     if (c.type === 'move') {
       if (p.context !== 'world') throw new Error('Vous ne pouvez pas vous déplacer maintenant.');
-      if (!walkable(c.x,c.y)) throw new Error('Cette case n’est pas accessible.');
-      p.path = this.path(p, c); return;
+      if (!walkable(c.x, c.y)) throw new Error('Cet endroit n’est pas accessible.');
+      const path = findPath(p, { x: c.x, y: c.y });
+      if (!path.length) throw new Error('Aucun chemin vers cet endroit.');
+      p.steering = null;
+      p.path = path;
+      return;
+    }
+    if (c.type === 'steer') {
+      if (p.context !== 'world') throw new Error('Vous ne pouvez pas vous déplacer maintenant.');
+      if (c.dx === 0 && c.dy === 0) p.steering = null;
+      else {
+        p.path = [];
+        p.steering = { direction: { x: c.dx, y: c.dy }, expiresAt: this.now + RULES.steeringTimeoutMs };
+      }
+      return;
     }
     if (c.type === 'join') {
       const f = this.combats.get(c.combatId);
@@ -85,11 +126,18 @@ export class Colony {
       if (f.actors.filter(a => a.side === 'player' && a.hp > 0).length >= RULES.maxCombatPlayers) throw new Error('Ce combat est complet (6/6).');
       this.enter(p,f); return;
     }
+    if (c.type === 'talk') {
+      const vendor = COLONY_SERVICES.find(service => service.id === c.vendorId);
+      if (!vendor || p.context !== 'world' || distance(p, vendor.position) > RULES.vendorTalkRadius || !clearPath(p, vendor.position)) {
+        throw new Error('Approchez-vous du vendeur pour lui parler.');
+      }
+      return { vendorId: vendor.id };
+    }
     if (c.type === 'repair') {
-      if (p.context !== 'world' || distance(p,heart) > 5) throw new Error('Approchez-vous du Heart of the City.');
+      if (p.context !== 'world' || distance(p, HEART_POSITION) > RULES.repairRadius) throw new Error('Approchez-vous du Heart of the City.');
       if (this.now < p.repairAt) throw new Error('Vous pourrez réparer de nouveau dans quelques secondes.');
       if (this.heartHp >= RULES.heartHp) throw new Error('Le bâtiment est déjà intact.');
-      this.heartHp = Math.min(RULES.heartHp,this.heartHp+15); p.repairAt = this.now + 8_000; return;
+      this.heartHp = Math.min(RULES.heartHp,this.heartHp+RULES.repairHp); p.repairAt = this.now + RULES.repairCooldownMs; return;
     }
     const f = this.combats.get(c.combatId);
     if (!f || p.combatId !== f.id || p.context !== 'combat') throw new Error('Vous ne participez pas à ce combat.');
@@ -103,7 +151,9 @@ export class Colony {
     if (live.every(a => f.choices[a.id])) this.resolve(f);
   }
   tick(now: number) {
+    const previous = this.now;
     this.now = Math.max(this.now, now);
+    const movementFrom = Math.max(previous, this.now - 150);
     if (this.phase === 'loading' && now >= this.endsAt) { this.phase='lobby'; for (const p of this.players.values()) p.ready=false; }
     if (this.phase !== 'playing') return;
     const allAbsent = [...this.players.values()].every(p => !p.connected && now-p.disconnectedAt >= RULES.reconnectMs);
@@ -112,51 +162,93 @@ export class Colony {
       if (p.context === 'respawning' && now >= p.respawnAt) {
         Object.assign(p,this.spawn(p.order),{context:'world',hp:p.maxHp,mp:6,respawnAt:0,combatId:''});
       }
-      if (p.context === 'world' && p.connected && p.path.length && now >= p.nextStep) {
-        Object.assign(p,p.path.shift()); p.nextStep=now+RULES.playerStepMs;
+      if (p.context !== 'world' || !p.connected) continue;
+      if (p.steering) {
+        const milliseconds = Math.max(0, Math.min(this.now, p.steering.expiresAt) - movementFrom);
+        steer(p, p.steering.direction, RULES.playerSpeed * milliseconds / 1000);
+        if (this.now >= p.steering.expiresAt) p.steering = null;
+      } else {
+        followPath(p, p.path, RULES.playerSpeed * (this.now - movementFrom) / 1000);
       }
     }
     for (const f of [...this.combats.values()]) {
       if (f.phase === 'planning' && now >= f.deadline) this.resolve(f);
       else if (f.phase === 'resolving' && now >= f.resolveAt) {
         if (f.outcome) this.endCombat(f);
-        else {f.phase='planning'; f.turn++; f.deadline=now+this.options.turnMs; f.choices={}; f.revision++;}
+        else {f.phase='planning'; f.turn++; f.deadline=now+this.turnMs; f.choices={}; f.revision++;}
       }
     }
-    if (this.wave < this.options.totalWaves && now >= this.nextWaveAt) this.spawnWave();
-    for (const m of [...this.monsters.values()]) {
-      const intercept = [...this.players.values()].find(p => p.connected && p.context === 'world' && distance(p,m)<=1);
-      if (intercept) { this.engage(intercept,m); continue; }
-      if (now < m.nextStep) continue;
-      m.nextStep = now + this.options.monsterStepMs;
-      if (distance(m,heart)<=4) { this.heartHp = Math.max(0,this.heartHp - (4+m.wave)); }
-      else {
-        const step = this.path(m, {x:24,y:18})[0]; if (step) Object.assign(m,step);
+    const connectedPlayers = [...this.players.values()].filter(player => player.connected);
+    const activePlayers = connectedPlayers.filter(player => player.context === 'world');
+    this.updateSurvival(previous, connectedPlayers.length, activePlayers);
+    if (this.survivalPhase === 'preparation') return;
+    for (const monster of this.monsters.values()) {
+      const atHeart = distance(monster, HEART_POSITION) <= this.survival.monsterHeartAttackRadius;
+      const milliseconds = this.now - Math.max(movementFrom, monster.moveAfter);
+      if (!atHeart && milliseconds > 0) {
+        monster.path ??= findPath(monster, heartApproach);
+        followPath(monster, monster.path, RULES.monsterSpeed * milliseconds / 1000);
+        monster.nextAttackAt = this.now + RULES.monsterAttackMs;
+      }
+
+      const intercept = activePlayers.find(p => p.context === 'world' && distance(p, monster) <= RULES.interceptRadius && clearPath(p, monster));
+      if (intercept) { this.engage(intercept, monster); continue; }
+      if (atHeart && now >= monster.nextAttackAt) {
+        this.heartHp = Math.max(0, this.heartHp - this.survival.monsterHeartDamage);
+        monster.nextAttackAt = this.now + RULES.monsterAttackMs;
       }
     }
     if (this.heartHp<=0) this.finish('defeat');
-    else if (this.wave === this.options.totalWaves && !this.monsters.size && !this.combats.size) this.finish('victory');
   }
-  spawnWave() {
-    this.wave++; this.nextWaveAt=this.now+this.options.waveIntervalMs;
-    const budget = RULES.maxMonsters-this.monsters.size-[...this.combats.values()].reduce((s,f)=>s+f.actors.filter(a=>a.side==='monster'&&a.hp>0).length,0);
-    const count = Math.min(budget, this.options.waveSize || (3+this.wave*2)*Math.max(1,Math.ceil(this.players.size/4)));
-    for (let i=0;i<count;i++) {
-      const id=`m${++this.sequence}`; const side=i%4, t=2+(hash(id)%(side<2?RULES.height-4:RULES.width-4));
-      const x=side===0?1:side===1?RULES.width-2:t, y=side===2?1:side===3?RULES.height-2:t;
-      const hp=38+this.wave*8;
-      this.monsters.set(id,{id,x,y,hp,maxHp:hp,wave:this.wave,nextStep:this.now+this.options.monsterStepMs+(i%5)*150});
+
+  private updateSurvival(previous: number, playerCount: number, activePlayers: Player[]) {
+    const elapsed = this.now - this.startedAt;
+    const current = phaseAt(elapsed, this.survival);
+    this.survivalPhase = current.phase;
+    this.phaseEndsAt = this.startedAt + current.untilMs;
+    this.invasionNumber = current.invasionNumber;
+    if (current.phase === 'preparation') return;
+
+    // Each encounter removes one monster from the map and holds it until resolution.
+    let remaining = this.survival.maxActiveMonsters - this.monsters.size - this.combats.size;
+    const from = Math.max(0, previous - this.startedAt, elapsed - this.survival.maxSpawnCatchupMs);
+    this.spawnCredit += spawnCreditBetween(from, elapsed, playerCount, this.survival);
+    while (this.spawnCredit >= this.nextSpawnCost && remaining > 0) {
+      this.spawnCredit -= this.nextSpawnCost;
+      this.nextSpawnCost = this.rollSpawnCost();
+      if (this.spawnMonster(activePlayers)) remaining--;
     }
+    if (remaining <= 0) this.spawnCredit = 0;
+  }
+
+  private rollSpawnCost(): number {
+    return Math.max(0.01, 1 + (2 * this.random() - 1) * this.survival.spawnJitter);
+  }
+
+  private spawnMonster(activePlayers: Player[]): boolean {
+    const { spawnLocationAttempts, spawnClearanceFromPlayer, monsterHp } = this.survival;
+    for (let i = 0; i < spawnLocationAttempts; i++) {
+      const zone = this.spawnZones[Math.floor(this.random() * this.spawnZones.length)];
+      const point = {
+        x: zone.left + this.random() * (zone.right - zone.left),
+        y: zone.top + this.random() * (zone.bottom - zone.top),
+      };
+      if (!walkable(point.x, point.y) || activePlayers.some(player => distance(player, point) < spawnClearanceFromPlayer)) continue;
+      const id = `m${++this.sequence}`;
+      this.monsters.set(id, {id, ...point, hp: monsterHp, maxHp: monsterHp, moveAfter: this.now, nextAttackAt: 0});
+      return true;
+    }
+    return false;
   }
   engage(p: Player, m: Monster): Combat {
     const id=`c${++this.sequence}`;
-    const f: Combat = {id,x:m.x,y:m.y,turn:1,phase:'planning',deadline:this.now+this.options.turnMs,
-      actors:[{id:m.id,name:`Rampant · vague ${m.wave}`,side:'monster',hp:m.hp,maxHp:m.maxHp,mp:0,avatar:'snake',initiative:hash(m.id)%100,guarded:false,connected:true}],
+    const f: Combat = {id,x:m.x,y:m.y,turn:1,phase:'planning',deadline:this.now+this.turnMs,
+      actors:[{id:m.id,name:'Rampant',side:'monster',hp:m.hp,maxHp:m.maxHp,mp:0,avatar:'snake',initiative:hash(m.id)%100,guarded:false,connected:true}],
       choices:{},events:[],outcome:'',revision:1,resolveAt:0};
     this.monsters.delete(m.id); this.combats.set(id,f); this.enter(p,f); return f;
   }
   private enter(p: Player,f: Combat) {
-    p.context='combat'; p.combatId=f.id; p.path=[];
+    p.context='combat'; p.combatId=f.id; p.path=[]; p.steering=null;
     f.actors=f.actors.filter(a=>a.id!==p.id); delete f.choices[p.id];
     f.actors.push({id:p.id,name:p.name,side:'player',hp:p.hp,maxHp:p.maxHp,mp:p.mp,avatar:p.avatar,initiative:hash(p.id)%100,guarded:false,connected:p.connected});
     f.actors.sort((a,b)=>b.initiative-a.initiative||a.id.localeCompare(b.id)); f.revision++;
@@ -170,7 +262,7 @@ export class Colony {
       if (actor.side==='monster') {
         const targets=f.actors.filter(a=>a.side==='player'&&a.hp>0); if (!targets.length) break;
         const target=targets[(hash(actor.id)+f.turn)%targets.length];
-        const damage=Math.ceil((11+this.wave*2)*(target.guarded ? .5 : 1)); this.damage(f,actor,target,damage);
+        const damage=Math.ceil(this.survival.monsterCombatDamage*(target.guarded ? .5 : 1)); this.damage(f,actor,target,damage);
       } else {
         const choice: Choice=f.choices[actor.id]??{kind:'guard',target:actor.id};
         const target=f.actors.find(a=>a.id===choice.target&&a.hp>0);
@@ -202,45 +294,29 @@ export class Colony {
   }
   die(p: Player) {
     if (p.context==='respawning') return;
-    p.deaths++; p.hp=0; p.context='respawning'; p.respawnAt=this.now+RULES.respawnStepMs*p.deaths; p.combatId=''; p.path=[];
+    p.deaths++; p.hp=0; p.context='respawning'; p.respawnAt=this.now+RULES.respawnStepMs*p.deaths; p.combatId=''; p.path=[]; p.steering=null;
   }
   private endCombat(f: Combat) {
     for (const a of f.actors) {
       if (a.side==='player'&&a.hp>0) {
-        const p=this.players.get(a.id); if (p) Object.assign(p,{context:'world',combatId:'',x:f.x,y:f.y,nextStep:this.now+500});
-      } else if (a.side==='monster'&&a.hp>0) this.monsters.set(a.id,{id:a.id,x:f.x,y:f.y,hp:a.hp,maxHp:a.maxHp,wave:this.wave,nextStep:this.now+1000});
+        const p=this.players.get(a.id); if (p) Object.assign(p,{context:'world',combatId:'',x:f.x,y:f.y});
+      } else if (a.side==='monster'&&a.hp>0) this.monsters.set(a.id,{id:a.id,x:f.x,y:f.y,hp:a.hp,maxHp:a.maxHp,moveAfter:this.now+1000,nextAttackAt:this.now+1000});
     }
     this.combats.delete(f.id);
   }
-  private finish(phase: 'victory'|'defeat'|'abandoned') {
-    this.phase=phase; this.combats.clear();
-    for (const p of this.players.values()) { p.path=[]; p.respawnAt=0; p.combatId=''; if(p.hp>0)p.context='world'; }
+  private finish(phase: 'defeat'|'abandoned') {
+    this.phase=phase; this.endsAt=this.now; this.combats.clear();
+    for (const p of this.players.values()) { p.path=[]; p.steering=null; p.respawnAt=0; p.combatId=''; if(p.hp>0)p.context='world'; }
   }
   private spawn(order: number): Point {
-    const candidates: Point[]=[];
-    for(let y=17;y<=21;y++) for(let x=19;x<=29;x++) if(walkable(x,y)) candidates.push({x,y});
-    return candidates[(order-1)%candidates.length];
-  }
-  path(from: Point,to: Point): Point[] {
-    if (from.x===to.x&&from.y===to.y) return [];
-    const key=(p:Point)=>p.y*RULES.width+p.x;
-    const queue=[{x:from.x,y:from.y}], visited=new Map<number,Point|null>([[key(from),null]]);
-    for(let head=0;head<queue.length;head++) {
-      const cur=queue[head];
-      if(cur.x===to.x&&cur.y===to.y) {
-        const result:Point[]=[]; let p:Point|null=cur;
-        while(p && key(p)!==key(from)) {result.push(p);p=visited.get(key(p))??null;}
-        return result.reverse();
-      }
-      for(const n of neighbors(cur)) if(!visited.has(key(n))) {visited.set(key(n),cur);queue.push(n);}
-    }
-    return [];
+    return startPositions[(order - 1) % startPositions.length];
   }
   world(): WorldView {
     return {code:this.code,phase:this.phase,hostId:this.hostId,heartHp:this.heartHp,heartMaxHp:RULES.heartHp,
-      wave:this.wave,nextWaveAt:this.nextWaveAt,serverNow:this.now,endsAt:this.endsAt,
-      players:Object.fromEntries([...this.players].map(([id,{path,nextStep,repairAt,disconnectedAt,...p}])=>[id,p])),
-      monsters:Object.fromEntries([...this.monsters].map(([id,{nextStep,...m}])=>[id,m])),
+      survivalPhase:this.survivalPhase,phaseEndsAt:this.phaseEndsAt,invasionNumber:this.invasionNumber,
+      startedAt:this.startedAt,serverNow:this.now,endsAt:this.endsAt,
+      players:Object.fromEntries([...this.players].map(([id,{path,steering,repairAt,disconnectedAt,...p}])=>[id,p])),
+      monsters:Object.fromEntries([...this.monsters].map(([id,{path,moveAfter,nextAttackAt,...m}])=>[id,m])),
       fights:Object.fromEntries([...this.combats].map(([id,f])=>[id,{id,x:f.x,y:f.y,count:f.actors.filter(a=>a.side==='player'&&a.hp>0).length,turn:f.turn,phase:f.phase}]))};
   }
   combatFor(id: string): CombatView|null {

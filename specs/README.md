@@ -1,6 +1,6 @@
 # Référentiel du jeu de survie coopératif
 
-Créé et mis à jour le 11 décembre 2026. Ce dossier décrit le concept, les choix confirmés pendant le cadrage et le périmètre du prototype désormais implémenté. Le jeu se lance localement selon [le guide du projet](../README.md).
+Ce dossier décrit le concept, les règles du prototype et les prochaines fonctionnalités. Commencer par le [périmètre fonctionnel](07-perimetre-fonctionnel.md) pour retrouver ce qui est jouable et par le [backlog des epics](08-backlog-epics.md) pour cadrer la suite. Le jeu se lance localement selon [le guide du projet](../README.md).
 
 ## Documents
 
@@ -12,6 +12,8 @@ Créé et mis à jour le 11 décembre 2026. Ce dossier décrit le concept, les c
 | [04 — MVP et décisions ouvertes](04-mvp-et-decisions-ouvertes.md) | Première version jouable, critères de réussite et questions à trancher. |
 | [05 — Paramètres V1](05-parametres-v1.md) | Règles confirmées et valeurs de réglage réellement utilisées par le prototype. |
 | [06 — Validation V1](06-validation-v1.md) | Tests effectués, mesure locale à 64 clients et limites de vérification. |
+| [07 — Périmètre fonctionnel](07-perimetre-fonctionnel.md) | Vue d’ensemble du jeu actuel et des évolutions prévues par domaine. |
+| [08 — Backlog des epics](08-backlog-epics.md) | Fonctionnalités à construire, questions de conception, statuts et modèle de fiche. |
 
 ## Statut des informations
 
@@ -32,8 +34,8 @@ Pour faire évoluer le référentiel, modifier le document concerné et indiquer
 | Partie | Session commune de défense d'une colonie, avec une capacité cible de 64 joueurs simultanés. |
 | Combat | Rencontre rétro sans grille, limitée à 6 joueurs, avec son propre chronomètre et une épée sur la carte ; les alliés proches peuvent la rejoindre s'il reste de la place. |
 | Tour | Cycle de décisions des participants d'un combat, puis de résolution commune, indépendant du rythme des autres combats. |
-| Vague | Groupe de monstres ; une vague peut durer plusieurs tours. |
-| Colonie | Objectif collectif à maintenir en vie ; le Heart of the City au prototype, plusieurs bâtiments et PNJ dans la vision ultérieure. |
+| Invasion | Phase de 90 secondes pendant laquelle les monstres apparaissent cinq fois plus vite. |
+| Colonie | Zone de départ qui regroupe le Heart of the City et les installations, avec leurs vendeurs à l’extérieur. |
 | Heart of the City | Bâtiment central avec des points de vie, cible des monstres et objectif à défendre. |
 | Réapparition / respawn | Retour du personnage mort à la base après `15 × numéro de la mort` secondes : 15, 30, 45, etc. |
 | Serveur autoritaire | Serveur qui décide de la validité des actions et de l'état réel du jeu. |

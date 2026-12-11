@@ -15,7 +15,7 @@ const root=fileURLToPath(new URL('../../../',import.meta.url));
 const rooms=new Map<string,ColonyRoom>();
 let roomOptions: GameOptions = {};
 export class ColonyRoom extends Room<{state:SharedState}> {
-  maxClients=RULES.maxPlayers; patchRate=100; maxMessagesPerSecond=45;
+  maxClients=RULES.maxPlayers; patchRate=RULES.worldPatchMs; maxMessagesPerSecond=45;
   state=new SharedState(); game!: Colony; visibility='private';
   private wall=Date.now(); private mono=performance.now();
   private lastCombat=new Map<string,string>(); private lastPhase='lobby';
@@ -27,13 +27,17 @@ export class ColonyRoom extends Room<{state:SharedState}> {
     this.game=new Colony(this.roomId,this.clockNow(),roomOptions);
     await this.setPrivate(this.visibility==='private');
     rooms.set(this.roomId,this); this.sync();
-    this.setSimulationInterval(()=>this.sync(),100);
+    this.setSimulationInterval(()=>this.sync(),50);
     this.onMessage('subscribe',client=>{
       this.subscribed.add(client.sessionId);this.lastCombat.delete(client.sessionId);this.sync();
     });
     this.onMessage('command',async(client,raw:unknown)=>{
       const parsed=CommandSchema.safeParse(raw);
       if(!parsed.success) { client.send('ack',{commandId:'',ok:false,error:'Commande invalide.'});return; }
+      if (parsed.data.type === 'move' || parsed.data.type === 'steer') {
+        client.send('ack', this.game.command(client.sessionId, parsed.data));
+        return;
+      }
       this.game.tick(this.clockNow());
       const ack=this.game.command(client.sessionId,parsed.data);
       if(ack.ok&&parsed.data.type==='start') await this.lock();

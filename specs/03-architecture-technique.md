@@ -50,7 +50,7 @@ Le paquet de règles reste indépendant de Phaser, React et Colyseus : données 
 
 ## Protocole minimal à prévoir
 
-- État de partie : identifiant, version des règles, phase de session, participants, carte, Heart of the City, personnages, combats, vagues et résultat.
+- État de partie : identifiant, version des règles, phase de session, phase de survie et son échéance, participants, carte, Heart of the City, personnages, combats et résultat.
 - État de personnage : identité, points de vie, actions disponibles fixes, contexte courant, compteur de morts et éventuelle échéance de réapparition. Aucun état de progression ou de déblocage n'est requis en V1.
 - État de combat : identifiant, position de l'épée, participants, phase, numéro de tour, échéance indépendante et résultat local.
 - Résumé public d'un combat : position de l'épée, nombre de joueurs sur 6 et disponibilité pour un renfort ; les détails des actions sont destinés aux participants concernés.
@@ -77,9 +77,9 @@ La cohérence dépend du numéro de tour, des commandes acceptées et de l'ordre
 
 Le serveur conserve un personnage unique par joueur, avec ses points de vie, ses actions et son contexte courant : carte, combat ou attente de réapparition. La présence dans un écran de combat ne doit pas créer un second personnage indépendant. Un personnage ne peut pas participer à deux combats en même temps.
 
-Le déclenchement retire de l'affichage de la carte les participants engagés et publie à leur place un marqueur d'épée lié à l'identifiant du combat. Un renfort clique sur ce marqueur ; le serveur contrôle la distance réelle sur la grille et sa disponibilité avant de le transférer. Le seuil de distance, le traitement des obstacles et l'intégration au tour suivant restent à définir. La fin du combat retire l'épée et restitue les survivants selon une règle de placement encore ouverte.
+Le déclenchement retire de l'affichage de la carte les participants engagés et publie à leur place un marqueur d'épée lié à l'identifiant du combat. Lorsqu'un renfort clique sur ce marqueur, le serveur vérifie la distance à vol d'oiseau et la place disponible avant de le transférer. La fin du combat retire l'épée et restitue les survivants à son emplacement.
 
-Les déplacements libres hors combat sont validés par le serveur avec leurs limites de vitesse et les cases praticables. Ils restent distincts des commandes de combat. Un personnage engagé ne peut pas continuer à se déplacer sur la carte commune en parallèle.
+Hors combat, le serveur reçoit une direction maintenue au clavier ou une destination précise au clic. Il applique la même vitesse en diagonale et en ligne droite, vérifie les segments contre les obstacles et calcule les détours nécessaires pour les clics et les monstres. Le client interpole les positions reçues. Un personnage engagé cesse de se déplacer sur la carte commune.
 
 L'entrée dans un combat doit réserver la place, vérifier l'éligibilité du personnage et changer son contexte en une opération cohérente. Une demande reçue pendant une résolution est traitée selon la règle d'arrivée qui reste à choisir ; elle ne doit pas insérer une action au milieu d'un calcul déjà commencé. L'échéance d'un tour ne doit pas être prolongée implicitement par l'arrivée d'un allié.
 
