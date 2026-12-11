@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 9a54770b0e1958f42bf28158ba591120
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5711053700426506140
+    second: 027-Castle03_0
+  - first:
+      213: -5799424420630716125
+    second: 027-Castle03_1
+  - first:
+      213: 2250844805438495455
+    second: 027-Castle03_2
+  - first:
+      213: -8980792413483459273
+    second: 027-Castle03_3
+  - first:
+      213: -1416557252207134793
+    second: 027-Castle03_4
+  - first:
+      213: -8327386612723020072
+    second: 027-Castle03_5
+  - first:
+      213: 9158400695531158041
+    second: 027-Castle03_6
+  - first:
+      213: 5004075516937050274
+    second: 027-Castle03_7
+  - first:
+      213: -2859291171794562903
+    second: 027-Castle03_8
+  - first:
+      213: -6660964776846403418
+    second: 027-Castle03_9
+  - first:
+      213: 7145961673447298665
+    second: 027-Castle03_10
+  - first:
+      213: 1440067396502797154
+    second: 027-Castle03_11
+  - first:
+      213: -5494729298113146243
+    second: 027-Castle03_12
+  - first:
+      213: 5850730902962999890
+    second: 027-Castle03_13
+  - first:
+      213: 473216960379780589
+    second: 027-Castle03_14
+  - first:
+      213: 5456659231271815395
+    second: 027-Castle03_15
+  - first:
+      213: -5495880753527798482
+    second: 027-Castle03_16
+  - first:
+      213: -2172514724705437455
+    second: 027-Castle03_17
+  - first:
+      213: -3046514190149311536
+    second: 027-Castle03_18
+  - first:
+      213: -2847486812452082205
+    second: 027-Castle03_19
+  - first:
+      213: 9153504905824353684
+    second: 027-Castle03_20
+  - first:
+      213: -1520840748709171462
+    second: 027-Castle03_21
+  - first:
+      213: -4536455888202661663
+    second: 027-Castle03_22
+  - first:
+      213: -3759615826791327692
+    second: 027-Castle03_23
+  - first:
+      213: -7593939162665627167
+    second: 027-Castle03_24
+  - first:
+      213: -1202910390722886393
+    second: 027-Castle03_25
+  - first:
+      213: -6516664147549704575
+    second: 027-Castle03_26
+  - first:
+      213: 11417616589542619
+    second: 027-Castle03_27
+  - first:
+      213: 5314677953966903352
+    second: 027-Castle03_28
+  - first:
+      213: -2211513074137538240
+    second: 027-Castle03_29
+  - first:
+      213: -2503409635441590096
+    second: 027-Castle03_30
+  - first:
+      213: 4533146467343039015
+    second: 027-Castle03_31
+  - first:
+      213: -8693230230577067697
+    second: 027-Castle03_32
+  - first:
+      213: 6609025579715633356
+    second: 027-Castle03_33
+  - first:
+      213: -4485132007542027919
+    second: 027-Castle03_34
+  - first:
+      213: -9086956262486474809
+    second: 027-Castle03_35
+  - first:
+      213: 3074484160936269173
+    second: 027-Castle03_36
+  - first:
+      213: -7778272261027811903
+    second: 027-Castle03_37
+  - first:
+      213: -7061533886434822884
+    second: 027-Castle03_38
+  - first:
+      213: 361832642944753218
+    second: 027-Castle03_39
+  - first:
+      213: -3951890048989190231
+    second: 027-Castle03_40
+  - first:
+      213: -7869247016887944941
+    second: 027-Castle03_41
+  - first:
+      213: 8597347901315134713
+    second: 027-Castle03_42
+  - first:
+      213: -865089268378187762
+    second: 027-Castle03_43
+  - first:
+      213: -1778208716977763048
+    second: 027-Castle03_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 027-Castle03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 607
+        width: 256
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f1a13051db14f40800000000000000
+      internalID: 5711053700426506140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 589
+        width: 94
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321a492573e448fa0800000000000000
+      internalID: -5799424420630716125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_2
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 576
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdad1b0dc6b9c3f10800000000000000
+      internalID: 2250844805438495455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 576
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d9bc8d1e0dd5380800000000000000
+      internalID: -8980792413483459273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 582
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7b0323fa0675ce0800000000000000
+      internalID: -1416557252207134793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 575
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de0d410ffd2f6c80800000000000000
+      internalID: -8327386612723020072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 256
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a33d7c8ec291f70800000000000000
+      internalID: 9158400695531158041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 419
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a813408b2c027540800000000000000
+      internalID: 5004075516937050274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 447
+        width: 32
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a056c314d1c158d0800000000000000
+      internalID: -2859291171794562903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_9
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 449
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a85ea6a3df7f83a0800000000000000
+      internalID: -6660964776846403418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_10
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 419
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966d164f74e8b2360800000000000000
+      internalID: 7145961673447298665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_11
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 419
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bbb25daa52cf310800000000000000
+      internalID: 1440067396502797154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_12
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 422
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72d801d0dcceb3b0800000000000000
+      internalID: -5494729298113146243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 415
+        width: 63
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252928bf1c8f13150800000000000000
+      internalID: 5850730902962999890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 329
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded70297154319600800000000000000
+      internalID: 473216960379780589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 385
+        width: 98
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8005409a2f9bb40800000000000000
+      internalID: 5456659231271815395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 383
+        width: 63
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c116b295bab3b0800000000000000
+      internalID: -5495880753527798482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_17
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 330
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f870ac4e5da9d1e0800000000000000
+      internalID: -2172514724705437455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_18
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 335
+        width: 98
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3a6f43c7b98b5d0800000000000000
+      internalID: -3046514190149311536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_19
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 319
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed2f29a4d1bb78d0800000000000000
+      internalID: -2847486812452082205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_20
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 328
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49db479e638c70f70800000000000000
+      internalID: 9153504905824353684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 267
+        width: 97
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe20459563e4eae0800000000000000
+      internalID: -1520840748709171462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_22
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 267
+        width: 63
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e08374a7654b01c0800000000000000
+      internalID: -4536455888202661663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_23
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 267
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4389a28235923dbc0800000000000000
+      internalID: -3759615826791327692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_24
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 271
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e15363e098ec9690800000000000000
+      internalID: -7593939162665627167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70506587f576e4fe0800000000000000
+      internalID: -1202910390722886393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_26
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 193
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ea6cc0c782095a0800000000000000
+      internalID: -6516664147549704575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 223
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd450050340982000800000000000000
+      internalID: 11417616589542619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_28
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 160
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8301cc5d07781c940800000000000000
+      internalID: 5314677953966903352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 223
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04166ef73902f41e0800000000000000
+      internalID: -2211513074137538240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 162
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0c630433a124dd0800000000000000
+      internalID: -2503409635441590096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_31
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 223
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a7cc4c1b8f8ee30800000000000000
+      internalID: 4533146467343039015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_32
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 223
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4944cbf9217b5780800000000000000
+      internalID: -8693230230577067697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 165
+        width: 60
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0ab66afb9f7bb50800000000000000
+      internalID: 6609025579715633356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_34
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 159
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17909bfc33c91c1c0800000000000000
+      internalID: -4485132007542027919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_35
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 160
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf7bfc8c65a4e180800000000000000
+      internalID: -9086956262486474809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_36
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 185
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575db281e03caaa20800000000000000
+      internalID: 3074484160936269173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_37
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 185
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cda923f6960e0490800000000000000
+      internalID: -7778272261027811903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_38
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 39
+        width: 67
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153ba90854600e90800000000000000
+      internalID: -7061533886434822884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_39
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 95
+        width: 60
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24edcd62fdc750500800000000000000
+      internalID: 361832642944753218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_40
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 142
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7299e30f01829c0800000000000000
+      internalID: -3951890048989190231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_41
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 130
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319779cf781dac290800000000000000
+      internalID: -7869247016887944941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_42
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 127
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b6549d5aef4770800000000000000
+      internalID: 8597347901315134713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_43
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 99
+        width: 65
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08c053d4e59ef3f0800000000000000
+      internalID: -865089268378187762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 027-Castle03_44
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 6
+        width: 67
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d8900e7988257e0800000000000000
+      internalID: -1778208716977763048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      027-Castle03_0: 5711053700426506140
+      027-Castle03_1: -5799424420630716125
+      027-Castle03_10: 7145961673447298665
+      027-Castle03_11: 1440067396502797154
+      027-Castle03_12: -5494729298113146243
+      027-Castle03_13: 5850730902962999890
+      027-Castle03_14: 473216960379780589
+      027-Castle03_15: 5456659231271815395
+      027-Castle03_16: -5495880753527798482
+      027-Castle03_17: -2172514724705437455
+      027-Castle03_18: -3046514190149311536
+      027-Castle03_19: -2847486812452082205
+      027-Castle03_2: 2250844805438495455
+      027-Castle03_20: 9153504905824353684
+      027-Castle03_21: -1520840748709171462
+      027-Castle03_22: -4536455888202661663
+      027-Castle03_23: -3759615826791327692
+      027-Castle03_24: -7593939162665627167
+      027-Castle03_25: -1202910390722886393
+      027-Castle03_26: -6516664147549704575
+      027-Castle03_27: 11417616589542619
+      027-Castle03_28: 5314677953966903352
+      027-Castle03_29: -2211513074137538240
+      027-Castle03_3: -8980792413483459273
+      027-Castle03_30: -2503409635441590096
+      027-Castle03_31: 4533146467343039015
+      027-Castle03_32: -8693230230577067697
+      027-Castle03_33: 6609025579715633356
+      027-Castle03_34: -4485132007542027919
+      027-Castle03_35: -9086956262486474809
+      027-Castle03_36: 3074484160936269173
+      027-Castle03_37: -7778272261027811903
+      027-Castle03_38: -7061533886434822884
+      027-Castle03_39: 361832642944753218
+      027-Castle03_4: -1416557252207134793
+      027-Castle03_40: -3951890048989190231
+      027-Castle03_41: -7869247016887944941
+      027-Castle03_42: 8597347901315134713
+      027-Castle03_43: -865089268378187762
+      027-Castle03_44: -1778208716977763048
+      027-Castle03_5: -8327386612723020072
+      027-Castle03_6: 9158400695531158041
+      027-Castle03_7: 5004075516937050274
+      027-Castle03_8: -2859291171794562903
+      027-Castle03_9: -6660964776846403418
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 7e25c2c3bf981234e993c60b24a607af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4389676053929018374
+    second: 011-PortTown01_0
+  - first:
+      213: -6816683869581664527
+    second: 011-PortTown01_1
+  - first:
+      213: 5225780346508437029
+    second: 011-PortTown01_2
+  - first:
+      213: -1632261353799070326
+    second: 011-PortTown01_3
+  - first:
+      213: 563106422706232055
+    second: 011-PortTown01_4
+  - first:
+      213: 1247637570796837347
+    second: 011-PortTown01_5
+  - first:
+      213: -1573387802545962385
+    second: 011-PortTown01_6
+  - first:
+      213: 8603779122482553761
+    second: 011-PortTown01_7
+  - first:
+      213: -3424280902022462808
+    second: 011-PortTown01_8
+  - first:
+      213: 1695821528735519569
+    second: 011-PortTown01_9
+  - first:
+      213: 8670741403528879596
+    second: 011-PortTown01_10
+  - first:
+      213: -3465478236725531603
+    second: 011-PortTown01_11
+  - first:
+      213: -6752454834809589375
+    second: 011-PortTown01_12
+  - first:
+      213: 1510211612704400630
+    second: 011-PortTown01_13
+  - first:
+      213: -11212759866548959
+    second: 011-PortTown01_14
+  - first:
+      213: 5528214024048295904
+    second: 011-PortTown01_15
+  - first:
+      213: 6630989682128321307
+    second: 011-PortTown01_16
+  - first:
+      213: 6496248080189121062
+    second: 011-PortTown01_17
+  - first:
+      213: -2420999647507955259
+    second: 011-PortTown01_18
+  - first:
+      213: -4297964055848729215
+    second: 011-PortTown01_19
+  - first:
+      213: -2550635056209851358
+    second: 011-PortTown01_20
+  - first:
+      213: 3604745152533792243
+    second: 011-PortTown01_21
+  - first:
+      213: 7644656849979813479
+    second: 011-PortTown01_22
+  - first:
+      213: -869717035460455653
+    second: 011-PortTown01_23
+  - first:
+      213: 5183400124748708307
+    second: 011-PortTown01_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 011-PortTown01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 735
+        width: 256
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6044a711d134bec30800000000000000
+      internalID: 4389676053929018374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 671
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe137f03264661a0800000000000000
+      internalID: -6816683869581664527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 682
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5266adba983b58840800000000000000
+      internalID: 5225780346508437029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 704
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d453262fa0959e0800000000000000
+      internalID: -1632261353799070326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 703
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa5528de4e80d700800000000000000
+      internalID: 563106422706232055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 681
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9d6c7a2cf705110800000000000000
+      internalID: 1247637570796837347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_6
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 703
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62c05731243a2ae0800000000000000
+      internalID: -1573387802545962385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 681
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3ae71f683c66770800000000000000
+      internalID: 8603779122482553761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 704
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a20cc789a28a70d0800000000000000
+      internalID: -3424280902022462808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_9
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 704
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1539dbe02b4c88710800000000000000
+      internalID: 1695821528735519569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_10
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 704
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced5c90fd59a45870800000000000000
+      internalID: 8670741403528879596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 677
+        width: 12
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ca02397e528efc0800000000000000
+      internalID: -3465478236725531603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 677
+        width: 12
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1813e419a167a42a0800000000000000
+      internalID: -6752454834809589375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 671
+        width: 96
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f46ae6d57955f410800000000000000
+      internalID: 1510211612704400630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 682
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dd337ed0a28dff0800000000000000
+      internalID: -11212759866548959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 682
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef3bb97d5928bc40800000000000000
+      internalID: 5528214024048295904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_16
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 682
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bf980cbf1060c50800000000000000
+      internalID: 6630989682128321307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 607
+        width: 96
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6226c78d53f472a50800000000000000
+      internalID: 6496248080189121062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 607
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c141f8c5a1e66ed0800000000000000
+      internalID: -2420999647507955259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_19
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 607
+        width: 96
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1854db976709a54c0800000000000000
+      internalID: -4297964055848729215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 426
+        width: 113
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c04f22ee25a9cd0800000000000000
+      internalID: -2550635056209851358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 447
+        width: 117
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f586921e90a60230800000000000000
+      internalID: 3604745152533792243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_22
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 415
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eadc4e6e6471a60800000000000000
+      internalID: 7644656849979813479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b131646d6f42ee3f0800000000000000
+      internalID: -869717035460455653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-PortTown01_24
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 385
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9bc5c53f22fe740800000000000000
+      internalID: 5183400124748708307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      011-PortTown01_0: 4389676053929018374
+      011-PortTown01_1: -6816683869581664527
+      011-PortTown01_10: 8670741403528879596
+      011-PortTown01_11: -3465478236725531603
+      011-PortTown01_12: -6752454834809589375
+      011-PortTown01_13: 1510211612704400630
+      011-PortTown01_14: -11212759866548959
+      011-PortTown01_15: 5528214024048295904
+      011-PortTown01_16: 6630989682128321307
+      011-PortTown01_17: 6496248080189121062
+      011-PortTown01_18: -2420999647507955259
+      011-PortTown01_19: -4297964055848729215
+      011-PortTown01_2: 5225780346508437029
+      011-PortTown01_20: -2550635056209851358
+      011-PortTown01_21: 3604745152533792243
+      011-PortTown01_22: 7644656849979813479
+      011-PortTown01_23: -869717035460455653
+      011-PortTown01_24: 5183400124748708307
+      011-PortTown01_3: -1632261353799070326
+      011-PortTown01_4: 563106422706232055
+      011-PortTown01_5: 1247637570796837347
+      011-PortTown01_6: -1573387802545962385
+      011-PortTown01_7: 8603779122482553761
+      011-PortTown01_8: -3424280902022462808
+      011-PortTown01_9: 1695821528735519569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

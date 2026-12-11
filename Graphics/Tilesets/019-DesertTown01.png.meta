@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 6cb3327aec63ac7449808a56ae136bf6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -269438370307255461
+    second: 019-DesertTown01_0
+  - first:
+      213: 3169306165019231417
+    second: 019-DesertTown01_1
+  - first:
+      213: -3458868798981587119
+    second: 019-DesertTown01_2
+  - first:
+      213: 6676255891948989735
+    second: 019-DesertTown01_3
+  - first:
+      213: -2080308318985528500
+    second: 019-DesertTown01_4
+  - first:
+      213: -6553221811678536573
+    second: 019-DesertTown01_5
+  - first:
+      213: -4332271742482535641
+    second: 019-DesertTown01_6
+  - first:
+      213: -2756842868163795683
+    second: 019-DesertTown01_7
+  - first:
+      213: 8570732780488807805
+    second: 019-DesertTown01_8
+  - first:
+      213: 8085217247179362091
+    second: 019-DesertTown01_9
+  - first:
+      213: -1217363684561992846
+    second: 019-DesertTown01_10
+  - first:
+      213: -3263788694582990224
+    second: 019-DesertTown01_11
+  - first:
+      213: 7186546302440524520
+    second: 019-DesertTown01_12
+  - first:
+      213: 1488276662784243609
+    second: 019-DesertTown01_13
+  - first:
+      213: -3305005986505873912
+    second: 019-DesertTown01_14
+  - first:
+      213: 8470419249147029983
+    second: 019-DesertTown01_15
+  - first:
+      213: 1722517585404059792
+    second: 019-DesertTown01_16
+  - first:
+      213: -7319686830055407246
+    second: 019-DesertTown01_17
+  - first:
+      213: -6495427939379151087
+    second: 019-DesertTown01_18
+  - first:
+      213: 1042366113461117990
+    second: 019-DesertTown01_19
+  - first:
+      213: -2556288226783203300
+    second: 019-DesertTown01_20
+  - first:
+      213: -3366154703331563617
+    second: 019-DesertTown01_21
+  - first:
+      213: -8307769106786411999
+    second: 019-DesertTown01_22
+  - first:
+      213: -3673628698075172363
+    second: 019-DesertTown01_23
+  - first:
+      213: 2468345326035197586
+    second: 019-DesertTown01_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 019-DesertTown01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 639
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53d9f0da33c24cf0800000000000000
+      internalID: -269438370307255461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 671
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b44d665a23abfb20800000000000000
+      internalID: 3169306165019231417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 674
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f35083721afffc0800000000000000
+      internalID: -3458868798981587119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 671
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d6a358c53d6ac50800000000000000
+      internalID: 6676255891948989735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 640
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd3971b924123e0800000000000000
+      internalID: -2080308318985528500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_5
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 615
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c1f849b774e05a0800000000000000
+      internalID: -6553221811678536573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_6
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 640
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72badd6bdcda0e3c0800000000000000
+      internalID: -4332271742482535641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 639
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15278d840abdb9d0800000000000000
+      internalID: -2756842868163795683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_8
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 639
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75d4dddd0c51f670800000000000000
+      internalID: 8570732780488807805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_9
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 589
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fccfdbf36743070800000000000000
+      internalID: 8085217247179362091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 583
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273c833cd2e0b1fe0800000000000000
+      internalID: -1217363684561992846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 578
+        width: 19
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae17d7971b4b2d0800000000000000
+      internalID: -3263788694582990224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 578
+        width: 18
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea4dde39cdbbb360800000000000000
+      internalID: 7186546302440524520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 583
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99732c45dbb67a410800000000000000
+      internalID: 1488276662784243609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_14
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 583
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80627c1e0924222d0800000000000000
+      internalID: -3305005986505873912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 193
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd92a0ccd69fc8570800000000000000
+      internalID: 8470419249147029983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 543
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906f5d1e9c97e710800000000000000
+      internalID: 1722517585404059792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_17
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 543
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27141730c9f3b6a90800000000000000
+      internalID: -7319686830055407246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_18
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 519
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f782114ba9bd5a0800000000000000
+      internalID: -6495427939379151087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_19
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 447
+        width: 27
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62421ce157a377e00800000000000000
+      internalID: 1042366113461117990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_20
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 447
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10f21bc66d368cd0800000000000000
+      internalID: -2556288226783203300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9769e8c1240941d0800000000000000
+      internalID: -3366154703331563617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 287
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a180a8300e4bc80800000000000000
+      internalID: -8307769106786411999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_23
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 287
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f17c8ea926a40dc0800000000000000
+      internalID: -3673628698075172363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-DesertTown01_24
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 287
+        width: 109
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ed2550ff2514220800000000000000
+      internalID: 2468345326035197586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      019-DesertTown01_0: -269438370307255461
+      019-DesertTown01_1: 3169306165019231417
+      019-DesertTown01_10: -1217363684561992846
+      019-DesertTown01_11: -3263788694582990224
+      019-DesertTown01_12: 7186546302440524520
+      019-DesertTown01_13: 1488276662784243609
+      019-DesertTown01_14: -3305005986505873912
+      019-DesertTown01_15: 8470419249147029983
+      019-DesertTown01_16: 1722517585404059792
+      019-DesertTown01_17: -7319686830055407246
+      019-DesertTown01_18: -6495427939379151087
+      019-DesertTown01_19: 1042366113461117990
+      019-DesertTown01_2: -3458868798981587119
+      019-DesertTown01_20: -2556288226783203300
+      019-DesertTown01_21: -3366154703331563617
+      019-DesertTown01_22: -8307769106786411999
+      019-DesertTown01_23: -3673628698075172363
+      019-DesertTown01_24: 2468345326035197586
+      019-DesertTown01_3: 6676255891948989735
+      019-DesertTown01_4: -2080308318985528500
+      019-DesertTown01_5: -6553221811678536573
+      019-DesertTown01_6: -4332271742482535641
+      019-DesertTown01_7: -2756842868163795683
+      019-DesertTown01_8: 8570732780488807805
+      019-DesertTown01_9: 8085217247179362091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

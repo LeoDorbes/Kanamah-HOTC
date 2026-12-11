@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: c5c708a3917799640b9b1f05775fc265
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7249187934568439464
+    second: 037-Fort01_0
+  - first:
+      213: -7812281327632024753
+    second: 037-Fort01_1
+  - first:
+      213: 2135375128974212906
+    second: 037-Fort01_2
+  - first:
+      213: -6693693608840933760
+    second: 037-Fort01_3
+  - first:
+      213: 3349011090744829290
+    second: 037-Fort01_4
+  - first:
+      213: 3638678173844560360
+    second: 037-Fort01_5
+  - first:
+      213: 1447130661420579208
+    second: 037-Fort01_6
+  - first:
+      213: -4708397847411018375
+    second: 037-Fort01_7
+  - first:
+      213: 8641996467126558520
+    second: 037-Fort01_8
+  - first:
+      213: -5924321831536974651
+    second: 037-Fort01_9
+  - first:
+      213: 5724808856559898396
+    second: 037-Fort01_10
+  - first:
+      213: 1928714595836867845
+    second: 037-Fort01_11
+  - first:
+      213: 267298254027875498
+    second: 037-Fort01_12
+  - first:
+      213: 1513351759996324056
+    second: 037-Fort01_13
+  - first:
+      213: -5403855770929085396
+    second: 037-Fort01_14
+  - first:
+      213: -6542752843732687748
+    second: 037-Fort01_15
+  - first:
+      213: -3746309711309339057
+    second: 037-Fort01_16
+  - first:
+      213: -1058950657398867562
+    second: 037-Fort01_17
+  - first:
+      213: -6780568145997450267
+    second: 037-Fort01_18
+  - first:
+      213: -2630540070281262438
+    second: 037-Fort01_19
+  - first:
+      213: 2728668430255136184
+    second: 037-Fort01_20
+  - first:
+      213: -3377104825699498081
+    second: 037-Fort01_21
+  - first:
+      213: 721719257862166095
+    second: 037-Fort01_22
+  - first:
+      213: -8581120894994307469
+    second: 037-Fort01_23
+  - first:
+      213: -6529874414175855053
+    second: 037-Fort01_24
+  - first:
+      213: -4143614327232222759
+    second: 037-Fort01_25
+  - first:
+      213: 5757903589094104939
+    second: 037-Fort01_26
+  - first:
+      213: -515053381802928593
+    second: 037-Fort01_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 037-Fort01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aedff5c40a4a9460800000000000000
+      internalID: 7249187934568439464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 939
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b73151683359390800000000000000
+      internalID: -7812281327632024753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 947
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f36b8bd5062ad10800000000000000
+      internalID: 2135375128974212906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 895
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ecbb1a0293b13a0800000000000000
+      internalID: -6693693608840933760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 909
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6560bcd7d31a7e20800000000000000
+      internalID: 3349011090744829290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_5
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 895
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d8f3458e2f7230800000000000000
+      internalID: 3638678173844560360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 927
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889bc895bad351410800000000000000
+      internalID: 1447130661420579208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 911
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9753adb9a1968aeb0800000000000000
+      internalID: -4708397847411018375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_8
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 909
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f5245eff98ee770800000000000000
+      internalID: 8641996467126558520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 543
+        width: 256
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4a520cea498cda0800000000000000
+      internalID: -5924321831536974651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_10
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 462
+        width: 33
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f434ed25b927f40800000000000000
+      internalID: 5724808856559898396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 455
+        width: 33
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505b7f5c4bb24ca10800000000000000
+      internalID: 1928714595836867845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 129
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4e9688852a5b300800000000000000
+      internalID: 267298254027875498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 448
+        width: 34
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d80bca5861800510800000000000000
+      internalID: 1513351759996324056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 383
+        width: 117
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24c354aec5a105b0800000000000000
+      internalID: -5403855770929085396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 225
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74e22024f87335a0800000000000000
+      internalID: -6542752843732687748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_16
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 275
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f468fc69a2f620cc0800000000000000
+      internalID: -3746309711309339057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_17
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 95
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699f217dcf9dd41f0800000000000000
+      internalID: -1058950657398867562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_18
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 211
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e33e7a323596e1a0800000000000000
+      internalID: -6780568145997450267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_19
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 96
+        width: 9
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a44774eb17e7bd0800000000000000
+      internalID: -2630540070281262438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_20
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 96
+        width: 9
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd1e2fea7d2ed520800000000000000
+      internalID: 2728668430255136184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 148
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f978ceebd0d1221d0800000000000000
+      internalID: -3377104825699498081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 95
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46de6857df040a00800000000000000
+      internalID: 721719257862166095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_23
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 10
+        width: 97
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376ae2fb20cb9e880800000000000000
+      internalID: -8581120894994307469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ed22b21d93165a0800000000000000
+      internalID: -6529874414175855053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_25
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 7
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9aa1329bcee76c0800000000000000
+      internalID: -4143614327232222759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 8
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f96eebece28ef40800000000000000
+      internalID: 5757903589094104939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 037-Fort01_27
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 17
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26d5499da92ad8f0800000000000000
+      internalID: -515053381802928593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      037-Fort01_0: 7249187934568439464
+      037-Fort01_1: -7812281327632024753
+      037-Fort01_10: 5724808856559898396
+      037-Fort01_11: 1928714595836867845
+      037-Fort01_12: 267298254027875498
+      037-Fort01_13: 1513351759996324056
+      037-Fort01_14: -5403855770929085396
+      037-Fort01_15: -6542752843732687748
+      037-Fort01_16: -3746309711309339057
+      037-Fort01_17: -1058950657398867562
+      037-Fort01_18: -6780568145997450267
+      037-Fort01_19: -2630540070281262438
+      037-Fort01_2: 2135375128974212906
+      037-Fort01_20: 2728668430255136184
+      037-Fort01_21: -3377104825699498081
+      037-Fort01_22: 721719257862166095
+      037-Fort01_23: -8581120894994307469
+      037-Fort01_24: -6529874414175855053
+      037-Fort01_25: -4143614327232222759
+      037-Fort01_26: 5757903589094104939
+      037-Fort01_27: -515053381802928593
+      037-Fort01_3: -6693693608840933760
+      037-Fort01_4: 3349011090744829290
+      037-Fort01_5: 3638678173844560360
+      037-Fort01_6: 1447130661420579208
+      037-Fort01_7: -4708397847411018375
+      037-Fort01_8: 8641996467126558520
+      037-Fort01_9: -5924321831536974651
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

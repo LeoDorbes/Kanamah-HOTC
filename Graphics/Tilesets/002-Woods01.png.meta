@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: 51aea7b5b92470447b899122037f27ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7001220397979388905
+    second: 002-Woods01_0
+  - first:
+      213: 1932772553431782194
+    second: 002-Woods01_1
+  - first:
+      213: -5268826671350466395
+    second: 002-Woods01_2
+  - first:
+      213: -8972108211546005987
+    second: 002-Woods01_3
+  - first:
+      213: -3516126631370202212
+    second: 002-Woods01_4
+  - first:
+      213: -1111855441250923587
+    second: 002-Woods01_5
+  - first:
+      213: 4973444731769001892
+    second: 002-Woods01_6
+  - first:
+      213: -8428882709285998287
+    second: 002-Woods01_7
+  - first:
+      213: 1748720011250180281
+    second: 002-Woods01_8
+  - first:
+      213: 5234420471698756917
+    second: 002-Woods01_9
+  - first:
+      213: 6817476446615602289
+    second: 002-Woods01_10
+  - first:
+      213: -6275228191466259899
+    second: 002-Woods01_11
+  - first:
+      213: -7566366525409164320
+    second: 002-Woods01_12
+  - first:
+      213: 2626299463786278368
+    second: 002-Woods01_13
+  - first:
+      213: -4012011322578845914
+    second: 002-Woods01_14
+  - first:
+      213: -8765683917106545141
+    second: 002-Woods01_15
+  - first:
+      213: -2936418410277818250
+    second: 002-Woods01_16
+  - first:
+      213: 6688982208443104543
+    second: 002-Woods01_17
+  - first:
+      213: -2327021172319239358
+    second: 002-Woods01_18
+  - first:
+      213: 2200923681458194287
+    second: 002-Woods01_19
+  - first:
+      213: -7933402806166466797
+    second: 002-Woods01_20
+  - first:
+      213: 3345314651123791792
+    second: 002-Woods01_21
+  - first:
+      213: 394447950749391346
+    second: 002-Woods01_22
+  - first:
+      213: 9115478525182651127
+    second: 002-Woods01_23
+  - first:
+      213: 5015681138447400275
+    second: 002-Woods01_24
+  - first:
+      213: -4610353299904726809
+    second: 002-Woods01_25
+  - first:
+      213: 2638937687552473095
+    second: 002-Woods01_26
+  - first:
+      213: 8874867898513739407
+    second: 002-Woods01_27
+  - first:
+      213: 6060670471149534146
+    second: 002-Woods01_28
+  - first:
+      213: -702262288881643572
+    second: 002-Woods01_29
+  - first:
+      213: -7002337954648111672
+    second: 002-Woods01_30
+  - first:
+      213: 5924783205658766064
+    second: 002-Woods01_31
+  - first:
+      213: -2525965865102279947
+    second: 002-Woods01_32
+  - first:
+      213: -2377670373659144471
+    second: 002-Woods01_33
+  - first:
+      213: 7458064324253223300
+    second: 002-Woods01_34
+  - first:
+      213: -282862187844971718
+    second: 002-Woods01_35
+  - first:
+      213: -3234221670111827417
+    second: 002-Woods01_36
+  - first:
+      213: 2349724107936344808
+    second: 002-Woods01_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 002-Woods01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 735
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebc7cf9bd4592160800000000000000
+      internalID: 7001220397979388905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 784
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2331de6a56692da10800000000000000
+      internalID: 1932772553431782194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 769
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a83d0fce0e51e6b0800000000000000
+      internalID: -5268826671350466395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_3
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 767
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e5f6c2e1bac7380800000000000000
+      internalID: -8972108211546005987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_4
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 768
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9363ef3575343fc0800000000000000
+      internalID: -3516126631370202212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 795
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb47a6fd55e190f0800000000000000
+      internalID: -1111855441250923587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_6
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 793
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7112312a9350540800000000000000
+      internalID: 4973444731769001892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_7
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 770
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131739385d7960b80800000000000000
+      internalID: -8428882709285998287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_8
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 767
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b02f2ac593b44810800000000000000
+      internalID: 1748720011250180281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_9
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 769
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53513a49fa564a840800000000000000
+      internalID: 5234420471698756917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_10
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 777
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1748d1925ba8c9e50800000000000000
+      internalID: 6817476446615602289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_11
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 767
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54af22b1539e9e8a0800000000000000
+      internalID: -6275228191466259899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_12
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 755
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e38494cbbddef690800000000000000
+      internalID: -7566366525409164320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_13
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 743
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eda7c4927d727420800000000000000
+      internalID: 2626299463786278368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_14
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 735
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fb7da65f87258c0800000000000000
+      internalID: -4012011322578845914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_15
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 736
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e72838be80a5680800000000000000
+      internalID: -8765683917106545141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 754
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670397f730fbf37d0800000000000000
+      internalID: -2936418410277818250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_17
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 719
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1db82bf0e904dc50800000000000000
+      internalID: 6688982208443104543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_18
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 735
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2434917a292c4bfd0800000000000000
+      internalID: -2327021172319239358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_19
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 735
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f678f036d604b8e10800000000000000
+      internalID: 2200923681458194287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_20
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 739
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f4c564e24e6e190800000000000000
+      internalID: -7933402806166466797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 742
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7b42273f1fc6e20800000000000000
+      internalID: 3345314651123791792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 708
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f95cc2425c597500800000000000000
+      internalID: 394447950749391346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 705
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faa63b3c6fa08e70800000000000000
+      internalID: 9115478525182651127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_24
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 711
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35db8c3db674b9540800000000000000
+      internalID: 5015681138447400275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 720
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8f026b91cb400c0800000000000000
+      internalID: -4610353299904726809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_26
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 709
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708b4fa58d36f9420800000000000000
+      internalID: 2638937687552473095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_27
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 709
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ecd67255dd92b70800000000000000
+      internalID: 8874867898513739407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_28
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 707
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb3195cea3db1450800000000000000
+      internalID: 6060670471149534146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_29
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 704
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf8e044b201146f0800000000000000
+      internalID: -702262288881643572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_30
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 415
+        width: 161
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5c6ffeab2b2de90800000000000000
+      internalID: -7002337954648111672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_31
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 704
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faad784fee093250800000000000000
+      internalID: 5924783205658766064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 614
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faf0d7cd67f1fcd0800000000000000
+      internalID: -2525965865102279947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 447
+        width: 124
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee83118461d00fd0800000000000000
+      internalID: -2377670373659144471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_34
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 352
+        width: 32
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48980270dfd508760800000000000000
+      internalID: 7458064324253223300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_35
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 319
+        width: 159
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a335c1db652131cf0800000000000000
+      internalID: -282862187844971718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_36
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 319
+        width: 32
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a2d14d68cbd13d0800000000000000
+      internalID: -3234221670111827417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 002-Woods01_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 256
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa7b570a5eb9020800000000000000
+      internalID: 2349724107936344808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      002-Woods01_0: 7001220397979388905
+      002-Woods01_1: 1932772553431782194
+      002-Woods01_10: 6817476446615602289
+      002-Woods01_11: -6275228191466259899
+      002-Woods01_12: -7566366525409164320
+      002-Woods01_13: 2626299463786278368
+      002-Woods01_14: -4012011322578845914
+      002-Woods01_15: -8765683917106545141
+      002-Woods01_16: -2936418410277818250
+      002-Woods01_17: 6688982208443104543
+      002-Woods01_18: -2327021172319239358
+      002-Woods01_19: 2200923681458194287
+      002-Woods01_2: -5268826671350466395
+      002-Woods01_20: -7933402806166466797
+      002-Woods01_21: 3345314651123791792
+      002-Woods01_22: 394447950749391346
+      002-Woods01_23: 9115478525182651127
+      002-Woods01_24: 5015681138447400275
+      002-Woods01_25: -4610353299904726809
+      002-Woods01_26: 2638937687552473095
+      002-Woods01_27: 8874867898513739407
+      002-Woods01_28: 6060670471149534146
+      002-Woods01_29: -702262288881643572
+      002-Woods01_3: -8972108211546005987
+      002-Woods01_30: -7002337954648111672
+      002-Woods01_31: 5924783205658766064
+      002-Woods01_32: -2525965865102279947
+      002-Woods01_33: -2377670373659144471
+      002-Woods01_34: 7458064324253223300
+      002-Woods01_35: -282862187844971718
+      002-Woods01_36: -3234221670111827417
+      002-Woods01_37: 2349724107936344808
+      002-Woods01_4: -3516126631370202212
+      002-Woods01_5: -1111855441250923587
+      002-Woods01_6: 4973444731769001892
+      002-Woods01_7: -8428882709285998287
+      002-Woods01_8: 1748720011250180281
+      002-Woods01_9: 5234420471698756917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

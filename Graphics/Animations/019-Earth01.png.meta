@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: a011929eebd38964086b5b222ee2fa65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4810367912368604450
+    second: 019-Earth01_0
+  - first:
+      213: -2441164807328328669
+    second: 019-Earth01_1
+  - first:
+      213: 6871406977268388009
+    second: 019-Earth01_2
+  - first:
+      213: -4646617734708279589
+    second: 019-Earth01_3
+  - first:
+      213: -2674393360236018222
+    second: 019-Earth01_4
+  - first:
+      213: -112782969100717142
+    second: 019-Earth01_5
+  - first:
+      213: 2045406906725686963
+    second: 019-Earth01_6
+  - first:
+      213: -6001488283795017488
+    second: 019-Earth01_7
+  - first:
+      213: -1304004206014749900
+    second: 019-Earth01_8
+  - first:
+      213: 158534878594330847
+    second: 019-Earth01_9
+  - first:
+      213: 96775815179606845
+    second: 019-Earth01_10
+  - first:
+      213: -5498385586466882147
+    second: 019-Earth01_11
+  - first:
+      213: 1172118869095117393
+    second: 019-Earth01_12
+  - first:
+      213: 6316052543028227893
+    second: 019-Earth01_13
+  - first:
+      213: 1915781626625219364
+    second: 019-Earth01_14
+  - first:
+      213: 511324502504023332
+    second: 019-Earth01_15
+  - first:
+      213: -8990534467214490476
+    second: 019-Earth01_16
+  - first:
+      213: 1763769783301609217
+    second: 019-Earth01_17
+  - first:
+      213: -2730385182787931897
+    second: 019-Earth01_18
+  - first:
+      213: 3164492889550759229
+    second: 019-Earth01_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 019-Earth01_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 322
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaf450ced32e3db0800000000000000
+      internalID: -4810367912368604450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_1
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 254
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3249205aa8d3f1ed0800000000000000
+      internalID: -2441164807328328669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 243
+        width: 18
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a019335d342c5f50800000000000000
+      internalID: 6871406977268388009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 268
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6cea30ac5e38fb0800000000000000
+      internalID: -4646617734708279589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_4
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 192
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5087d8865a2ead0800000000000000
+      internalID: -2674393360236018222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_5
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 192
+        width: 140
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3b906bc705f6ef0800000000000000
+      internalID: -112782969100717142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_6
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 192
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bed380aebeb26c10800000000000000
+      internalID: 2045406906725686963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 195
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0bab0043e66bca0800000000000000
+      internalID: -6001488283795017488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 143
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43320e2651f37ede0800000000000000
+      internalID: -1304004206014749900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_9
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 143
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0ff13d1aa333200800000000000000
+      internalID: 158534878594330847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_10
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 110
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b11a65711d75100800000000000000
+      internalID: 96775815179606845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_11
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 117
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d7388d07fc1b3b0800000000000000
+      internalID: -5498385586466882147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_12
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 114
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15272fab6e3344010800000000000000
+      internalID: 1172118869095117393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 99
+        width: 63
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f66e1f25027a750800000000000000
+      internalID: 6316052543028227893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_14
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 66
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b573a3d39369a10800000000000000
+      internalID: 1915781626625219364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_15
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 86
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425a4b80de6981700800000000000000
+      internalID: 511324502504023332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 43
+        width: 12
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49446c439843b3380800000000000000
+      internalID: -8990534467214490476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_17
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 53
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1079247e54b2a7810800000000000000
+      internalID: 1763769783301609217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_18
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7017fe77429bb1ad0800000000000000
+      internalID: -2730385182787931897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 019-Earth01_19
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d352cef44898aeb20800000000000000
+      internalID: 3164492889550759229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      019-Earth01_0: -4810367912368604450
+      019-Earth01_1: -2441164807328328669
+      019-Earth01_10: 96775815179606845
+      019-Earth01_11: -5498385586466882147
+      019-Earth01_12: 1172118869095117393
+      019-Earth01_13: 6316052543028227893
+      019-Earth01_14: 1915781626625219364
+      019-Earth01_15: 511324502504023332
+      019-Earth01_16: -8990534467214490476
+      019-Earth01_17: 1763769783301609217
+      019-Earth01_18: -2730385182787931897
+      019-Earth01_19: 3164492889550759229
+      019-Earth01_2: 6871406977268388009
+      019-Earth01_3: -4646617734708279589
+      019-Earth01_4: -2674393360236018222
+      019-Earth01_5: -112782969100717142
+      019-Earth01_6: 2045406906725686963
+      019-Earth01_7: -6001488283795017488
+      019-Earth01_8: -1304004206014749900
+      019-Earth01_9: 158534878594330847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

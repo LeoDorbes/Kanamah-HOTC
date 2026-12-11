@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: 806e855e23c241442ac56aac0092afc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2796563719562358419
+    second: 016-ForestTown02_0
+  - first:
+      213: 8018729838860759614
+    second: 016-ForestTown02_1
+  - first:
+      213: 3044762058973979
+    second: 016-ForestTown02_2
+  - first:
+      213: -3891273788438603112
+    second: 016-ForestTown02_3
+  - first:
+      213: -4064166026819075764
+    second: 016-ForestTown02_4
+  - first:
+      213: 5705073058733048548
+    second: 016-ForestTown02_5
+  - first:
+      213: -6329808983327005890
+    second: 016-ForestTown02_6
+  - first:
+      213: 501883519948987084
+    second: 016-ForestTown02_7
+  - first:
+      213: 1161158102587108370
+    second: 016-ForestTown02_8
+  - first:
+      213: 5165407965787116957
+    second: 016-ForestTown02_9
+  - first:
+      213: 3171972383510746625
+    second: 016-ForestTown02_10
+  - first:
+      213: 6816002802377878331
+    second: 016-ForestTown02_11
+  - first:
+      213: 6500867820912774677
+    second: 016-ForestTown02_12
+  - first:
+      213: -1254553785883220344
+    second: 016-ForestTown02_13
+  - first:
+      213: -8548103658316376483
+    second: 016-ForestTown02_14
+  - first:
+      213: 6749512144574681887
+    second: 016-ForestTown02_15
+  - first:
+      213: -6919734179296809444
+    second: 016-ForestTown02_16
+  - first:
+      213: 595911213124838218
+    second: 016-ForestTown02_17
+  - first:
+      213: -7629273158430380308
+    second: 016-ForestTown02_18
+  - first:
+      213: -810384836268712154
+    second: 016-ForestTown02_19
+  - first:
+      213: 9062067432815335532
+    second: 016-ForestTown02_20
+  - first:
+      213: -2663198941370459676
+    second: 016-ForestTown02_21
+  - first:
+      213: -8088706965480314087
+    second: 016-ForestTown02_22
+  - first:
+      213: -683253474464161498
+    second: 016-ForestTown02_23
+  - first:
+      213: -2007611825955075914
+    second: 016-ForestTown02_24
+  - first:
+      213: -6238934428483874476
+    second: 016-ForestTown02_25
+  - first:
+      213: -7140534180510774490
+    second: 016-ForestTown02_26
+  - first:
+      213: 1197313410382994264
+    second: 016-ForestTown02_27
+  - first:
+      213: -4347048558927845867
+    second: 016-ForestTown02_28
+  - first:
+      213: -994847125577711680
+    second: 016-ForestTown02_29
+  - first:
+      213: -356294021018742644
+    second: 016-ForestTown02_30
+  - first:
+      213: -6616485187966537271
+    second: 016-ForestTown02_31
+  - first:
+      213: 4285163999276634136
+    second: 016-ForestTown02_32
+  - first:
+      213: 6648982515491749463
+    second: 016-ForestTown02_33
+  - first:
+      213: 6298002650152493395
+    second: 016-ForestTown02_34
+  - first:
+      213: -621842963514753080
+    second: 016-ForestTown02_35
+  - first:
+      213: -5848676944648077041
+    second: 016-ForestTown02_36
+  - first:
+      213: 758284280628402621
+    second: 016-ForestTown02_37
+  - first:
+      213: 6383681792998331485
+    second: 016-ForestTown02_38
+  - first:
+      213: 5689375278629255811
+    second: 016-ForestTown02_39
+  - first:
+      213: -3645876831738312313
+    second: 016-ForestTown02_40
+  - first:
+      213: -3736897241941820712
+    second: 016-ForestTown02_41
+  - first:
+      213: -489632561861816834
+    second: 016-ForestTown02_42
+  - first:
+      213: 4720722908168154792
+    second: 016-ForestTown02_43
+  - first:
+      213: -1628935609277755273
+    second: 016-ForestTown02_44
+  - first:
+      213: -278852327512310553
+    second: 016-ForestTown02_45
+  - first:
+      213: 1891263260546556399
+    second: 016-ForestTown02_46
+  - first:
+      213: 6816140746401720993
+    second: 016-ForestTown02_47
+  - first:
+      213: -5215512473441250643
+    second: 016-ForestTown02_48
+  - first:
+      213: -6480240557410827902
+    second: 016-ForestTown02_49
+  - first:
+      213: 7169001071305735128
+    second: 016-ForestTown02_50
+  - first:
+      213: 8223680038831895791
+    second: 016-ForestTown02_51
+  - first:
+      213: 1836679628447280093
+    second: 016-ForestTown02_52
+  - first:
+      213: 2527823678103143549
+    second: 016-ForestTown02_53
+  - first:
+      213: -7166099294388938749
+    second: 016-ForestTown02_54
+  - first:
+      213: -8949285508058316101
+    second: 016-ForestTown02_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 016-ForestTown02_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 667
+        width: 225
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d619db72d1c9039d0800000000000000
+      internalID: -2796563719562358419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 714
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32fe1bad40484f60800000000000000
+      internalID: 8018729838860759614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_2
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 684
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1363f8e131da0000800000000000000
+      internalID: 3044762058973979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_3
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 644
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a14543b1b6ff9c0800000000000000
+      internalID: -3891273788438603112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 556
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c410d3f088e2997c0800000000000000
+      internalID: -4064166026819075764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 429
+        width: 128
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e24f6b58bd7c2f40800000000000000
+      internalID: 5705073058733048548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 590
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33a7b434400828a0800000000000000
+      internalID: -6329808983327005890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_7
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 590
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca9e2df66c07f600800000000000000
+      internalID: 501883519948987084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_8
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 465
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c65c864234d1010800000000000000
+      internalID: 1161158102587108370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 479
+        width: 25
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95d6b86d273fa740800000000000000
+      internalID: 5165407965787116957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 415
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106d184b31c150c20800000000000000
+      internalID: 3171972383510746625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_11
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 447
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3beccf9f6e479e50800000000000000
+      internalID: 6816002802377878331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 369
+        width: 58
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e064d07d8b73a50800000000000000
+      internalID: 6500867820912774677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 415
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8862fc88afde69ee0800000000000000
+      internalID: -1254553785883220344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_14
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 369
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56d5d633090f5980800000000000000
+      internalID: -8548103658316376483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 415
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f131f88f8851bad50800000000000000
+      internalID: 6749512144574681887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 365
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e62ee1d6a28ff90800000000000000
+      internalID: -6919734179296809444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_17
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 383
+        width: 47
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a436aff471a154800800000000000000
+      internalID: 595911213124838218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 354
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceea559eb706f1690800000000000000
+      internalID: -7629273158430380308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 352
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f17d6f84fe0c4f0800000000000000
+      internalID: -810384836268712154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_20
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 353
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c681897315ee2cd70800000000000000
+      internalID: 9062067432815335532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_21
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 354
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9da6d4caa6a0bd0800000000000000
+      internalID: -2663198941370459676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 324
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b6156eed32fbf80800000000000000
+      internalID: -8088706965480314087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 320
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6212303c5989486f0800000000000000
+      internalID: -683253474464161498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_24
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8031b5ea78324e0800000000000000
+      internalID: -2007611825955075914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_25
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 271
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451934d413ada69a0800000000000000
+      internalID: -6238934428483874476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_26
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 305
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bce18bef9b7ec90800000000000000
+      internalID: -7140534180510774490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 307
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b90bef336bd9010800000000000000
+      internalID: 1197313410382994264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_28
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 304
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5166bb70e5e2ca3c0800000000000000
+      internalID: -4347048558927845867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_29
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 269
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf3f1a6fc79132f0800000000000000
+      internalID: -994847125577711680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 272
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c801591c9703e0bf0800000000000000
+      internalID: -356294021018742644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_31
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 274
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1fe95f6c58d24a0800000000000000
+      internalID: -6616485187966537271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 258
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8101d2d14f5f77b30800000000000000
+      internalID: 4285163999276634136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_33
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 159
+        width: 51
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e3ba9be5ee54c50800000000000000
+      internalID: 6648982515491749463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_34
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 167
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351eec4ca00076750800000000000000
+      internalID: 6298002650152493395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_35
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 167
+        width: 34
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf70ad8e15ce57f0800000000000000
+      internalID: -621842963514753080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_36
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 73
+        width: 25
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f010c347e4355dea0800000000000000
+      internalID: -5848676944648077041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_37
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 105
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db95e912987f58a00800000000000000
+      internalID: 758284280628402621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_38
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 95
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d545bceb4c4679850800000000000000
+      internalID: 6383681792998331485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_39
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 111
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38af59c1ca8b4fe40800000000000000
+      internalID: 5689375278629255811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_40
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 134
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7894965965e376dc0800000000000000
+      internalID: -3645876831738312313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_41
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 100
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dabbe3e1cfd32cc0800000000000000
+      internalID: -3736897241941820712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_42
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 71
+        width: 61
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd03c777c97439f0800000000000000
+      internalID: -489632561861816834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_43
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 67
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae69683970638140800000000000000
+      internalID: 4720722908168154792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_44
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 67
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770d30f91bbd469e0800000000000000
+      internalID: -1628935609277755273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_45
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 65
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec76d91941512cf0800000000000000
+      internalID: -278852327512310553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_46
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 64
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1ef954aed1f3a10800000000000000
+      internalID: 1891263260546556399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_47
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 65
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa275835ebc79e50800000000000000
+      internalID: 6816140746401720993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_48
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 7
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da25ae2d907ce97b0800000000000000
+      internalID: -5215512473441250643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_49
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 3
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c27cfb8f8116a0800000000000000
+      internalID: -6480240557410827902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_50
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbb299cd786d7360800000000000000
+      internalID: 7169001071305735128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_51
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 18
+        width: 20
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4bb05ac61602270800000000000000
+      internalID: 8223680038831895791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_52
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 42
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbebc314623d7910800000000000000
+      internalID: 1836679628447280093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_53
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 34
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74c8240e32a41320800000000000000
+      internalID: 2527823678103143549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_54
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30815ccc8a6ec8c90800000000000000
+      internalID: -7166099294388938749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 016-ForestTown02_55
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb202aaee30cdc380800000000000000
+      internalID: -8949285508058316101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      016-ForestTown02_0: -2796563719562358419
+      016-ForestTown02_1: 8018729838860759614
+      016-ForestTown02_10: 3171972383510746625
+      016-ForestTown02_11: 6816002802377878331
+      016-ForestTown02_12: 6500867820912774677
+      016-ForestTown02_13: -1254553785883220344
+      016-ForestTown02_14: -8548103658316376483
+      016-ForestTown02_15: 6749512144574681887
+      016-ForestTown02_16: -6919734179296809444
+      016-ForestTown02_17: 595911213124838218
+      016-ForestTown02_18: -7629273158430380308
+      016-ForestTown02_19: -810384836268712154
+      016-ForestTown02_2: 3044762058973979
+      016-ForestTown02_20: 9062067432815335532
+      016-ForestTown02_21: -2663198941370459676
+      016-ForestTown02_22: -8088706965480314087
+      016-ForestTown02_23: -683253474464161498
+      016-ForestTown02_24: -2007611825955075914
+      016-ForestTown02_25: -6238934428483874476
+      016-ForestTown02_26: -7140534180510774490
+      016-ForestTown02_27: 1197313410382994264
+      016-ForestTown02_28: -4347048558927845867
+      016-ForestTown02_29: -994847125577711680
+      016-ForestTown02_3: -3891273788438603112
+      016-ForestTown02_30: -356294021018742644
+      016-ForestTown02_31: -6616485187966537271
+      016-ForestTown02_32: 4285163999276634136
+      016-ForestTown02_33: 6648982515491749463
+      016-ForestTown02_34: 6298002650152493395
+      016-ForestTown02_35: -621842963514753080
+      016-ForestTown02_36: -5848676944648077041
+      016-ForestTown02_37: 758284280628402621
+      016-ForestTown02_38: 6383681792998331485
+      016-ForestTown02_39: 5689375278629255811
+      016-ForestTown02_4: -4064166026819075764
+      016-ForestTown02_40: -3645876831738312313
+      016-ForestTown02_41: -3736897241941820712
+      016-ForestTown02_42: -489632561861816834
+      016-ForestTown02_43: 4720722908168154792
+      016-ForestTown02_44: -1628935609277755273
+      016-ForestTown02_45: -278852327512310553
+      016-ForestTown02_46: 1891263260546556399
+      016-ForestTown02_47: 6816140746401720993
+      016-ForestTown02_48: -5215512473441250643
+      016-ForestTown02_49: -6480240557410827902
+      016-ForestTown02_5: 5705073058733048548
+      016-ForestTown02_50: 7169001071305735128
+      016-ForestTown02_51: 8223680038831895791
+      016-ForestTown02_52: 1836679628447280093
+      016-ForestTown02_53: 2527823678103143549
+      016-ForestTown02_54: -7166099294388938749
+      016-ForestTown02_55: -8949285508058316101
+      016-ForestTown02_6: -6329808983327005890
+      016-ForestTown02_7: 501883519948987084
+      016-ForestTown02_8: 1161158102587108370
+      016-ForestTown02_9: 5165407965787116957
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

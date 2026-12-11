@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: caf8d27ae1a01444f960f3d1dde71640
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6779158444969612314
+    second: 031-Ship02_0
+  - first:
+      213: -5252483413909563126
+    second: 031-Ship02_1
+  - first:
+      213: 3388546355750026600
+    second: 031-Ship02_2
+  - first:
+      213: 4366139025274556327
+    second: 031-Ship02_3
+  - first:
+      213: 5833110760094901402
+    second: 031-Ship02_4
+  - first:
+      213: -5388721488754079950
+    second: 031-Ship02_5
+  - first:
+      213: -1569077441668964933
+    second: 031-Ship02_6
+  - first:
+      213: 4228216279331138889
+    second: 031-Ship02_7
+  - first:
+      213: 6481528958584936094
+    second: 031-Ship02_8
+  - first:
+      213: -7436931088160558804
+    second: 031-Ship02_9
+  - first:
+      213: -6563166926745364787
+    second: 031-Ship02_10
+  - first:
+      213: -9048349710676470279
+    second: 031-Ship02_11
+  - first:
+      213: 3989006774388623467
+    second: 031-Ship02_12
+  - first:
+      213: -128212579533069191
+    second: 031-Ship02_13
+  - first:
+      213: 8657721259561035684
+    second: 031-Ship02_14
+  - first:
+      213: -6045974146931229758
+    second: 031-Ship02_15
+  - first:
+      213: 3068504252549652909
+    second: 031-Ship02_16
+  - first:
+      213: 4443303150450480556
+    second: 031-Ship02_17
+  - first:
+      213: -5210737577833893287
+    second: 031-Ship02_18
+  - first:
+      213: -1522742721310325251
+    second: 031-Ship02_19
+  - first:
+      213: 6715755294040941139
+    second: 031-Ship02_20
+  - first:
+      213: -3388465001282320776
+    second: 031-Ship02_21
+  - first:
+      213: 3532594778080732079
+    second: 031-Ship02_22
+  - first:
+      213: -3815393651604848801
+    second: 031-Ship02_23
+  - first:
+      213: 4367012690222992977
+    second: 031-Ship02_24
+  - first:
+      213: 5826312199308624064
+    second: 031-Ship02_25
+  - first:
+      213: -8006036388916906432
+    second: 031-Ship02_26
+  - first:
+      213: 1866959046935272565
+    second: 031-Ship02_27
+  - first:
+      213: 3817628829556669113
+    second: 031-Ship02_28
+  - first:
+      213: -7285875269800612284
+    second: 031-Ship02_29
+  - first:
+      213: 6113722248350799300
+    second: 031-Ship02_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 031-Ship02_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 97
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14d08c20b8641e50800000000000000
+      internalID: 6779158444969612314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 351
+        width: 256
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a091a45f92e6b17b0800000000000000
+      internalID: -5252483413909563126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_2
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 895
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dbc6f05f8860f20800000000000000
+      internalID: 3388546355750026600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_3
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 863
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afc5798f44a79c30800000000000000
+      internalID: 4366139025274556327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 868
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9427f6c45f53f050800000000000000
+      internalID: 5833110760094901402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_5
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 896
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2378c4d4b5a6735b0800000000000000
+      internalID: -5388721488754079950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 879
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd1e305164893ae0800000000000000
+      internalID: -1569077441668964933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_7
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 268
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d6e03dd44adaa30800000000000000
+      internalID: 4228216279331138889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 319
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96dcd94f3403f950800000000000000
+      internalID: 6481528958584936094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 319
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21712fe396bac890800000000000000
+      internalID: -7436931088160558804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_10
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 319
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc610c90472fae4a0800000000000000
+      internalID: -6563166926745364787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 294
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5de9bd0edcd6280800000000000000
+      internalID: -9048349710676470279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_12
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 295
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b688f02d68ccb5730800000000000000
+      internalID: 3989006774388623467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_13
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 290
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974e135965f783ef0800000000000000
+      internalID: -128212579533069191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 288
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7ab707d97662870800000000000000
+      internalID: 8657721259561035684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_15
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 287
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbf7fadb82681ca0800000000000000
+      internalID: -6045974146931229758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 237
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da16ffc2c54859a20800000000000000
+      internalID: 3068504252549652909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_17
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 259
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca599f77ca8c9ad30800000000000000
+      internalID: 4443303150450480556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_18
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 265
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9527e67d7cdbfa7b0800000000000000
+      internalID: -5210737577833893287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_19
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 256
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df58cf310912edae0800000000000000
+      internalID: -1522742721310325251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 163
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35262cbbbd7233d50800000000000000
+      internalID: 6715755294040941139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_21
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 163
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87649b0c801c9f0d0800000000000000
+      internalID: -3388465001282320776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 223
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3e6e2fb3c460130800000000000000
+      internalID: 3532594778080732079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_23
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 230
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fffcd40bffc0bc0800000000000000
+      internalID: -3815393651604848801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_24
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 159
+        width: 127
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e4d5287eeba9c30800000000000000
+      internalID: 4367012690222992977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 75
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0c05e73183bd050800000000000000
+      internalID: 5826312199308624064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_26
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 97
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046b1c37258d4e090800000000000000
+      internalID: -8006036388916906432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_27
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 99
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c57c29c55c8e910800000000000000
+      internalID: 1866959046935272565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_28
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 109
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baf30e9131faf430800000000000000
+      internalID: 3817628829556669113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_29
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 100
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e2bb95b0f53ea90800000000000000
+      internalID: -7285875269800612284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 031-Ship02_30
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 7
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c51a543efd48d450800000000000000
+      internalID: 6113722248350799300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      031-Ship02_0: 6779158444969612314
+      031-Ship02_1: -5252483413909563126
+      031-Ship02_10: -6563166926745364787
+      031-Ship02_11: -9048349710676470279
+      031-Ship02_12: 3989006774388623467
+      031-Ship02_13: -128212579533069191
+      031-Ship02_14: 8657721259561035684
+      031-Ship02_15: -6045974146931229758
+      031-Ship02_16: 3068504252549652909
+      031-Ship02_17: 4443303150450480556
+      031-Ship02_18: -5210737577833893287
+      031-Ship02_19: -1522742721310325251
+      031-Ship02_2: 3388546355750026600
+      031-Ship02_20: 6715755294040941139
+      031-Ship02_21: -3388465001282320776
+      031-Ship02_22: 3532594778080732079
+      031-Ship02_23: -3815393651604848801
+      031-Ship02_24: 4367012690222992977
+      031-Ship02_25: 5826312199308624064
+      031-Ship02_26: -8006036388916906432
+      031-Ship02_27: 1866959046935272565
+      031-Ship02_28: 3817628829556669113
+      031-Ship02_29: -7285875269800612284
+      031-Ship02_3: 4366139025274556327
+      031-Ship02_30: 6113722248350799300
+      031-Ship02_4: 5833110760094901402
+      031-Ship02_5: -5388721488754079950
+      031-Ship02_6: -1569077441668964933
+      031-Ship02_7: 4228216279331138889
+      031-Ship02_8: 6481528958584936094
+      031-Ship02_9: -7436931088160558804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

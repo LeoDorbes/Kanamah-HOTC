@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: c14c71cc421c7ff4bb7e6b161a79088f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2974195311823511877
+    second: 021-Light01_0
+  - first:
+      213: -2883775281611031640
+    second: 021-Light01_1
+  - first:
+      213: -3112077040402250530
+    second: 021-Light01_2
+  - first:
+      213: 5755178593642634369
+    second: 021-Light01_3
+  - first:
+      213: -5960989952543876986
+    second: 021-Light01_4
+  - first:
+      213: -4420232796104039127
+    second: 021-Light01_5
+  - first:
+      213: -2492442526398409301
+    second: 021-Light01_6
+  - first:
+      213: 1915342518238650888
+    second: 021-Light01_7
+  - first:
+      213: -6235859420103915635
+    second: 021-Light01_8
+  - first:
+      213: 3005739806524668303
+    second: 021-Light01_9
+  - first:
+      213: -3138930845771154352
+    second: 021-Light01_10
+  - first:
+      213: 2217440010488411363
+    second: 021-Light01_11
+  - first:
+      213: 3894177592623174375
+    second: 021-Light01_12
+  - first:
+      213: -4531180969380868148
+    second: 021-Light01_13
+  - first:
+      213: 7698975447179442776
+    second: 021-Light01_14
+  - first:
+      213: 6423278900706767714
+    second: 021-Light01_15
+  - first:
+      213: -8115208868652324143
+    second: 021-Light01_16
+  - first:
+      213: -753639081903571475
+    second: 021-Light01_17
+  - first:
+      213: -1987581734149436878
+    second: 021-Light01_18
+  - first:
+      213: -6097205726083575338
+    second: 021-Light01_19
+  - first:
+      213: -3423334427082816592
+    second: 021-Light01_20
+  - first:
+      213: 5959036997986132488
+    second: 021-Light01_21
+  - first:
+      213: 645742219214126962
+    second: 021-Light01_22
+  - first:
+      213: 5782937105808785765
+    second: 021-Light01_23
+  - first:
+      213: 3573801555373097821
+    second: 021-Light01_24
+  - first:
+      213: 384935443768475660
+    second: 021-Light01_25
+  - first:
+      213: 6007392910787412600
+    second: 021-Light01_26
+  - first:
+      213: -1782209579163160640
+    second: 021-Light01_27
+  - first:
+      213: -5977599610532949149
+    second: 021-Light01_28
+  - first:
+      213: -8223865910815068519
+    second: 021-Light01_29
+  - first:
+      213: 7141355032140410624
+    second: 021-Light01_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 021-Light01_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 444
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5416fddc0e6764920800000000000000
+      internalID: 2974195311823511877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 466
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abb58709a5caf7d0800000000000000
+      internalID: -2883775281611031640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_2
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 451
+        width: 47
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4cc259b6eafc4d0800000000000000
+      internalID: -3112077040402250530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_3
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 480
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c500d40708edf40800000000000000
+      internalID: 5755178593642634369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_4
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 476
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68813f8883f464da0800000000000000
+      internalID: -5960989952543876986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_5
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 433
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925efabf0bd28a2c0800000000000000
+      internalID: -4420232796104039127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_6
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 446
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba512fe4ab0196dd0800000000000000
+      internalID: -2492442526398409301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 265
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80221d65fd9a49a10800000000000000
+      internalID: 1915342518238650888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_8
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 258
+        width: 192
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87ce6b75e6c579a0800000000000000
+      internalID: -6235859420103915635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_9
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 293
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89772fcd6886b920800000000000000
+      internalID: 3005739806524668303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_10
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 304
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c3b4bc6074074d0800000000000000
+      internalID: -3138930845771154352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 308
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e476e7e0fde5ce10800000000000000
+      internalID: 2217440010488411363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_12
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 312
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2179463e5ea0630800000000000000
+      internalID: 3894177592623174375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_13
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 279
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf0b036ae20e11c0800000000000000
+      internalID: -4531180969380868148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_14
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 276
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ab597d06148da60800000000000000
+      internalID: 7698975447179442776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_15
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 261
+        width: 54
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26373e1d022142950800000000000000
+      internalID: 6423278900706767714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_16
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 251
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae0e9b78cf06f80800000000000000
+      internalID: -8115208868652324143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 107
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded394a7f398a85f0800000000000000
+      internalID: -753639081903571475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_18
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 93
+        width: 54
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ac7f581f0ba64e0800000000000000
+      internalID: -1987581734149436878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_19
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 7
+        width: 50
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d19f4e42bf526ba0800000000000000
+      internalID: -6097205726083575338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_20
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 9
+        width: 28
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b30d56e97fdd70d0800000000000000
+      internalID: -3423334427082816592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_21
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 7
+        width: 50
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802af5cc390c2b250800000000000000
+      internalID: 5959036997986132488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_22
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 9
+        width: 28
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ffab8802326f800800000000000000
+      internalID: 645742219214126962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_23
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 7
+        width: 50
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561882e88ae114050800000000000000
+      internalID: 5782937105808785765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_24
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 9
+        width: 28
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5380cd6491b89130800000000000000
+      internalID: 3573801555373097821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_25
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 7
+        width: 99
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0007432fb0975500800000000000000
+      internalID: 384935443768475660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_26
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 29
+        width: 7
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8720fa9160c8e5350800000000000000
+      internalID: 6007392910787412600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_27
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 63
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf6eae84d15447e0800000000000000
+      internalID: -1782209579163160640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 67
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3639bac23dc4b0da0800000000000000
+      internalID: -5977599610532949149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_29
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 68
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e6c69a685fedd80800000000000000
+      internalID: -8223865910815068519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 021-Light01_30
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 73
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f6da1b0903b1360800000000000000
+      internalID: 7141355032140410624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      021-Light01_0: 2974195311823511877
+      021-Light01_1: -2883775281611031640
+      021-Light01_10: -3138930845771154352
+      021-Light01_11: 2217440010488411363
+      021-Light01_12: 3894177592623174375
+      021-Light01_13: -4531180969380868148
+      021-Light01_14: 7698975447179442776
+      021-Light01_15: 6423278900706767714
+      021-Light01_16: -8115208868652324143
+      021-Light01_17: -753639081903571475
+      021-Light01_18: -1987581734149436878
+      021-Light01_19: -6097205726083575338
+      021-Light01_2: -3112077040402250530
+      021-Light01_20: -3423334427082816592
+      021-Light01_21: 5959036997986132488
+      021-Light01_22: 645742219214126962
+      021-Light01_23: 5782937105808785765
+      021-Light01_24: 3573801555373097821
+      021-Light01_25: 384935443768475660
+      021-Light01_26: 6007392910787412600
+      021-Light01_27: -1782209579163160640
+      021-Light01_28: -5977599610532949149
+      021-Light01_29: -8223865910815068519
+      021-Light01_3: 5755178593642634369
+      021-Light01_30: 7141355032140410624
+      021-Light01_4: -5960989952543876986
+      021-Light01_5: -4420232796104039127
+      021-Light01_6: -2492442526398409301
+      021-Light01_7: 1915342518238650888
+      021-Light01_8: -6235859420103915635
+      021-Light01_9: 3005739806524668303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

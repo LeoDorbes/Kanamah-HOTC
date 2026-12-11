@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 9d3bc139e708d9445bec38e096157b93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4251026775958407439
+    second: 020-Wind01_0
+  - first:
+      213: -3526278503408859398
+    second: 020-Wind01_1
+  - first:
+      213: -3192705963099537774
+    second: 020-Wind01_2
+  - first:
+      213: 2381950803489858605
+    second: 020-Wind01_3
+  - first:
+      213: -6935026788159259867
+    second: 020-Wind01_4
+  - first:
+      213: -5839339429464880554
+    second: 020-Wind01_5
+  - first:
+      213: 8944713080828282119
+    second: 020-Wind01_6
+  - first:
+      213: -5500737988788174689
+    second: 020-Wind01_7
+  - first:
+      213: 941405213545942751
+    second: 020-Wind01_8
+  - first:
+      213: 2034540645929531171
+    second: 020-Wind01_9
+  - first:
+      213: 5048908294542191269
+    second: 020-Wind01_10
+  - first:
+      213: -5318219581570543140
+    second: 020-Wind01_11
+  - first:
+      213: 7805876280596801493
+    second: 020-Wind01_12
+  - first:
+      213: 568634784568795372
+    second: 020-Wind01_13
+  - first:
+      213: -8112915508352340830
+    second: 020-Wind01_14
+  - first:
+      213: -8097071354013369087
+    second: 020-Wind01_15
+  - first:
+      213: 6869200729682013975
+    second: 020-Wind01_16
+  - first:
+      213: 3389278823203939311
+    second: 020-Wind01_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 020-Wind01_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 485
+        width: 16
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09ccaf645eaefa30800000000000000
+      internalID: 4251026775958407439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 415
+        width: 92
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af608395264201fc0800000000000000
+      internalID: -3526278503408859398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_2
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 408
+        width: 136
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e3e2d97da31b3d0800000000000000
+      internalID: -3192705963099537774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_3
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 401
+        width: 64
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24287ab2a36e0120800000000000000
+      internalID: 2381950803489858605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_4
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 459
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bf2f721e5d1cf90800000000000000
+      internalID: -6935026788159259867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_5
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 437
+        width: 169
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a40df1abf76fea0800000000000000
+      internalID: -5839339429464880554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_6
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 449
+        width: 170
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7054f88e721022c70800000000000000
+      internalID: 8944713080828282119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 232
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90c8cf71f379a3b0800000000000000
+      internalID: -5500737988788174689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_8
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 297
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde4b1fcd0b801d00800000000000000
+      internalID: 941405213545942751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_9
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 230
+        width: 119
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32739b120f32c3c10800000000000000
+      internalID: 2034540645929531171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_10
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 225
+        width: 168
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aae5b7f753511640800000000000000
+      internalID: 5048908294542191269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 333
+        width: 57
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd116fab773e136b0800000000000000
+      internalID: -5318219581570543140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_12
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 222
+        width: 131
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7ae91be1b045c60800000000000000
+      internalID: 7805876280596801493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_13
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 320
+        width: 64
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce06725e25234e700800000000000000
+      internalID: 568634784568795372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 191
+        width: 192
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aca6e74452296f80800000000000000
+      internalID: -8112915508352340830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_15
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 257
+        width: 7
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dba0fe08c61af80800000000000000
+      internalID: -8097071354013369087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fec874bad445f50800000000000000
+      internalID: 6869200729682013975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 020-Wind01_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe323dde123290f20800000000000000
+      internalID: 3389278823203939311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      020-Wind01_0: 4251026775958407439
+      020-Wind01_1: -3526278503408859398
+      020-Wind01_10: 5048908294542191269
+      020-Wind01_11: -5318219581570543140
+      020-Wind01_12: 7805876280596801493
+      020-Wind01_13: 568634784568795372
+      020-Wind01_14: -8112915508352340830
+      020-Wind01_15: -8097071354013369087
+      020-Wind01_16: 6869200729682013975
+      020-Wind01_17: 3389278823203939311
+      020-Wind01_2: -3192705963099537774
+      020-Wind01_3: 2381950803489858605
+      020-Wind01_4: -6935026788159259867
+      020-Wind01_5: -5839339429464880554
+      020-Wind01_6: 8944713080828282119
+      020-Wind01_7: -5500737988788174689
+      020-Wind01_8: 941405213545942751
+      020-Wind01_9: 2034540645929531171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

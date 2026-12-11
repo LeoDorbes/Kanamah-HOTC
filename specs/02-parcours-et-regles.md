@@ -1,0 +1,137 @@
+# Parcours et règles
+
+Mis à jour le 11 décembre 2026. Les éléments marqués **confirmé** proviennent du cadrage. Les autres règles sont proposées ou ouvertes ; le registre complet des confirmations figure dans [la vision](01-vision.md).
+
+## Accueil et regroupement — proposé
+
+Le joueur choisit un pseudonyme et peut créer un lobby privé, rejoindre un lobby par code ou demander une partie rapide. Pour le premier essai technique, créer et rejoindre un salon privé suffit ; la partie rapide fait partie du MVP complet proposé.
+
+Un lobby affiche ses participants, sa capacité, son organisateur et l'état « prêt » de chacun. La capacité visée est de **64 joueurs par partie**, choix confirmé. La partie rapide rejoint un lobby public compatible en attente, ou en crée un s'il n'en existe pas. Elle ne recherche pas de niveau de compétence au MVP.
+
+Le serveur contrôle la capacité, réserve les places et refuse les entrées de nouveaux joueurs dans une partie déjà commencée. Cette règle de lobby est distincte du renfort en combat : un joueur déjà présent dans la partie peut rejoindre un allié engagé. Une reconnexion à sa place réservée reste possible.
+
+Proposition : lancement par l'organisateur lorsque le groupe comprend au moins deux joueurs et que tous sont prêts. La partie peut démarrer avant d'avoir atteint 64 participants. Un changement de participants remet les états « prêt » à zéro. Le départ de l'organisateur avant le lancement transfère ce rôle au participant présent depuis le plus longtemps. La durée d'attente et la politique exacte de lancement d'un grand lobby restent à préciser.
+
+## Démarrage collectif — proposé
+
+1. Le serveur verrouille le lobby et initialise la carte, la colonie et les personnages.
+2. Chaque client charge les éléments nécessaires et confirme sa disponibilité.
+3. Le serveur donne le départ commun. Les chronomètres de combat commenceront au déclenchement de chaque rencontre.
+
+Si un participant ne termine pas le chargement dans le délai prévu, le lancement est annulé et les joueurs connectés reviennent au lobby. Proposition initiale : 30 secondes de délai de chargement, configurable.
+
+## Carte commune et combats — confirmé
+
+La carte est en 2D vue du dessus, sur une grille, avec les assets fournis dans `/Graphics`. Chaque joueur contrôle un personnage. La progression et l'acquisition de compétences sont prévues pour une version ultérieure et sont hors V1.
+
+Hors combat, les personnages se déplacent librement. Lorsqu'un joueur entre en combat contre un monstre, son personnage et le monstre disparaissent de la carte et sont remplacés par une **épée représentant cet affrontement**. Les autres joueurs continuent leur activité sur la carte et peuvent être engagés dans d'autres combats.
+
+Chaque combat possède son propre chronomètre. Les participants préparent leurs actions dans le temps imparti, puis une phase commune résout les actions. Aucun tour global ne bloque les personnages hors combat ni ne synchronise tous les affrontements.
+
+**Confirmé :** le combat adopte une approche rétro inspirée de Dragon Quest et d'Octopath Traveler. Le joueur choisit des actions, des compétences et des cibles ; il n'y a pas de déplacement sur une grille pendant le combat. La mise en scène visuelle exacte, les ressources d'action et les mécaniques spécifiques de ces références ne sont pas définies.
+
+**Confirmé :** une partie vise 64 joueurs simultanés, répartis librement sur la carte et dans les combats ; un combat accueille au maximum 6 joueurs. La limite de 6 concerne les personnages joueurs, sans fixer le nombre de monstres adverses.
+
+## Rejoindre un allié
+
+**Confirmé :** un personnage rejoint le combat d'un autre joueur en cliquant sur l'épée, à condition d'être suffisamment proche.
+
+Le serveur vérifie la position et la disponibilité du personnage. Proposition : un personnage ne peut appartenir qu'à un seul combat et ne peut pas quitter son affrontement pour rejoindre simultanément un autre allié.
+
+**Confirmé :** le combat ne peut pas dépasser 6 joueurs. Proposition d'interface : l'épée indique le nombre de places occupées sur 6 et un état « complet ». Une tentative d'entrée dans un combat complet est refusée sans déplacer ni retirer le personnage de la carte. Le contrôle de capacité et la réservation sont réalisés ensemble côté serveur pour que deux renforts ne prennent pas la même dernière place.
+
+Proposition : la place d'un participant temporairement déconnecté compte toujours parmi les 6 pendant sa réservation de reconnexion. La règle de libération définitive de sa place et le sort de son personnage restent à préciser.
+
+Les détails suivants restent ouverts :
+
+- Distance de renfort : nombre de cases, distance retenue et éventuelle nécessité d'un chemin praticable.
+- Moment d'entrée : pendant la préparation en cours ou seulement au prochain tour.
+- Existence éventuelle d'une phase réservée aux renforts et autorisation d'entrer à tout moment de la rencontre.
+- Affichage à l'arrivée, consentement éventuel et possibilité de fuite.
+- Sortie du combat et emplacement des survivants sur la carte.
+
+Proposition technique et fonctionnelle : une demande de renfort ne réinitialise pas le timer et n'ajoute pas d'action au milieu d'une résolution. Si elle arrive pendant cette résolution, le serveur réévalue l'entrée à une frontière de tour. Si le combat se termine entre le clic et le traitement, le personnage reste sur la carte et reçoit une explication.
+
+## États distincts — proposé
+
+La session commune suit le parcours `lobby → chargement → partie en cours → résultat collectif`. Pendant la partie en cours, elle contient zéro, un ou plusieurs combats.
+
+Un combat suit son propre cycle :
+
+```mermaid
+stateDiagram-v2
+    [*] --> Preparation
+    Preparation --> Resolution: délai écoulé ou confirmations complètes
+    Resolution --> Preparation: rencontre encore active
+    Resolution --> Fin: rencontre terminée
+    Fin --> [*]
+```
+
+La clôture anticipée par confirmations complètes reste une proposition. Elle ne concerne que les participants du combat considéré. Les personnages hors combat et les participants d'autres rencontres n'interviennent pas dans cette condition.
+
+## Planification et résolution
+
+**Confirmé :** les participants disposent d'un temps de préparation, puis les actions sont résolues dans une phase commune.
+
+**Confirmé :** 20 secondes de préparation par tour. La V1 utilise une action par personnage et une confirmation explicite. Le choix reste modifiable avant confirmation. Les alliés du même combat voient les intentions transmises. Si aucun choix n'est confirmé à l'échéance, le personnage se défend automatiquement. Lorsque tous les personnages actifs ont confirmé, le tour est résolu plus tôt.
+
+Le format de combat est confirmé : sélection d'actions et de cibles. Proposition de base : attaque, défense et compétences, dont un soin. Les coûts, effets de zone, consommables et délais de réutilisation restent à concevoir. La réparation du bâtiment, si elle est retenue, constitue une interaction sur la carte commune.
+
+**Confirmé :** les actions sont exécutées selon l'initiative, qui dépendra ultérieurement d'une statistique. La V1 attribue un ordre arbitraire stable à partir de l'identifiant de chaque acteur ; les monstres et les joueurs figurent dans la même liste. Cet ordre est affiché avant les choix. Un acteur vaincu avant son passage n'agit pas. Une cible devenue invalide transforme l'action en défense sans dépenser de PM.
+
+Les animations illustrent les résultats serveur et doivent pouvoir être rattrapées. Un navigateur lent ne bloque ni le prochain tour de son combat ni les autres affrontements.
+
+### Règles du chronomètre — proposées
+
+- Le serveur est l'autorité sur le début et la fin de chaque tour de chaque combat.
+- L'interface affiche l'échéance du combat du joueur en tenant compte du décalage d'horloge estimé.
+- Une action est confirmée après l'accusé de réception du serveur.
+- Une commande reçue après la clôture du tour est refusée avec un motif clair.
+- La déconnexion d'un participant ne met pas son combat en pause.
+- L'arrivée d'un renfort n'allonge pas implicitement la préparation.
+
+## Actions disponibles et progression hors V1
+
+**Confirmé :** le système de progression et le moyen d'obtenir des compétences restent à définir et sont hors V1.
+
+Proposition pour tester les combats : fournir un ensemble fixe d'actions et de compétences dès le début, sans expérience, niveau, récompense de progression ni déblocage. Les actions exactes, leurs coûts et leurs effets restent à choisir. Les futurs systèmes de progression ne bloquent pas le développement de la V1.
+
+## Heart of the City, hordes et fin de partie
+
+**Confirmé :** le prototype représente la colonie par un bâtiment avec des points de vie, appelé **Heart of the City**. À terme, la colonie principale comprendra quelques bâtiments et PNJ ; construction et améliorations viendront plus tard.
+
+L'objectif collectif de survie et l'arrivée progressive de hordes sont confirmés. Un stock de réparation, la possibilité de réparer, les points de vie initiaux et cinq vagues restent des propositions. Proposition de défaite : destruction du bâtiment commun.
+
+**Confirmé :** les monstres avancent sur la carte vers le Heart of the City ; les joueurs les interceptent pour déclencher les combats. Lorsqu'un monstre entre en combat, il disparaît de la carte au profit de l'épée et ne poursuit donc plus sa marche pendant cette rencontre. Les monstres qui restent sur la carte continuent leur progression indépendamment des combats.
+
+Restent à préciser : le geste et la distance exacts d'interception, les dégâts et le comportement d'un monstre arrivant au bâtiment, la cadence des vagues et le retour éventuel des monstres après la défaite de tous leurs adversaires. Proposition pour ce dernier point : les monstres survivants réapparaissent au lieu du combat et reprennent leur marche vers le bâtiment.
+
+Une victoire après un nombre fini de vagues est proposée pour tester une partie complète. Le mode de survie infini et la durée cible restent ouverts. La fin collective doit clore proprement tous les combats encore actifs et annuler les réapparitions en attente.
+
+## Mort et réapparition à la base
+
+**Confirmé :** lorsqu'un personnage meurt, il réapparaît à la base après `15 × X` secondes, où `X` vaut son nombre de morts plus un.
+
+**Confirmé :** le calcul utilise les morts précédentes, avant la mort courante. La première mort entraîne 15 secondes d'attente, puis la deuxième 30 secondes, la troisième 45 secondes, etc. Dans le code, incrémenter d'abord le compteur total, puis calculer `15 × compteur total` produit le même résultat.
+
+Propositions d'application pour la V1 :
+
+- À zéro point de vie, le personnage entre dans l'état « attente de réapparition » et ne peut plus agir ni rejoindre un combat.
+- Le serveur conserve le compteur de morts et l'échéance de réapparition, indépendamment du navigateur. Une reconnexion ne réinitialise pas ces données.
+- Le compteur est propre au personnage dans la partie et repart de zéro dans une nouvelle partie.
+- L'interface affiche le temps restant avant le retour à la base.
+- À l'échéance, le personnage revient avec ses points de vie maximum sur une case praticable proche du Heart of the City ; le placement exact reste à définir.
+- Sa place de combattant est libérée à la mort ; après réapparition, il peut rejoindre une rencontre selon les règles normales de proximité et de capacité.
+- Une partie terminée n'autorise plus de réapparition, même si une échéance arrive ensuite.
+
+Le retour à la base après la mort est confirmé ; la réanimation en combat n'est pas ajoutée au périmètre V1 proposé.
+
+## Déconnexion et interruption — proposé
+
+Une coupure réseau n'interrompt pas les chronomètres. Proposition : le joueur reprend sa place pendant 60 secondes et retrouve son personnage, son compteur de morts et son contexte courant : carte, combat ou attente de réapparition. La fin d'un combat ou l'échéance de réapparition peut être survenue pendant la coupure.
+
+Une place expirée n'est pas remplacée par un nouveau joueur dans le MVP. Le sort du personnage absent sur la carte reste à fixer ; un personnage engagé utilise l'action par défaut à l'échéance.
+
+Si tous les joueurs sont déconnectés, abandon après 60 secondes sans retour, sauf fin de partie antérieure. Un salon vide avant le lancement est supprimé.
+
+Dans le prototype en mémoire proposé, un redémarrage du serveur interrompt les parties. L'interface explique l'interruption et permet de retourner à l'accueil. Les sauvegardes durables restent hors premier périmètre proposé.

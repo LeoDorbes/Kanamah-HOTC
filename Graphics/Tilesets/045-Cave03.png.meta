@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: f7e786abccfe73f4ba9f0654d65a5bfc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8336204219038612101
+    second: 045-Cave03_0
+  - first:
+      213: 1956079961185971217
+    second: 045-Cave03_1
+  - first:
+      213: 4024777983737936622
+    second: 045-Cave03_2
+  - first:
+      213: -3321076215256427743
+    second: 045-Cave03_3
+  - first:
+      213: -1518385747930737560
+    second: 045-Cave03_4
+  - first:
+      213: 7892460915902773807
+    second: 045-Cave03_5
+  - first:
+      213: 4129181326359387574
+    second: 045-Cave03_6
+  - first:
+      213: 1661684424483158349
+    second: 045-Cave03_7
+  - first:
+      213: 6037662552069311362
+    second: 045-Cave03_8
+  - first:
+      213: 3554614549459251970
+    second: 045-Cave03_9
+  - first:
+      213: 320548284230185410
+    second: 045-Cave03_10
+  - first:
+      213: 6928539026177423254
+    second: 045-Cave03_11
+  - first:
+      213: -1031966733289612006
+    second: 045-Cave03_12
+  - first:
+      213: -8357177382706741012
+    second: 045-Cave03_13
+  - first:
+      213: 4210045330180613597
+    second: 045-Cave03_14
+  - first:
+      213: -3100673915556136213
+    second: 045-Cave03_15
+  - first:
+      213: 9218659012824632264
+    second: 045-Cave03_16
+  - first:
+      213: -4946518716433106479
+    second: 045-Cave03_17
+  - first:
+      213: -5590303265905534657
+    second: 045-Cave03_18
+  - first:
+      213: -6245330730932138269
+    second: 045-Cave03_19
+  - first:
+      213: 847699070485478502
+    second: 045-Cave03_20
+  - first:
+      213: -2757792823880628918
+    second: 045-Cave03_21
+  - first:
+      213: -4675690862355476117
+    second: 045-Cave03_22
+  - first:
+      213: 1652774712606054178
+    second: 045-Cave03_23
+  - first:
+      213: 2211667282404642975
+    second: 045-Cave03_24
+  - first:
+      213: 1795874701069084809
+    second: 045-Cave03_25
+  - first:
+      213: -5747347492783317463
+    second: 045-Cave03_26
+  - first:
+      213: 8351796111713134378
+    second: 045-Cave03_27
+  - first:
+      213: 7397795254868585586
+    second: 045-Cave03_28
+  - first:
+      213: 2028474056012838725
+    second: 045-Cave03_29
+  - first:
+      213: 5653923463429702528
+    second: 045-Cave03_30
+  - first:
+      213: 2255486205082735459
+    second: 045-Cave03_31
+  - first:
+      213: 3014134659567384491
+    second: 045-Cave03_32
+  - first:
+      213: -1776405915691625190
+    second: 045-Cave03_33
+  - first:
+      213: -7186422225013040961
+    second: 045-Cave03_34
+  - first:
+      213: -6066835355650722168
+    second: 045-Cave03_35
+  - first:
+      213: 868189296439768003
+    second: 045-Cave03_36
+  - first:
+      213: 461802233294617209
+    second: 045-Cave03_37
+  - first:
+      213: -8912481744248106961
+    second: 045-Cave03_38
+  - first:
+      213: -8652827280393194358
+    second: 045-Cave03_39
+  - first:
+      213: -6669400376838907432
+    second: 045-Cave03_40
+  - first:
+      213: -9124772018323677554
+    second: 045-Cave03_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 045-Cave03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 33
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ab8e2f19520b370800000000000000
+      internalID: 8336204219038612101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1023
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cefb66c54652b10800000000000000
+      internalID: 1956079961185971217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1023
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea33848042ead730800000000000000
+      internalID: 4024777983737936622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1028
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12354ad27ca29e1d0800000000000000
+      internalID: -3321076215256427743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1028
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864929ef43c9deae0800000000000000
+      internalID: -1518385747930737560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2af9001367a78d60800000000000000
+      internalID: 7892460915902773807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_6
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1030
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdd3daf98ccd4930800000000000000
+      internalID: 4129181326359387574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1024
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d493e1a1e2d7f0710800000000000000
+      internalID: 1661684424483158349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 993
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b05c92a161ac350800000000000000
+      internalID: 6037662552069311362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 929
+        width: 34
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20334fd7917845130800000000000000
+      internalID: 3554614549459251970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 991
+        width: 65
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1b6e657f0d27400800000000000000
+      internalID: 320548284230185410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 993
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6977cbb098d172060800000000000000
+      internalID: 6928539026177423254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_12
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 992
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d904249b7bda1f0800000000000000
+      internalID: -1031966733289612006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 991
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce006dad277550c80800000000000000
+      internalID: -8357177382706741012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 256
+        height: 609
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd525b90ce51d6a30800000000000000
+      internalID: 4210045330180613597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 351
+        width: 97
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaf4fa708138f4d0800000000000000
+      internalID: -3100673915556136213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 33
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb8dd497814fef70800000000000000
+      internalID: 9218659012824632264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 319
+        width: 76
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9fe286f6f6a5bb0800000000000000
+      internalID: -4946518716433106479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 269
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f399ef06cc04b62b0800000000000000
+      internalID: -5590303265905534657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_19
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 269
+        width: 33
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee85f51ac02459a0800000000000000
+      internalID: -6245330730932138269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 188
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c37b430d1a3cb00800000000000000
+      internalID: 847699070485478502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 255
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a454970c90a5ab9d0800000000000000
+      internalID: -2757792823880628918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_22
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 184
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6113cdfeeb9c1fb0800000000000000
+      internalID: -4675690862355476117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_23
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 73
+        width: 25
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227d1a628d5dfe610800000000000000
+      internalID: 1652774712606054178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 111
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f901519ecab61be10800000000000000
+      internalID: 2211667282404642975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_25
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 132
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9886552968a3ce810800000000000000
+      internalID: 1795874701069084809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_26
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 100
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e1be3f7e15d30b0800000000000000
+      internalID: -5747347492783317463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_27
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 74
+        width: 61
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27662b505a87e370800000000000000
+      internalID: 8351796111713134378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_28
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 74
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c238fc69f3aa660800000000000000
+      internalID: 7397795254868585586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_29
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 64
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547bdb81866962c10800000000000000
+      internalID: 2028474056012838725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_30
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 67
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08349f82f65c67e40800000000000000
+      internalID: 5653923463429702528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 65
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36310c1e0c81d4f10800000000000000
+      internalID: 2255486205082735459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_32
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 64
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7f4b8d08b54d920800000000000000
+      internalID: 3014134659567384491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_33
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 10
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a155c424b30f857e0800000000000000
+      internalID: -1776405915691625190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 3
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb81028cf03b44c90800000000000000
+      internalID: -7186422225013040961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 3
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88678a333654ecba0800000000000000
+      internalID: -6066835355650722168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3b614b09d6c0c00800000000000000
+      internalID: 868189296439768003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_37
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 42
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97af1083fa6a86600800000000000000
+      internalID: 461802233294617209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_38
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 36
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2010fee211805480800000000000000
+      internalID: -8912481744248106961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_39
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 36
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84ba51ee6bfae780800000000000000
+      internalID: -8652827280393194358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_40
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 5
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d919a971b78173a0800000000000000
+      internalID: -6669400376838907432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 045-Cave03_41
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 5
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e9467c13c4e5180800000000000000
+      internalID: -9124772018323677554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      045-Cave03_0: 8336204219038612101
+      045-Cave03_1: 1956079961185971217
+      045-Cave03_10: 320548284230185410
+      045-Cave03_11: 6928539026177423254
+      045-Cave03_12: -1031966733289612006
+      045-Cave03_13: -8357177382706741012
+      045-Cave03_14: 4210045330180613597
+      045-Cave03_15: -3100673915556136213
+      045-Cave03_16: 9218659012824632264
+      045-Cave03_17: -4946518716433106479
+      045-Cave03_18: -5590303265905534657
+      045-Cave03_19: -6245330730932138269
+      045-Cave03_2: 4024777983737936622
+      045-Cave03_20: 847699070485478502
+      045-Cave03_21: -2757792823880628918
+      045-Cave03_22: -4675690862355476117
+      045-Cave03_23: 1652774712606054178
+      045-Cave03_24: 2211667282404642975
+      045-Cave03_25: 1795874701069084809
+      045-Cave03_26: -5747347492783317463
+      045-Cave03_27: 8351796111713134378
+      045-Cave03_28: 7397795254868585586
+      045-Cave03_29: 2028474056012838725
+      045-Cave03_3: -3321076215256427743
+      045-Cave03_30: 5653923463429702528
+      045-Cave03_31: 2255486205082735459
+      045-Cave03_32: 3014134659567384491
+      045-Cave03_33: -1776405915691625190
+      045-Cave03_34: -7186422225013040961
+      045-Cave03_35: -6066835355650722168
+      045-Cave03_36: 868189296439768003
+      045-Cave03_37: 461802233294617209
+      045-Cave03_38: -8912481744248106961
+      045-Cave03_39: -8652827280393194358
+      045-Cave03_4: -1518385747930737560
+      045-Cave03_40: -6669400376838907432
+      045-Cave03_41: -9124772018323677554
+      045-Cave03_5: 7892460915902773807
+      045-Cave03_6: 4129181326359387574
+      045-Cave03_7: 1661684424483158349
+      045-Cave03_8: 6037662552069311362
+      045-Cave03_9: 3554614549459251970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
