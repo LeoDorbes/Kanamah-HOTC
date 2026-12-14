@@ -1,6 +1,14 @@
 const second = 1_000;
 const minute = 60 * second;
 
+const inventoryColumns = 6;
+const inventoryRows = 4;
+export const INVENTORY = {
+  columns: inventoryColumns,
+  rows: inventoryRows,
+  capacity: inventoryColumns * inventoryRows,
+};
+
 export const MAP = {
   originalWidth: 48,
   originalHeight: 32,
@@ -26,8 +34,6 @@ export const SURVIVAL = {
   spawnLocationAttempts: 24,
   maxActiveMonsters: 2_048,
   maxSpawnCatchupMs: second,
-  monsterHp: 46,
-  monsterCombatDamage: 13,
   monsterHeartDamage: 5,
   monsterHeartAttackRadius: 4,
 };
@@ -54,7 +60,6 @@ export const RULES = {
   steeringTimeoutMs: 400,
   worldPatchMs: 100,
   heartHp: 500,
-  playerHp: 100,
   repairRadius: 5,
   repairHp: 15,
   repairCooldownMs: 8 * second,

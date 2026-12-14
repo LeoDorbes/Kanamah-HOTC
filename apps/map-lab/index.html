@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191e19">
+  <title>Atelier de carte · Kanamah</title>
+</head>
+<body>
+  <header>
+    <div><p class="brand">Kanamah</p><h1>Atelier de carte</h1></div>
+    <nav class="lab-nav" aria-label="Vues de l’atelier">
+      <a id="open-map" href="#carte" aria-current="page">Carte</a>
+      <a id="open-catalog" href="#catalogue">Biomes</a>
+      <a id="open-sheet" href="#planche">Planche</a>
+    </nav>
+    <div class="summary" id="summary" aria-live="polite"></div>
+  </header>
+  <main id="map-panel">
+    <aside aria-label="Paramètres de génération">
+      <form id="parameters">
+        <h2>Génération</h2>
+        <div class="dimensions">
+          <label>Largeur <input id="columns" name="columns" type="number" min="1" max="12" value="8" required></label>
+          <label>Hauteur <input id="rows" name="rows" type="number" min="1" max="12" value="6" required></label>
+        </div>
+        <div class="dimensions">
+          <label>Chunk de départ X <input id="chunk-x" type="number" step="1" value="-4" required></label>
+          <label>Chunk de départ Y <input id="chunk-y" type="number" step="1" value="-3" required></label>
+        </div>
+        <label for="seed">Graine</label>
+        <div class="seed">
+          <input id="seed" name="seed" type="text" value="lisiere-de-kanamah" maxlength="96" required spellcheck="false">
+          <button type="button" id="random" title="Générer une nouvelle graine" aria-label="Générer une nouvelle graine">↻</button>
+        </div>
+        <label class="check"><input id="colony" name="colony" type="checkbox" checked> Réserver la colonie (2 × 2)</label>
+        <button type="submit" class="primary">Générer la carte</button>
+        <button id="blank-map" type="submit" class="secondary blank-map">Plaine vierge</button>
+      </form>
+
+      <section>
+        <h2>Affichage</h2>
+        <label class="check"><input type="checkbox" id="chunks"> Limites des chunks</label>
+        <label class="check"><input type="checkbox" id="grid"> Grille des tuiles</label>
+        <label class="check"><input type="checkbox" id="collision"> Collisions</label>
+        <label class="check"><input type="checkbox" id="regions"> Régions</label>
+        <label class="check"><input type="checkbox" id="biomes"> Biomes et groupes de régions</label>
+        <label class="check"><input type="checkbox" id="river-axes"> Réseau d’eau et passages</label>
+        <label class="check"><input type="checkbox" id="closed-passages"> Fermer les passages pour le test</label>
+        <label for="biome-render-mode">Composition du biome</label>
+        <select id="biome-render-mode"><option value="complete">Décors et collisions</option><option value="ground">Sol seul</option><option value="zones">Zones de placement</option></select>
+        <label class="check"><input type="checkbox" id="foliage-test"> Tester le feuillage au clic</label>
+        <div class="legend" id="placement-legend" aria-label="Zones de placement" hidden>
+          <span><i class="zone-open"></i>Terrain ouvert</span><span><i class="zone-grove"></i>Bosquet</span>
+          <span><i class="zone-shore"></i>Rive</span><span><i class="zone-edge"></i>Lisière</span>
+        </div>
+        <div class="legend" id="terrain-legend" aria-label="Légende du terrain">
+          <span><i class="prairie"></i>Plaine</span><span><i class="water"></i>Eau</span><span><i class="bridge"></i>Pont</span>
+        </div>
+        <div class="legend" id="biome-legend" aria-label="Légende des biomes" hidden>
+          <span><i class="biome-plaine"></i>Plaine</span><span><i class="biome-foret"></i>Forêt</span>
+          <span><i class="biome-desert"></i>Désert</span><span><i class="biome-neige"></i>Neige</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Inspection</h2>
+        <p id="inspection">Cliquez sur le terrain pour inspecter une tuile.</p>
+        <p id="river-diagnostics" hidden></p>
+        <button type="button" id="export" class="secondary">Exporter la carte en JSON</button>
+      </section>
+    </aside>
+    <div class="workspace">
+      <div class="toolbar">
+        <div class="tools">
+          <button id="fit" type="button">Vue d’ensemble</button>
+          <button id="water-demo" type="button">Rivière et passage</button>
+          <label for="river-profile" class="catalog-visually-hidden">Profil des rivières</label>
+          <select id="river-profile">
+            <option value="organic">Rivières organiques</option>
+            <option value="classic">Profil précédent</option>
+          </select>
+          <button id="minus" type="button" aria-label="Réduire le zoom">−</button>
+          <output id="zoom">100 %</output>
+          <button id="plus" type="button" aria-label="Agrandir le zoom">+</button>
+        </div>
+        <div class="tools">
+          <label for="paint-tool" class="catalog-visually-hidden">Outil de carte</label>
+          <select id="paint-tool">
+            <option value="move">Déplacer</option>
+            <option value="water">Peindre l’eau</option>
+            <option value="grass">Peindre la plaine</option>
+          </select>
+          <button id="route" type="button" aria-pressed="false">Tester un trajet</button>
+        </div>
+      </div>
+      <div class="window-navigation" aria-label="Explorer le monde">
+        <button id="window-desert" type="button" class="window-biome">Voir le désert</button>
+        <button id="window-snow" type="button" class="window-biome">Voir la neige</button>
+        <button id="window-west" type="button" aria-label="Explorer vers l’ouest">←</button>
+        <button id="window-north" type="button" aria-label="Explorer vers le nord">↑</button>
+        <button id="window-south" type="button" aria-label="Explorer vers le sud">↓</button>
+        <button id="window-east" type="button" aria-label="Explorer vers l’est">→</button>
+        <button id="window-home" type="button">Retour à la base</button>
+      </div>
+      <div id="viewport"><canvas id="map" aria-label="Aperçu de la carte procédurale"></canvas></div>
+      <footer><span id="status" role="status">Chargement des planches…</span><span>Molette pour zoomer</span></footer>
+    </div>
+  </main>
+  <main id="catalog-panel" class="catalog-layout" hidden>
+    <div class="catalog-toolbar">
+      <div>
+        <h2 id="catalog-heading">Biomes et planches</h2>
+        <p id="catalog-status" role="status">Lecture du fichier local…</p>
+        <p id="catalog-publication" class="catalog-source"></p>
+      </div>
+      <div class="catalog-actions">
+        <button id="catalog-reload" type="button">Relire le JSON</button>
+        <button id="catalog-save" class="primary" type="button" disabled>Enregistrer le JSON</button>
+        <button id="catalog-preview-published" type="button" aria-pressed="false" disabled>Prévisualiser la version publiée</button>
+        <button id="catalog-publish" type="button" disabled>Publier pour le jeu</button>
+        <button id="catalog-rollback" type="button" disabled>Réactiver la publication précédente</button>
+      </div>
+    </div>
+    <div id="catalog-columns" class="catalog-columns">
+      <section id="catalog-biome-library" class="catalog-library" aria-labelledby="catalog-biomes-title">
+        <div class="catalog-pane-head">
+          <h3 id="catalog-biomes-title">Biomes</h3>
+        </div>
+        <ul class="catalog-list" id="catalog-biomes"></ul>
+        <form class="catalog-form" id="catalog-biome-properties" hidden>
+          <label>Nom du biome <input name="name" required maxlength="96"></label>
+          <button type="button" id="catalog-biome-delete" class="catalog-delete">Supprimer le biome</button>
+        </form>
+        <form class="catalog-form" id="catalog-biome-create">
+          <label>Nouveau biome <input name="name" required maxlength="96"></label>
+          <button type="submit">Créer le biome</button>
+        </form>
+      </section>
+
+      <section class="catalog-atlas-pane" aria-labelledby="catalog-atlas-title">
+        <div class="catalog-pane-head">
+          <h3 id="catalog-atlas-title">Planches source</h3>
+          <label for="catalog-sheet-search" class="catalog-visually-hidden">Rechercher une planche</label>
+          <input id="catalog-sheet-search" type="search" placeholder="Nom ou fichier de la planche…">
+          <label for="catalog-sheet" class="catalog-visually-hidden">Choisir une planche</label>
+          <select id="catalog-sheet"></select>
+          <small id="catalog-sheet-count" role="status"></small>
+          <button id="catalog-sheet-add" class="primary" type="button">Ajouter au biome</button>
+          <a id="catalog-edit-elements" href="#planche">Configurer les éléments</a>
+        </div>
+        <details class="catalog-sheet-admin" id="catalog-sheet-details">
+          <summary>Paramètres de la planche</summary>
+          <form id="catalog-sheet-properties" class="catalog-form">
+            <p id="catalog-sheet-source" class="catalog-source"></p>
+            <div class="catalog-grid catalog-2">
+              <label>Nom affiché <input name="name" required maxlength="96"></label>
+              <label>Type <select name="type"><option value="SOL">Sol</option><option value="DECOR">Décor</option></select></label>
+            </div>
+            <label class="catalog-sheet-animated"><input name="animated" type="checkbox"> Animation de sol</label>
+            <div id="catalog-sheet-sequence" class="catalog-grid catalog-3" hidden>
+              <label>Images <input name="frameCount" type="number" min="2" step="1" required></label>
+              <label>Largeur d’une image (cases) <input name="columnStride" type="number" min="1" step="1" required></label>
+              <label>Délai (ms) <input name="delayMs" type="number" min="16" max="60000" step="1" required></label>
+            </div>
+            <button type="submit">Appliquer à la planche</button>
+          </form>
+          <figure id="catalog-animation-preview" hidden>
+            <canvas id="catalog-animation-frame" aria-label="Aperçu de l’animation"></canvas>
+            <figcaption class="catalog-source" id="catalog-animation-counter"></figcaption>
+          </figure>
+        </details>
+        <div class="catalog-board">
+          <canvas id="catalog-atlas" aria-label="Planche quadrillée en cases de 32 pixels" hidden></canvas>
+          <p id="catalog-atlas-message" class="catalog-source">Chargement de la planche…</p>
+        </div>
+      </section>
+
+      <section id="catalog-biome-members" class="catalog-members" aria-labelledby="catalog-members-title">
+        <div class="catalog-pane-head">
+          <h3 id="catalog-members-title">Planches du biome</h3>
+        </div>
+        <p class="catalog-source catalog-member-empty" id="catalog-biome-empty">Crée un biome pour y associer des planches.</p>
+        <div id="catalog-members-groups" hidden>
+          <section aria-labelledby="catalog-group-sol">
+            <h4 id="catalog-group-sol">Sols</h4>
+            <ul class="catalog-list" id="catalog-members-sol"></ul>
+          </section>
+          <section aria-labelledby="catalog-group-decor">
+            <h4 id="catalog-group-decor">Décors</h4>
+            <ul class="catalog-list" id="catalog-members-decor"></ul>
+          </section>
+        </div>
+        <details id="catalog-recipe" class="catalog-recipe">
+          <summary>Recette de génération</summary>
+          <div id="catalog-recipe-fields" class="catalog-form"></div>
+        </details>
+      </section>
+      <section id="catalog-elements" aria-labelledby="catalog-elements-title" hidden>
+        <div class="catalog-pane-head">
+          <h3 id="catalog-elements-title">Éléments de la planche</h3>
+          <button type="button" id="catalog-element-new">Nouvel élément</button>
+        </div>
+        <label class="check catalog-element-grid"><input type="checkbox" id="catalog-quarter-grid"> Grille des quarts de tuile</label>
+        <label for="catalog-element-search" class="catalog-visually-hidden">Rechercher un élément</label>
+        <input id="catalog-element-search" type="search" placeholder="Nom ou catégorie…">
+        <ul class="catalog-list" id="catalog-element-list"></ul>
+        <form class="catalog-form" id="catalog-element-form" hidden>
+          <label>Nom <input name="name" required maxlength="96"></label>
+          <div class="catalog-grid catalog-2">
+            <label>Catégorie <select name="kind"></select></label>
+            <label>Découpe <select name="layout"></select></label>
+          </div>
+          <div class="catalog-grid catalog-4" id="catalog-element-rect"></div>
+          <div class="catalog-actions">
+            <button type="button" id="catalog-element-cut" aria-pressed="false">Tracer la découpe</button>
+            <button type="button" id="catalog-element-omit" aria-pressed="false">Exclure des cases</button>
+          </div>
+          <div id="catalog-element-decor">
+            <div class="catalog-grid catalog-2" id="catalog-element-anchor"></div>
+            <label class="check"><input type="checkbox" name="collisionOn"> Emprise bloquante</label>
+            <div class="catalog-grid catalog-4" id="catalog-element-collision"></div>
+            <label class="check"><input type="checkbox" name="foliageOn"> Feuillage couvrant</label>
+            <div class="catalog-grid catalog-4" id="catalog-element-foliage"></div>
+          </div>
+          <figure class="catalog-element-preview" id="catalog-element-preview">
+            <canvas id="catalog-element-canvas" aria-label="Aperçu de la découpe"></canvas>
+          </figure>
+          <p class="catalog-source" id="catalog-element-usage"></p>
+          <div class="catalog-actions">
+            <button type="submit">Appliquer à l’élément</button>
+            <button type="button" id="catalog-element-delete" class="catalog-delete">Supprimer</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/main.ts"></script>
+</body>
+</html>

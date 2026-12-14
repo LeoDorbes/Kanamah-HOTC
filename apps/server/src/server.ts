@@ -2,34 +2,62 @@ import { Server, Room, type Client } from 'colyseus';
 import { WebSocketTransport } from '@colyseus/ws-transport';
 import { createServer as createHttpServer } from 'node:http';
 import { randomBytes } from 'node:crypto';
+import { Worker } from 'node:worker_threads';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import express from 'express';
 import cors from 'cors';
 import { Colony, type GameOptions } from '@kanamah/game-core';
-import { CommandSchema, JoinOptionsSchema, RULES } from '@kanamah/protocol';
+import { CommandSchema, GENERATOR_VERSION, JoinOptionsSchema, RULES, worldMapRequestSchema, type TerrainRelease } from '@kanamah/protocol';
 import { SharedState, mirror } from './state.ts';
+import { Expedition, type SpawnPoint } from './expedition.ts';
+import { TerrainStream } from './terrain-stream.ts';
+import { readPublication } from './terrain-release.ts';
 
 const root=fileURLToPath(new URL('../../../',import.meta.url));
 const rooms=new Map<string,ColonyRoom>();
 let roomOptions: GameOptions = {};
+function prepareWorld(release: TerrainRelease) {
+  return new Promise<{seed: string; spawns: SpawnPoint[]}>((resolve, reject) => {
+    const worker = new Worker(new URL('./expedition-worker.ts', import.meta.url), {workerData: release, execArgv: ['--import', 'tsx']});
+    worker.once('message', resolve);
+    worker.once('error', reject);
+    worker.once('exit', () => reject(new Error('La préparation du monde s’est interrompue.')));
+  });
+}
 export class ColonyRoom extends Room<{state:SharedState}> {
   maxClients=RULES.maxPlayers; patchRate=RULES.worldPatchMs; maxMessagesPerSecond=45;
   state=new SharedState(); game!: Colony; visibility='private';
   private wall=Date.now(); private mono=performance.now();
   private lastCombat=new Map<string,string>(); private lastPhase='lobby';
   private subscribed=new Set<string>();
+  private terrain!: TerrainStream;
   private clockNow() { return this.wall+performance.now()-this.mono; }
   async onCreate(options: unknown) {
     const parsed=JoinOptionsSchema.parse(options); this.visibility=parsed.visibility;
     this.roomId=randomBytes(5).toString('hex').slice(0,8).toUpperCase();
-    this.game=new Colony(this.roomId,this.clockNow(),roomOptions);
+    const {active} = await readPublication();
+    if (active.generator !== GENERATOR_VERSION) throw new Error('Cette version du générateur de terrain est indisponible sur le serveur.');
+    const {seed, spawns} = await prepareWorld(active);
+    const expedition = new Expedition(active, seed, spawns);
+    this.terrain = new TerrainStream(expedition);
+    this.game=new Colony(this.roomId,this.clockNow(),{...roomOptions, expedition});
     await this.setPrivate(this.visibility==='private');
     rooms.set(this.roomId,this); this.sync();
     this.setSimulationInterval(()=>this.sync(),50);
     this.onMessage('subscribe',client=>{
+      this.terrain.subscribe(client);
       this.subscribed.add(client.sessionId);this.lastCombat.delete(client.sessionId);this.sync();
+      this.sendInventory(client);
+    });
+    this.onMessage('world-map', (client, value: unknown) => {
+      const request = worldMapRequestSchema.safeParse(value);
+      if (!request.success) return;
+      const player = this.game.players.get(client.sessionId);
+      if (request.data.type === 'close' || (this.game.phase === 'playing' && player?.context === 'world')) {
+        this.terrain.requestWorldMap(client, request.data);
+      }
     });
     this.onMessage('command',async(client,raw:unknown)=>{
       const parsed=CommandSchema.safeParse(raw);
@@ -42,6 +70,7 @@ export class ColonyRoom extends Room<{state:SharedState}> {
       const ack=this.game.command(client.sessionId,parsed.data);
       if(ack.ok&&parsed.data.type==='start') await this.lock();
       this.sync(); client.send('ack',ack);
+      if (ack.ok && parsed.data.type === 'transferItem') this.sendInventory(client);
     });
     this.onMessage('ping',(client,raw:unknown)=>{
       if(typeof raw==='number'&&Number.isFinite(raw)) client.send('pong',{clientNow:raw,serverNow:this.clockNow()});
@@ -53,13 +82,18 @@ export class ColonyRoom extends Room<{state:SharedState}> {
   }
   async onDrop(client:Client) {
     this.subscribed.delete(client.sessionId);
+    this.terrain.disconnect(client.sessionId);
     this.game.setConnected(client.sessionId,false); this.sync();
     try { await this.allowReconnection(client,RULES.reconnectMs/1000); }
-    catch { this.game.leave(client.sessionId); this.lastCombat.delete(client.sessionId); this.sync(); }
+    catch { this.game.leave(client.sessionId); this.terrain.forget(client.sessionId); this.lastCombat.delete(client.sessionId); this.sync(); }
   }
   onReconnect(client:Client) { this.game.setConnected(client.sessionId,true); this.lastCombat.delete(client.sessionId);this.sync(); }
-  onLeave(client:Client) { this.subscribed.delete(client.sessionId);this.game.leave(client.sessionId);this.lastCombat.delete(client.sessionId);this.sync(); }
+  onLeave(client:Client) { this.subscribed.delete(client.sessionId);this.terrain.forget(client.sessionId);this.game.leave(client.sessionId);this.lastCombat.delete(client.sessionId);this.sync(); }
   onDispose() { rooms.delete(this.roomId); }
+  private sendInventory(client: Client) {
+    const inventory = this.game.inventoryFor(client.sessionId);
+    if (inventory) client.send('inventory', inventory);
+  }
   private sync() {
     if(!this.game) return;
     this.game.tick(this.clockNow());
@@ -70,6 +104,8 @@ export class ColonyRoom extends Room<{state:SharedState}> {
     }
     for(const client of this.clients) {
       if(!this.subscribed.has(client.sessionId))continue;
+      const player = this.game.players.get(client.sessionId);
+      if (player) this.terrain.update(client, player, this.game.phase === 'playing' && player.context === 'world');
       const combat=this.game.combatFor(client.sessionId); const key=combat?`${combat.id}:${combat.revision}`:'none';
       const previous=this.lastCombat.get(client.sessionId);
       if(previous!==key) {

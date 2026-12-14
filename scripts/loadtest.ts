@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { cpus, platform, arch } from 'node:os';
 import { Client, type Room } from '@colyseus/sdk';
-import { HEART_POSITION, RULES, SURVIVAL, distance, type Ack, type CombatView, type WorldView } from '@kanamah/protocol';
+import { ACTIONS, HEART_POSITION, RULES, SURVIVAL, distance, getClass, type Ack, type CombatView, type WorldView } from '@kanamah/protocol';
 
 const endpoint=process.env.LOAD_URL??'http://127.0.0.1:2567';
 const duration=Number(process.env.LOAD_SECONDS??(SURVIVAL.preparationMs/1000+90))*1000;
@@ -20,13 +20,16 @@ function act(bot:Bot){
   const f=bot.combat;if(!f||f.phase!=='planning'||f.choices[bot.room.sessionId])return;
   const key=`${f.id}:${f.turn}`;if(key===bot.lastAction)return;
   const me=f.actors.find(a=>a.id===bot.room.sessionId),enemy=f.actors.find(a=>a.side==='monster'&&a.hp>0);
-  if(!me||!enemy||me.hp<=0)return;bot.lastAction=key;
+  if(me?.side!=='player'||!enemy||me.hp<=0)return;bot.lastAction=key;
   // Leave a short rally window so nearby bots actually join six-player encounters.
   setTimeout(()=>{
     const current=bot.combat;
     if(!running||current?.id!==f.id||current.turn!==f.turn||current.phase!=='planning'||current.choices[me.id])return;
-    actions++;const heal=me.hp<45&&me.mp>=2;
-    send(bot,{type:'act',combatId:f.id,turn:f.turn,kind:heal?'heal':me.mp>=2?'strike':'attack',target:heal?me.id:enemy.id});
+    const [basic, skill] = getClass(me.avatar).actions;
+    const heal = ACTIONS[skill].effect === 'heal';
+    const useSkill = me.mp >= ACTIONS[skill].cost && (!heal || me.hp < 45);
+    actions++;
+    send(bot,{type:'act',combatId:f.id,turn:f.turn,kind:useSkill ? skill : basic,target:useSkill && heal ? me.id : enemy.id});
   },1200);
 }
 function attach(room:Room){

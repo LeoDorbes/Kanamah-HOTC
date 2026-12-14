@@ -1,16 +1,45 @@
-import { ACTIONS, COLONY_SERVICES, HEART_POSITION, PLAYER_RALLY, RULES, SURVIVAL, distance, monsterSpawnZones, walkable, type Ack, type Avatar, type Choice, type CombatActor, type CombatView, type Command, type MonsterView, type PlayerView, type Point, type SurvivalPhase, type WorldView } from '@kanamah/protocol';
-import { clearPath, findPath, followPath, steer } from './movement.ts';
+import {
+  ACTIONS, COLONY_SERVICES, COOP_XP_PERCENT_PER_ALLY, HEART_POSITION, MAX_PLAYER_LEVEL, MONSTERS, MONSTER_PROGRESSION,
+  PLAYER_RALLY, RULES, SURVIVAL, characterStats, combatDamage, distance, gameNavigation, getClass, healingPower, maximumHp, maximumMp,
+  monsterLevelAt, monsterSpawnZones, monsterStatsAt, walkable, WORLD_MOVE_RANGE, xpForNextLevel,
+  type Ack, type ClassId, type Choice, type CombatActor, type CombatView, type Command,
+  type InventoryView, type MonsterType, type MonsterView, type PlayerView, type Point, type Stats, type SurvivalPhase, type WorldView,
+} from '@kanamah/protocol';
+import { createInventory, transferItem } from './inventory.ts';
+import { followPath, steer } from './movement.ts';
 import { phaseAt, spawnCreditBetween, type SurvivalSettings } from './survival.ts';
 
 interface Player extends PlayerView {
+  inventory: InventoryView;
+  stats: Stats;
+  lastCombatResult?: { id: string; turn: number };
   path: Point[]; steering: { direction: Point; expiresAt: number } | null;
   repairAt: number; disconnectedAt: number;
 }
-interface Monster extends MonsterView { path?: Point[]; moveAfter: number; nextAttackAt: number }
-interface Combat extends CombatView { x: number; y: number; resolveAt: number }
-export interface GameOptions { turnMs?: number; survival?: Partial<SurvivalSettings>; random?: () => number }
+interface Monster extends MonsterView { xpReward: number; path?: Point[]; moveAfter: number; nextAttackAt: number }
+interface Combat extends CombatView { x: number; y: number; resolveAt: number; xpBudget: number }
+export interface GameOptions {
+  turnMs?: number;
+  survival?: Partial<SurvivalSettings>;
+  random?: () => number;
+  debug?: boolean;
+  debugStartMinute?: number;
+  expedition?: {
+    navigation: Pick<typeof gameNavigation, 'walkable' | 'clearPath' | 'findPath'>;
+    spawns: readonly {point: Point}[];
+    routeToHeart(point: Point): Point[];
+  };
+}
 const hash = (id: string) => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const heartApproach = { x: RULES.heartX, y: RULES.heartY + 2 };
+const pathToHeart = gameNavigation.toward(heartApproach);
+const xpUnits = 100;
+
+function playerProfile(avatar: ClassId, level: number, inventory: InventoryView) {
+  const stats = characterStats(avatar, level, inventory.equipment);
+  return { stats, maxHp: maximumHp(stats), maxMp: maximumMp(stats) };
+}
+
 const startSide = Math.ceil(Math.sqrt(RULES.maxPlayers));
 const startPositions = Array.from({ length: startSide ** 2 }, (_, index) => {
   const center = (startSide - 1) / 2;
@@ -29,8 +58,12 @@ export class Colony {
   startedAt = 0; survivalPhase: SurvivalPhase = 'preparation'; phaseEndsAt = 0; invasionNumber = 0;
   now: number; sequence = 0;
   private readonly turnMs: number;
+  private readonly debug: boolean;
+  private readonly debugOffsetMs: number;
   private readonly survival: SurvivalSettings;
   private readonly spawnZones: ReturnType<typeof monsterSpawnZones>;
+  private readonly expedition: GameOptions['expedition'];
+  private readonly navigation: Pick<typeof gameNavigation, 'walkable' | 'clearPath' | 'findPath'>;
   private readonly random: () => number;
   private spawnCredit = 0;
   private nextSpawnCost: number;
@@ -38,18 +71,28 @@ export class Colony {
   constructor(public code: string, now: number, options: GameOptions = {}) {
     this.now = now;
     this.turnMs = options.turnMs ?? RULES.turnMs;
+    this.debug = options.debug ?? false;
+    const debugMinute = options.debugStartMinute ?? 0;
+    this.debugOffsetMs = this.debug && Number.isInteger(debugMinute) && debugMinute >= 0 && debugMinute <= 1_440
+      ? debugMinute * 60_000 : 0;
     this.survival = { ...SURVIVAL, ...options.survival };
+    if (this.debug) this.survival.preparationMs = 10_000;
     this.spawnZones = monsterSpawnZones(this.survival.spawnCornerInset, this.survival.spawnCornerSize);
+    this.expedition = options.expedition;
+    this.navigation = this.expedition?.navigation ?? gameNavigation;
     this.random = options.random ?? Math.random;
     this.nextSpawnCost = this.rollSpawnCost() * this.survival.firstSpawnIntervalFraction;
   }
-  addPlayer(id: string, name: string, avatar: Avatar) {
+  addPlayer(id: string, name: string, avatar: ClassId) {
     if (this.phase !== 'lobby' || this.players.size >= RULES.maxPlayers) throw new Error('Cette partie ne peut plus accueillir de joueur.');
     if (this.players.has(id)) throw new Error('Ce personnage existe déjà.');
     const order = ++this.sequence; const spawn = this.spawn(order);
-    this.players.set(id, { id, name, avatar, ...spawn, hp: RULES.playerHp, maxHp: RULES.playerHp, mp: 6,
+    const inventory = createInventory();
+    const level = Math.min(MAX_PLAYER_LEVEL, monsterLevelAt(this.debugOffsetMs));
+    const profile = playerProfile(avatar, level, inventory);
+    this.players.set(id, { id, name, avatar, level, xp: 0, skillPoints: level - 1, ...spawn, ...profile, hp: profile.maxHp, mp: profile.maxMp,
       context:'world', combatId:'', deaths:0, respawnAt:0, connected:true, ready:false, loaded:false,
-      order, path:[], steering:null, repairAt:0, disconnectedAt:0 });
+      order, path:[], steering:null, repairAt:0, disconnectedAt:0, inventory });
     if (!this.hostId) this.hostId = id;
     for (const p of this.players.values()) p.ready = false;
   }
@@ -79,6 +122,14 @@ export class Colony {
   }
   private apply(id: string, c: Command) {
     const p = this.players.get(id); if (!p || !p.connected) throw new Error('Personnage indisponible.');
+    if (c.type === 'chooseClass') {
+      if (this.phase !== 'lobby') throw new Error('La classe se choisit dans le salon.');
+      if (p.avatar !== c.classId) {
+        const profile = playerProfile(c.classId, p.level, p.inventory);
+        Object.assign(p, profile, { avatar: c.classId, hp: profile.maxHp, mp: profile.maxMp, ready: false });
+      }
+      return;
+    }
     if (c.type === 'ready') { if (this.phase !== 'lobby') throw new Error('La partie a déjà commencé.'); p.ready = c.ready; return; }
     if (c.type === 'start') {
       if (id !== this.hostId || this.phase !== 'lobby') throw new Error('Seul l’organisateur peut lancer.');
@@ -95,14 +146,29 @@ export class Colony {
         this.startedAt = this.now;
         this.phaseEndsAt = this.now + this.survival.preparationMs;
         this.endsAt = 0;
+        if (this.debug) {
+          this.addMonster({ x: PLAYER_RALLY.x + 4.5, y: PLAYER_RALLY.y }, 'rampant');
+          if (this.debugOffsetMs >= MONSTER_PROGRESSION.spectreAfterMs) {
+            this.addMonster({ x: PLAYER_RALLY.x - 4.5, y: PLAYER_RALLY.y }, 'spectre');
+          }
+        }
       }
       return;
     }
     if (this.phase !== 'playing') throw new Error('La partie n’est pas en cours.');
+    if (c.type === 'transferItem') {
+      if (p.context !== 'world') throw new Error('L’inventaire est accessible sur la carte.');
+      transferItem(p.inventory, c);
+      Object.assign(p, playerProfile(p.avatar, p.level, p.inventory));
+      p.hp = Math.min(p.hp, p.maxHp);
+      p.mp = Math.min(p.mp, p.maxMp);
+      return;
+    }
     if (c.type === 'move') {
       if (p.context !== 'world') throw new Error('Vous ne pouvez pas vous déplacer maintenant.');
-      if (!walkable(c.x, c.y)) throw new Error('Cet endroit n’est pas accessible.');
-      const path = findPath(p, { x: c.x, y: c.y });
+      if (this.expedition && distance(p, c) > WORLD_MOVE_RANGE) throw new Error('Choisissez une destination plus proche.');
+      if (!this.navigation.walkable(c.x, c.y)) throw new Error('Cet endroit n’est pas accessible.');
+      const path = this.navigation.findPath(p, { x: c.x, y: c.y });
       if (!path.length) throw new Error('Aucun chemin vers cet endroit.');
       p.steering = null;
       p.path = path;
@@ -128,7 +194,7 @@ export class Colony {
     }
     if (c.type === 'talk') {
       const vendor = COLONY_SERVICES.find(service => service.id === c.vendorId);
-      if (!vendor || p.context !== 'world' || distance(p, vendor.position) > RULES.vendorTalkRadius || !clearPath(p, vendor.position)) {
+      if (!vendor || p.context !== 'world' || distance(p, vendor.position) > RULES.vendorTalkRadius || !this.navigation.clearPath(p, vendor.position)) {
         throw new Error('Approchez-vous du vendeur pour lui parler.');
       }
       return { vendorId: vendor.id };
@@ -143,10 +209,13 @@ export class Colony {
     if (!f || p.combatId !== f.id || p.context !== 'combat') throw new Error('Vous ne participez pas à ce combat.');
     if (f.phase !== 'planning' || this.now >= f.deadline || f.turn !== c.turn) throw new Error('Ce tour est clos.');
     if (f.choices[id]) throw new Error('Votre action est déjà confirmée.');
-    if (p.mp < ACTIONS[c.kind].cost) throw new Error('Pas assez de points de magie.');
+    if (!getClass(p.avatar).actions.some(kind => kind === c.kind)) throw new Error('Cette action n’est pas disponible pour votre classe.');
+    const action = ACTIONS[c.kind];
+    if (p.mp < action.cost) throw new Error('Pas assez de points de magie.');
     const target = f.actors.find(a => a.id === c.target && a.hp > 0);
-    if (c.kind !== 'guard' && (!target || target.side !== (c.kind === 'heal' ? 'player' : 'monster'))) throw new Error('Cible invalide.');
-    f.choices[id] = {kind:c.kind,target:c.kind === 'guard' ? id : c.target}; f.revision++;
+    if (action.target !== 'self' && target?.side !== action.target) throw new Error('Cible invalide.');
+    f.choices[id] = { kind: c.kind, target: action.target === 'self' ? id : c.target };
+    f.revision++;
     const live = f.actors.filter(a => a.side === 'player' && a.hp > 0);
     if (live.every(a => f.choices[a.id])) this.resolve(f);
   }
@@ -160,12 +229,12 @@ export class Colony {
     if (allAbsent) { this.finish('abandoned'); return; }
     for (const p of this.players.values()) {
       if (p.context === 'respawning' && now >= p.respawnAt) {
-        Object.assign(p,this.spawn(p.order),{context:'world',hp:p.maxHp,mp:6,respawnAt:0,combatId:''});
+        Object.assign(p,this.spawn(p.order),{context:'world',hp:p.maxHp,mp:p.maxMp,respawnAt:0,combatId:''});
       }
       if (p.context !== 'world' || !p.connected) continue;
       if (p.steering) {
         const milliseconds = Math.max(0, Math.min(this.now, p.steering.expiresAt) - movementFrom);
-        steer(p, p.steering.direction, RULES.playerSpeed * milliseconds / 1000);
+        steer(p, p.steering.direction, RULES.playerSpeed * milliseconds / 1000, this.navigation.clearPath);
         if (this.now >= p.steering.expiresAt) p.steering = null;
       } else {
         followPath(p, p.path, RULES.playerSpeed * (this.now - movementFrom) / 1000);
@@ -181,17 +250,17 @@ export class Colony {
     const connectedPlayers = [...this.players.values()].filter(player => player.connected);
     const activePlayers = connectedPlayers.filter(player => player.context === 'world');
     this.updateSurvival(previous, connectedPlayers.length, activePlayers);
-    if (this.survivalPhase === 'preparation') return;
+    if (this.survivalPhase === 'preparation' && !this.debug) return;
     for (const monster of this.monsters.values()) {
       const atHeart = distance(monster, HEART_POSITION) <= this.survival.monsterHeartAttackRadius;
       const milliseconds = this.now - Math.max(movementFrom, monster.moveAfter);
       if (!atHeart && milliseconds > 0) {
-        monster.path ??= findPath(monster, heartApproach);
+        monster.path ??= this.expedition?.routeToHeart(monster) ?? pathToHeart(monster);
         followPath(monster, monster.path, RULES.monsterSpeed * milliseconds / 1000);
         monster.nextAttackAt = this.now + RULES.monsterAttackMs;
       }
 
-      const intercept = activePlayers.find(p => p.context === 'world' && distance(p, monster) <= RULES.interceptRadius && clearPath(p, monster));
+      const intercept = activePlayers.find(p => p.context === 'world' && distance(p, monster) <= RULES.interceptRadius && this.navigation.clearPath(p, monster));
       if (intercept) { this.engage(intercept, monster); continue; }
       if (atHeart && now >= monster.nextAttackAt) {
         this.heartHp = Math.max(0, this.heartHp - this.survival.monsterHeartDamage);
@@ -226,31 +295,67 @@ export class Colony {
   }
 
   private spawnMonster(activePlayers: Player[]): boolean {
-    const { spawnLocationAttempts, spawnClearanceFromPlayer, monsterHp } = this.survival;
+    const { spawnLocationAttempts, spawnClearanceFromPlayer } = this.survival;
+    if (this.expedition) {
+      const available = this.expedition.spawns.filter(({point}) =>
+        activePlayers.every(player => distance(player, point) >= spawnClearanceFromPlayer));
+      const spawn = available[Math.floor(this.random() * available.length)];
+      if (!spawn) return false;
+      this.spawnTypeAt(spawn.point);
+      return true;
+    }
     for (let i = 0; i < spawnLocationAttempts; i++) {
       const zone = this.spawnZones[Math.floor(this.random() * this.spawnZones.length)];
       const point = {
         x: zone.left + this.random() * (zone.right - zone.left),
         y: zone.top + this.random() * (zone.bottom - zone.top),
       };
-      if (!walkable(point.x, point.y) || activePlayers.some(player => distance(player, point) < spawnClearanceFromPlayer)) continue;
-      const id = `m${++this.sequence}`;
-      this.monsters.set(id, {id, ...point, hp: monsterHp, maxHp: monsterHp, moveAfter: this.now, nextAttackAt: 0});
+      if (!this.navigation.walkable(point.x, point.y) || activePlayers.some(player => distance(player, point) < spawnClearanceFromPlayer)) continue;
+      this.spawnTypeAt(point);
       return true;
     }
     return false;
   }
+
+  private spawnTypeAt(point: Point) {
+    const spectreAvailable = this.monsterAge() >= MONSTER_PROGRESSION.spectreAfterMs;
+    this.addMonster(point, spectreAvailable && this.random() < MONSTER_PROGRESSION.spectreChance ? 'spectre' : 'rampant');
+  }
+
+  private monsterAge() {
+    return this.now - this.startedAt + this.debugOffsetMs;
+  }
+
+  private addMonster(point: Point, type: MonsterType) {
+    const id = `m${++this.sequence}`;
+    const level = monsterLevelAt(this.monsterAge());
+    const hp = maximumHp(monsterStatsAt(type, level));
+    this.monsters.set(id, {
+      id, ...point, type, level, xpReward: MONSTERS[type].xpReward, hp, maxHp: hp,
+      moveAfter: this.now, nextAttackAt: 0,
+    });
+  }
   engage(p: Player, m: Monster): Combat {
     const id=`c${++this.sequence}`;
+    const profile = MONSTERS[m.type];
+    const enemy: CombatActor = {
+      id: m.id, name: profile.name, side: 'monster', level: m.level, monsterType: m.type,
+      hp: m.hp, maxHp: m.maxHp, mp: 0, maxMp: 0, stats: monsterStatsAt(m.type, m.level),
+      initiative: profile.initiative, guarded: false, connected: true,
+    };
     const f: Combat = {id,x:m.x,y:m.y,turn:1,phase:'planning',deadline:this.now+this.turnMs,
-      actors:[{id:m.id,name:'Rampant',side:'monster',hp:m.hp,maxHp:m.maxHp,mp:0,avatar:'snake',initiative:hash(m.id)%100,guarded:false,connected:true}],
+      actors:[enemy], xpBudget: m.xpReward,
       choices:{},events:[],outcome:'',revision:1,resolveAt:0};
     this.monsters.delete(m.id); this.combats.set(id,f); this.enter(p,f); return f;
   }
   private enter(p: Player,f: Combat) {
     p.context='combat'; p.combatId=f.id; p.path=[]; p.steering=null;
     f.actors=f.actors.filter(a=>a.id!==p.id); delete f.choices[p.id];
-    f.actors.push({id:p.id,name:p.name,side:'player',hp:p.hp,maxHp:p.maxHp,mp:p.mp,avatar:p.avatar,initiative:hash(p.id)%100,guarded:false,connected:p.connected});
+    f.actors.push({
+      id: p.id, name: p.name, side: 'player', avatar: p.avatar, level: p.level,
+      hp: p.hp, maxHp: p.maxHp, mp: p.mp, maxMp: p.maxMp, stats: { ...p.stats },
+      initiative: getClass(p.avatar).initiative, guarded: false, connected: p.connected,
+    });
     f.actors.sort((a,b)=>b.initiative-a.initiative||a.id.localeCompare(b.id)); f.revision++;
   }
   private resolve(f: Combat) {
@@ -262,30 +367,80 @@ export class Colony {
       if (actor.side==='monster') {
         const targets=f.actors.filter(a=>a.side==='player'&&a.hp>0); if (!targets.length) break;
         const target=targets[(hash(actor.id)+f.turn)%targets.length];
-        const damage=Math.ceil(this.survival.monsterCombatDamage*(target.guarded ? .5 : 1)); this.damage(f,actor,target,damage);
+        const attack = MONSTERS[actor.monsterType].attack;
+        this.damage(f, actor, target, combatDamage(actor.stats, target.stats, attack, target.guarded));
       } else {
         const choice: Choice=f.choices[actor.id]??{kind:'guard',target:actor.id};
+        const action = ACTIONS[choice.kind];
         const target=f.actors.find(a=>a.id===choice.target&&a.hp>0);
-        if (choice.kind==='guard' || !target || actor.mp<ACTIONS[choice.kind].cost) {
+        if (action.effect === 'guard' || !target || actor.mp < action.cost) {
           actor.guarded=true; f.events.push({kind:'guard',source:actor.id,text:`${actor.name} se défend.`});
         } else {
-          actor.mp-=ACTIONS[choice.kind].cost;
-          if (choice.kind==='heal') {
-            const amount=Math.min(30,target.maxHp-target.hp); target.hp+=amount;
+          actor.mp -= action.cost;
+          if (action.effect === 'heal') {
+            const amount = Math.min(healingPower(actor.stats, action.power), target.maxHp - target.hp);
+            target.hp += amount;
             f.events.push({kind:'heal',source:actor.id,target:target.id,amount,text:`${actor.name} rend ${amount} PV à ${target.name}.`});
-          } else this.damage(f,actor,target,choice.kind==='strike'?32:18);
+          } else {
+            this.damage(f, actor, target, combatDamage(actor.stats, target.stats, action, target.guarded));
+          }
         }
-        actor.mp=Math.min(6,actor.mp+1);
+        actor.mp = Math.min(actor.maxMp, actor.mp + 1);
       }
     }
     for (const a of f.actors.filter(a=>a.side==='player')) {
-      const p=this.players.get(a.id); if (!p) continue;
+      const p=this.players.get(a.id); if (p?.combatId !== f.id) continue;
       p.hp=a.hp; p.mp=a.mp;
-      if (a.hp<=0 && p.context==='combat') this.die(p);
+      if (a.hp <= 0 && p.context === 'combat') {
+        p.lastCombatResult = { id: f.id, turn: f.turn };
+        this.die(p);
+      }
     }
     const enemyAlive=f.actors.some(a=>a.side==='monster'&&a.hp>0), playerAlive=f.actors.some(a=>a.side==='player'&&a.hp>0);
     f.outcome=!playerAlive?'defeat':!enemyAlive?'victory':'';
+    if (f.outcome === 'victory') this.rewardVictory(f);
     f.resolveAt=this.now+Math.min(3500,1000+f.events.length*350); f.revision++;
+  }
+
+  private rewardVictory(fight: Combat) {
+    const members = fight.actors.flatMap(actor => {
+      if (actor.side !== 'player' || actor.hp <= 0) return [];
+      const player = this.players.get(actor.id);
+      return player?.connected && player.combatId === fight.id ? [{ actor, player }] : [];
+    });
+    if (members.length === 0) return;
+    const baseBudget = Math.round(fight.xpBudget * xpUnits);
+    const bonusPercent = COOP_XP_PERCENT_PER_ALLY * (members.length - 1);
+    const teamBudget = baseBudget + Math.round(baseBudget * bonusPercent / 100);
+    // Split in hundredths and distribute the remainder to keep the total fixed.
+    const share = (budget: number, index: number) =>
+      Math.floor(budget / members.length) + Number(index < budget % members.length);
+    const rewards: NonNullable<CombatView['rewards']> = {};
+
+    for (const [index, { actor, player }] of members.entries()) {
+      if (player.level >= MAX_PLAYER_LEVEL) continue;
+      const previousLevel = player.level;
+      const earned = share(teamBudget, index);
+      let xpProgress = Math.round(player.xp * xpUnits) + earned;
+      for (let threshold = xpForNextLevel(player.level); threshold !== null && xpProgress >= threshold * xpUnits;
+        threshold = xpForNextLevel(player.level)) {
+        xpProgress -= threshold * xpUnits;
+        player.level++;
+        player.skillPoints++;
+      }
+
+      const xp = player.level === MAX_PLAYER_LEVEL ? earned - xpProgress : earned;
+      player.xp = player.level === MAX_PLAYER_LEVEL ? 0 : xpProgress / xpUnits;
+      rewards[player.id] = { xp: xp / xpUnits, bonusXp: Math.max(0, xp - share(baseBudget, index)) / xpUnits };
+      if (player.level !== previousLevel) {
+        rewards[player.id].newLevel = player.level;
+        const profile = playerProfile(player.avatar, player.level, player.inventory);
+        Object.assign(player, profile);
+        Object.assign(actor, profile, { level: player.level });
+      }
+    }
+
+    fight.rewards = rewards;
   }
   private damage(f: Combat,source: CombatActor,target: CombatActor,amount: number) {
     target.hp=Math.max(0,target.hp-amount);
@@ -300,7 +455,12 @@ export class Colony {
     for (const a of f.actors) {
       if (a.side==='player'&&a.hp>0) {
         const p=this.players.get(a.id); if (p) Object.assign(p,{context:'world',combatId:'',x:f.x,y:f.y});
-      } else if (a.side==='monster'&&a.hp>0) this.monsters.set(a.id,{id:a.id,x:f.x,y:f.y,hp:a.hp,maxHp:a.maxHp,moveAfter:this.now+1000,nextAttackAt:this.now+1000});
+      } else if (a.side === 'monster' && a.hp > 0) {
+        this.monsters.set(a.id, {
+          id: a.id, type: a.monsterType, level: a.level, xpReward: f.xpBudget, x: f.x, y: f.y, hp: a.hp, maxHp: a.maxHp,
+          moveAfter: this.now + 1_000, nextAttackAt: this.now + 1_000,
+        });
+      }
     }
     this.combats.delete(f.id);
   }
@@ -315,13 +475,21 @@ export class Colony {
     return {code:this.code,phase:this.phase,hostId:this.hostId,heartHp:this.heartHp,heartMaxHp:RULES.heartHp,
       survivalPhase:this.survivalPhase,phaseEndsAt:this.phaseEndsAt,invasionNumber:this.invasionNumber,
       startedAt:this.startedAt,serverNow:this.now,endsAt:this.endsAt,
-      players:Object.fromEntries([...this.players].map(([id,{path,steering,repairAt,disconnectedAt,...p}])=>[id,p])),
-      monsters:Object.fromEntries([...this.monsters].map(([id,{path,moveAfter,nextAttackAt,...m}])=>[id,m])),
+      players:Object.fromEntries([...this.players].map(([id,{path,steering,repairAt,disconnectedAt,inventory,stats,lastCombatResult,...p}])=>[id,p])),
+      monsters:Object.fromEntries([...this.monsters].map(([id,{path,moveAfter,nextAttackAt,xpReward,...m}])=>[id,m])),
       fights:Object.fromEntries([...this.combats].map(([id,f])=>[id,{id,x:f.x,y:f.y,count:f.actors.filter(a=>a.side==='player'&&a.hp>0).length,turn:f.turn,phase:f.phase}]))};
   }
+  inventoryFor(id: string): InventoryView | null {
+    const inventory = this.players.get(id)?.inventory;
+    return inventory ? { revision: inventory.revision, cells: [...inventory.cells], equipment: { ...inventory.equipment } } : null;
+  }
   combatFor(id: string): CombatView|null {
-    const p=this.players.get(id); const f=p?.combatId?this.combats.get(p.combatId):undefined;
-    if(!f) return null;
-    const {x,y,resolveAt,...view}=f; return structuredClone(view);
+    const player = this.players.get(id);
+    if (!player) return null;
+    const last = player.context === 'respawning' ? player.lastCombatResult : undefined;
+    const combatId = player.combatId || last?.id;
+    const f = combatId ? this.combats.get(combatId) : undefined;
+    if (!f || last && (f.phase !== 'resolving' || f.turn !== last.turn)) return null;
+    const {x,y,resolveAt,xpBudget,...view}=f; return structuredClone(view);
   }
 }

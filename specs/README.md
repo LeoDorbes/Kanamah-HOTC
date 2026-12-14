@@ -14,6 +14,8 @@ Ce dossier décrit le concept, les règles du prototype et les prochaines foncti
 | [06 — Validation V1](06-validation-v1.md) | Tests effectués, mesure locale à 64 clients et limites de vérification. |
 | [07 — Périmètre fonctionnel](07-perimetre-fonctionnel.md) | Vue d’ensemble du jeu actuel et des évolutions prévues par domaine. |
 | [08 — Backlog des epics](08-backlog-epics.md) | Fonctionnalités à construire, questions de conception, statuts et modèle de fiche. |
+| [09 — Classes, statistiques et progression](09-classes-statistiques-et-progression.md) | Choix de classe, effets des statistiques et de l’équipement, expérience, arbres et montée en puissance des monstres. |
+| [10 — Génération de carte par chunks](10-generation-de-carte.md) | Prairie et forêt, jonctions, déplacements et atelier de debug autonome. |
 
 ## Statut des informations
 
@@ -21,7 +23,7 @@ Ce dossier décrit le concept, les règles du prototype et les prochaines foncti
 - **Proposé** : recommandation pour rendre un premier prototype concret ; ne constitue pas une décision validée par le porteur du projet.
 - **Ouvert** : choix de conception encore indéterminé.
 
-Les choix confirmés sont recensés dans la vision : carte sur grille, combats rétro sans grille avec chronomètres indépendants, renforts par épée proche, cible de 64 joueurs par partie et limite de 6 par combat. Les monstres avancent vers le Heart of the City et doivent être interceptés. Les tours durent au maximum 20 secondes et les actions suivent l'initiative, arbitraire en V1. Le respawn intervient après 15, 30, 45 secondes selon le nombre de morts. La progression et l'acquisition de compétences sont hors V1. Les autres valeurs utilisées pour les essais sont des réglages de prototype explicités dans le document 05.
+Les choix confirmés sont recensés dans la vision. La carte commune accueille jusqu’à 64 joueurs et les combats jusqu’à 6, avec des renforts par épée proche. Les monstres avancent vers le Heart of the City et doivent être interceptés. Les tours durent au maximum 20 secondes et les actions suivent l’initiative du profil. Le respawn intervient après 15, 30, 45 secondes selon le nombre de morts. Les réglages jouables se trouvent dans le document 05 et la progression prévue dans le document 09.
 
 Pour faire évoluer le référentiel, modifier le document concerné et indiquer les décisions effectivement validées. Les réglages de prototype doivent rester distincts des éléments confirmés du concept.
 

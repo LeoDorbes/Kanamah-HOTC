@@ -6,10 +6,10 @@ Le [périmètre fonctionnel](07-perimetre-fonctionnel.md) donne la vue d’ensem
 
 | Epic | Fonctionnalité | Statut |
 | --- | --- | --- |
-| E-01 | [Inventaire du joueur](#e-01-inventaire-du-joueur) | À cadrer |
+| E-01 | [Inventaire du joueur](#e-01-inventaire-du-joueur) | Jouable |
 | E-02 | [Butin de combat](#e-02-butin-de-combat) | À cadrer |
-| E-03 | [Statistiques du personnage](#e-03-statistiques-du-personnage) | À cadrer |
-| E-04 | [Niveaux du personnage](#e-04-niveaux-du-personnage) | À cadrer |
+| E-03 | [Statistiques du personnage](#e-03-statistiques-du-personnage) | Jouable |
+| E-04 | [Niveaux du personnage](#e-04-niveaux-du-personnage) | Jouable |
 | E-05 | [Arbres de compétences](#e-05-arbres-de-compétences) | À cadrer |
 | E-06 | [Récolte sur la carte](#e-06-récolte-sur-la-carte) | À cadrer |
 | E-07 | [Forge](#e-07-forge) | À cadrer |
@@ -17,6 +17,7 @@ Le [périmètre fonctionnel](07-perimetre-fonctionnel.md) donne la vue d’ensem
 | E-09 | [Milice](#e-09-milice) | À cadrer |
 | E-10 | [Coffre commun](#e-10-coffre-commun) | À cadrer |
 | E-11 | [Murailles et brèches](#e-11-murailles-et-brèches) | À cadrer |
+| E-12 | [Évolution des monstres](#e-12-évolution-des-monstres) | En cours |
 
 ## Objets et récompenses
 
@@ -24,7 +25,15 @@ Le [périmètre fonctionnel](07-perimetre-fonctionnel.md) donne la vue d’ensem
 
 **Besoin.** Chaque joueur dispose d’un inventaire personnel pour consulter et ranger les objets de son personnage. Le butin, la récolte, la forge et le coffre commun sont liés à cet inventaire.
 
-**À trancher.** Quels objets s’empilent ou s’équipent ? Quelle capacité retenir et que faire lorsqu’elle est atteinte ? Qu’est-ce que le joueur conserve après une mort ou entre deux parties ?
+**Décisions.** Le sac contient 24 cases (6 × 4). Un objet occupe une case. Chaque personnage reçoit au départ un collier, un anneau, un chapeau, une armure, des jambières, des bottes et une arme dans son sac. L’équipement comprend un emplacement pour chaque type, avec un deuxième emplacement d’anneau.
+
+Sur la carte, le bouton « Inventaire » ou la touche `I` ouvre le sac. Les emplacements d’équipement sont superposés à l’avatar translucide. Un clic sur un objet ouvre sa fiche avec ses bonus et l’effet sur le personnage. Le joueur l’équipe avec le bouton ou en double-cliquant dans le sac. La pièce remplacée revient dans la case libérée. Déséquiper utilise la première case libre du sac et demande de libérer une place si le sac est plein.
+
+Pour les anneaux, le premier emplacement libre est prioritaire. Quand les deux sont occupés, le joueur choisit dans la fiche lequel remplacer, avec « Anneau 1 » par défaut. Le double-clic utilise ce même emplacement.
+
+Le glisser-déposer reste disponible et un emplacement d’équipement n’accepte que le type correspondant. Déposer un objet dans la zone « Jeter l’objet » le retire de la partie. Le sac et l’équipement sont conservés à la réapparition et à la reconnexion. Une nouvelle partie attribue de nouveau les objets de départ.
+
+**À trancher.** Quelles règles d’empilement et de débordement retenir lorsque le butin et les ressources seront disponibles ? Les bonus des objets équipés sont traités dans [E-03](#e-03-statistiques-du-personnage).
 
 ### E-02 Butin de combat
 
@@ -34,23 +43,31 @@ Le [périmètre fonctionnel](07-perimetre-fonctionnel.md) donne la vue d’ensem
 
 ## Progression du personnage
 
+Les règles confirmées et les réglages ouverts sont détaillés dans [Classes, statistiques et progression](09-classes-statistiques-et-progression.md).
+
 ### E-03 Statistiques du personnage
 
 **Besoin.** Chaque personnage possède des statistiques qui influencent son efficacité. L’initiative doit notamment déterminer l’ordre des actions en combat, conformément au choix déjà documenté.
 
-**À trancher.** Quelles statistiques exposer et quels effets leur donner ? Comment les niveaux, l’équipement et les compétences modifient-ils ces valeurs ?
+**Décisions.** Le joueur choisit Guerrier, Archer, Mage ou Prêtre dans le lobby. Les sept statistiques ont des effets définis sur les PV, le mana, les dégâts et les résistances. Les bonus d’équipement entrent dans le calcul.
+
+**Jouable.** Les quatre classes disposent de profils et d’actions de départ. Les formules et les bonus d’équipement s’appliquent en combat contre le Rampant. Leurs valeurs servent de point de départ pour les essais d’équilibrage.
 
 ### E-04 Niveaux du personnage
 
 **Besoin.** Chaque personnage peut monter de niveau au cours de la partie.
 
-**À trancher.** Quelles actions font progresser le personnage ? Que débloque un niveau et à quel rythme ? Quels acquis, le cas échéant, persistent entre deux parties ?
+**Décisions.** La progression va du niveau 1 au niveau 60 au sein de chaque partie. L’expérience d’une victoire est partagée entre les membres présents à la fin du combat. Le niveau 2 demande trois victoires solo contre le Rampant, puis les paliers augmentent. Chaque niveau gagné donne des points de statistiques selon la classe et un point de compétence.
+
+**Jouable.** Le budget d’XP du monstre se divise entre les membres vivants et connectés à la victoire. Chaque autre participant ajoute 5 % à la part obtenue. Les paliers et les gains de statistiques par classe sont détaillés dans [Expérience et niveaux des joueurs](09-classes-statistiques-et-progression.md#expérience-et-niveaux-des-joueurs).
 
 ### E-05 Arbres de compétences
 
 **Besoin.** Les joueurs peuvent acquérir des compétences et orienter l’évolution de leur personnage par leurs choix dans des arbres de compétences.
 
-**À trancher.** Comment gagne-t-on des points ou des déblocages ? Comment les branches se distinguent-elles ? Quel lien les arbres entretiennent-ils avec les niveaux, et peut-on revenir sur ses choix ?
+**Décisions.** Chaque classe a son arbre de compétences actives et passives. Le joueur y dépense les points gagnés en montant de niveau.
+
+**À trancher.** Contenu des branches, prérequis, coûts des nœuds et réattribution des points.
 
 ## Exploration
 
@@ -93,6 +110,18 @@ La forge, le comptoir, la Milice, le coffre commun et les murailles sont visible
 **Besoin.** Les murailles protègent la colonie. Les monstres peuvent les briser par endroits, ouvrir une brèche et franchir la défense pour poursuivre vers le Heart of the City.
 
 **À trancher.** Quelles sections peuvent céder et comment rendre leur état visible ? Les joueurs peuvent-ils réparer une section ou refermer une brèche pendant une invasion ?
+
+## Monstres
+
+### E-12 Évolution des monstres
+
+**Besoin.** La menace évolue au fil de la partie et pousse les défenseurs à s’entraider contre les ennemis les plus forts.
+
+**Décisions.** Les types de monstres évoluent. Leur niveau passe de 1 à 60 en deux heures puis continue à augmenter avec leurs statistiques. Les élites se distinguent par une aura et demandent souvent des renforts.
+
+**Jouable.** Le niveau et les statistiques sont fixés à l’apparition. Le Rampant attaque physiquement et le Spectre inflige des dégâts magiques à partir de la quinzième minute.
+
+**À trancher.** Équilibrage en partie longue et règles d’apparition et de combat des élites. Voir [Évolution des monstres](09-classes-statistiques-et-progression.md#évolution-des-monstres).
 
 ## Tenir le backlog à jour
 

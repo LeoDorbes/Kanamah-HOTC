@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventaire · Maquette Heart of the City</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+      color: #eee8d7;
+      --panel: #182925;
+      --recess: #10201c;
+      --line: #546346;
+      --gold: #f0d093;
+      --muted: #b6c4b8;
+      --green: #a7dfb4;
+      --red: #f1b6a2;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 280px;
+      padding: clamp(12px, 4vw, 52px);
+      background: linear-gradient(#0e201aab, #0b1916f2 90%), url("../Graphics/Battlebacks/001-Grassland01.jpg") center / cover fixed #12211b;
+    }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    button:focus-visible { outline: 2px solid #ffe4ab; outline-offset: 3px; }
+    h1, h2, h3, p, dl, dd, ul { margin: 0; }
+    h1, .item-name { font-family: Georgia, serif; font-weight: normal; color: var(--gold); }
+    h2 { font-size: 1.05rem; font-weight: 650; }
+    small { color: var(--muted); font-size: .79rem; }
+    .page { width: min(1110px, 100%); margin-inline: auto; }
+    .inventory {
+      overflow: clip;
+      border: 1px solid #897a508c;
+      border-radius: 9px;
+      background: #182923;
+      box-shadow: 0 24px 64px #0007;
+    }
+    .inventory-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px clamp(14px, 2.5vw, 27px);
+      border-bottom: 1px solid #b7a37240;
+      background: linear-gradient(110deg, #293a30, #1a2c25 65%);
+    }
+    .identity { display: flex; align-items: center; gap: 13px; }
+    .portrait {
+      display: grid;
+      flex: 0 0 53px;
+      width: 53px;
+      height: 58px;
+      place-items: center;
+      border: 1px solid #9c895573;
+      border-radius: 5px;
+      background: #12211b;
+    }
+    .portrait span {
+      width: 32px;
+      height: 48px;
+      background: url("../Graphics/Characters/001-Fighter01.png") 0 0 no-repeat;
+      image-rendering: pixelated;
+    }
+    h1 { font-size: clamp(1.65rem, 3.2vw, 2.3rem); line-height: 1.1; }
+    .identity p { margin-top: 4px; color: var(--muted); font-size: .85rem; }
+    .close {
+      width: 36px;
+      height: 36px;
+      border: 1px solid #7780657c;
+      border-radius: 4px;
+      background: #14251e;
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+    .content {
+      display: grid;
+      grid-template-columns: minmax(202px, .82fr) minmax(270px, 1.25fr) minmax(254px, 1fr);
+      grid-template-areas: "equipment bag item";
+      gap: 12px;
+      padding: 13px;
+      align-items: start;
+    }
+    .pane {
+      min-width: 0;
+      padding: clamp(12px, 1.5vw, 17px);
+      border: 1px solid #66745958;
+      border-radius: 5px;
+      background: var(--panel);
+    }
+    .pane-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+    .pane-heading span { font-size: .8rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .bag { grid-area: bag; }
+    .equipment { grid-area: equipment; }
+    .item { grid-area: item; border-color: #9c895571; background: linear-gradient(140deg, #23352a, var(--panel) 64%); }
+    .bag-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(4px, .75vw, 7px); padding: 0; list-style: none; }
+    .slot {
+      display: grid;
+      place-items: center;
+      min-width: 0;
+      width: 100%;
+      padding: 3px;
+      border: 1px solid #5b694d;
+      border-radius: 4px;
+      background: linear-gradient(145deg, #293b2c, #1f3025 72%);
+    }
+    .bag-grid .slot { aspect-ratio: 1; }
+    .slot img, .item-icon img { display: block; width: 32px; height: 32px; object-fit: contain; image-rendering: pixelated; }
+    .bag-grid .slot img { width: min(32px, 85%); height: auto; aspect-ratio: 1; }
+    .slot.empty { background: var(--recess); border-color: #455843; }
+    button.slot:hover, .close:hover { border-color: #b7b47c; background: #344735; }
+    button.slot.selected {
+      border-color: #f2cf89;
+      background: linear-gradient(140deg, #514c2e, #383e2b);
+      box-shadow: inset 0 0 0 1px #e1be6e63;
+    }
+    .leggings {
+      display: block;
+      width: 32px;
+      height: 32px;
+      background: url("../Graphics/Icons/items.png") -32px -480px no-repeat;
+      image-rendering: pixelated;
+    }
+    .wear-map {
+      position: relative;
+      width: min(100%, 265px);
+      height: 302px;
+      margin-inline: auto;
+      border: 1px solid #677b5e5e;
+      border-radius: 6px;
+      background: radial-gradient(ellipse at 50% 48%, #384636, #12221c 75%);
+    }
+    .wear-avatar {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      height: 92%;
+      max-width: 100%;
+      transform: translate(-50%, -50%);
+      object-fit: contain;
+      image-rendering: pixelated;
+      opacity: .46;
+      pointer-events: none;
+    }
+    .equipment-grid { position: absolute; inset: 0; padding: 0; list-style: none; }
+    .equipment-grid li {
+      position: absolute;
+      left: var(--x, 50%);
+      top: var(--y);
+      transform: translate(-50%, -50%);
+    }
+    .equip-head { --y: 11%; }
+    .equip-neck { --y: 29%; }
+    .equip-body { --y: 47%; }
+    .equip-legs { --y: 66%; }
+    .equip-feet { --y: 87%; }
+    .equip-ring-left { --x: 16%; --y: 53%; }
+    .equip-ring-right { --x: 84%; --y: 53%; }
+    .equip-weapon { --x: 16%; --y: 31%; }
+    .equipment-grid .slot {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      padding: 1px;
+      background: #192b22dc;
+      border-color: #788369;
+      box-shadow: 0 2px 6px #0d181977;
+    }
+    .equipment-grid .slot img { width: 27px; height: 27px; }
+    .equipment-grid .slot .leggings { transform: scale(.85); }
+    .equipment-grid .slot.empty { background: #12241da6; border-style: dashed; }
+    .equipment-grid .slot.empty .dash { color: #9caa98; line-height: 1; }
+    .equipment-grid .slot.replace { border-color: #d3b879; }
+    .equipment-grid button.slot:hover { border-color: #d9c089; background: #324635; }
+    .equip-label {
+      position: absolute;
+      top: calc(100% + 1px);
+      left: 50%;
+      transform: translateX(-50%);
+      color: #f0eadc;
+      font-size: .68rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      text-shadow: 0 1px 3px #0a1612, 0 1px 4px #0a1612;
+    }
+    .character { margin-top: 16px; padding-top: 12px; border-top: 1px solid #677b5e5e; }
+    .character h3, .item h3, .equipped-example h3 { font-size: .84rem; font-weight: 650; color: #e6e2ce; }
+    .character h3 { margin-bottom: 1px; }
+    .character dl { margin-top: 7px; }
+    .character dl div, .stat-lines div, .effect-lines div {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 5px;
+    }
+    dt { color: #c9d2c4; }
+    dd { font-variant-numeric: tabular-nums; }
+    .character dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 11px; }
+    .character dl div { font-size: .73rem; padding-block: 4px; }
+    .character dl div:last-child { grid-column: 1 / -1; }
+    .shortcut { margin-top: 13px; font-size: .79rem; line-height: 1.6; color: var(--muted); }
+    .shortcut strong { color: #e8dfc7; font-weight: 600; }
+    .item-header { display: flex; align-items: center; gap: 11px; margin-bottom: 15px; }
+    .item-icon {
+      display: grid;
+      flex: 0 0 51px;
+      width: 51px;
+      height: 51px;
+      place-items: center;
+      border: 1px solid #ae996374;
+      border-radius: 5px;
+      background: #131f18;
+    }
+    .item-icon img { width: 38px; height: 38px; }
+    .item-name { font-size: clamp(1.25rem, 2vw, 1.52rem); line-height: 1.17; }
+    .item-type { color: #bbcbbb; font-size: .76rem; }
+    .stats-block { margin-bottom: 14px; }
+    .stat-lines, .effect-lines { font-size: .84rem; margin-top: 4px; }
+    .stat-lines div, .effect-lines div { padding: 5px 0; border-bottom: 1px solid #64755b4d; }
+    .stat-lines dd { color: var(--green); font-weight: 650; }
+    .comparison { padding: 10px 11px; border-radius: 4px; border: 1px solid #6d805963; background: #0e201cbf; }
+    .comparison .positive { color: var(--green); }
+    .comparison .negative { color: var(--red); }
+    .before, .arrow { color: #b7c5b6; }
+    .effect-lines div:last-child { border-bottom: 0; }
+    .action { width: 100%; margin-top: 13px; min-height: 42px; padding: 7px 10px; border-radius: 4px; font-weight: 700; }
+    .primary { border: 1px solid #ebd097; background: #dec17d; color: #17241d; }
+    .primary:hover { background: #f0d6a0; }
+    .secondary { border: 1px solid #9d9366; background: #283b30; color: #eee5ce; }
+    .secondary:hover { background: #374c3d; }
+    .action-note { margin-top: 7px; color: var(--muted); font-size: .78rem; }
+    .action-note strong { color: #ece1c6; font-weight: 600; }
+    .review {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(250px, 1fr);
+      gap: 12px;
+      margin-top: 13px;
+      align-items: start;
+    }
+    .review .pane { background: #192923f5; }
+    .notes p, .notes li { font-size: .87rem; color: var(--muted); }
+    .notes p { margin-top: 5px; }
+    .notes ul { margin-top: 10px; padding-left: 1.1rem; }
+    .notes li + li { margin-top: 6px; }
+    .notes li strong { color: #eadfc4; }
+    .equipped-example > h2 { margin-bottom: 12px; }
+    .equipped-example .item-header { margin-bottom: 9px; }
+    .equipped-example .item-name { font-size: 1.26rem; }
+    .equipped-example .stats-block { margin-bottom: 10px; }
+
+    @media (max-width: 890px) {
+      .content { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "bag item" "equipment equipment"; }
+    }
+    @media (601px <= width <= 890px) {
+      .equipment { display: grid; grid-template-columns: minmax(0, 265px) minmax(0, 1fr); gap: 0 18px; align-items: start; }
+      .equipment .pane-heading { grid-column: 1 / -1; }
+      .equipment .character { margin-top: 0; padding-top: 0; border-top: 0; }
+    }
+    @media (max-width: 600px) {
+      .content { grid-template-columns: minmax(0, 1fr); grid-template-areas: "bag" "item" "equipment"; gap: 9px; padding: 9px; }
+      .review { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="inventory" aria-labelledby="inventory-title">
+      <header class="inventory-header">
+        <div class="identity">
+          <div class="portrait" aria-hidden="true"><span></span></div>
+          <div>
+            <h1 id="inventory-title">Inventaire</h1>
+            <p>Aline · Guerrier niveau 6</p>
+          </div>
+        </div>
+        <button type="button" class="close" aria-label="Fermer l’inventaire">×</button>
+      </header>
+
+      <div class="content">
+        <section class="pane bag" aria-labelledby="bag-title">
+          <header class="pane-heading"><h2 id="bag-title">Sac</h2><span>8 / 24</span></header>
+          <ul class="bag-grid">
+            <li><button type="button" class="slot selected" aria-pressed="true" aria-label="Épée de la garde" title="Épée de la garde"><img src="../Graphics/Icons/001-Weapon01.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Bottes de marche" title="Bottes de marche"><img src="../Graphics/Icons/020-Accessory05.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Anneau de fer" title="Anneau de fer"><img src="../Graphics/Icons/016-Accessory01.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Pendentif de cuivre" title="Pendentif de cuivre"><img src="../Graphics/Icons/017-Accessory02.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Chapeau de cuir" title="Chapeau de cuir"><img src="../Graphics/Icons/011-Head02.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Armure de recrue" title="Armure de recrue"><img src="../Graphics/Icons/014-Body02.png" alt=""></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Jambières de recrue" title="Jambières de recrue"><span class="leggings" aria-hidden="true"></span></button></li>
+            <li><button type="button" class="slot" aria-pressed="false" aria-label="Épée d’entraînement" title="Épée d’entraînement"><img src="../Graphics/Icons/004-Weapon04.png" alt=""></button></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+            <li class="slot empty" aria-hidden="true"></li>
+          </ul>
+          <p class="shortcut"><strong>Clic</strong> pour lire la fiche<br><strong>Double-clic</strong> pour équiper ou remplacer</p>
+        </section>
+
+        <section class="pane item" aria-labelledby="selected-item">
+          <header class="item-header">
+            <div class="item-icon"><img src="../Graphics/Icons/001-Weapon01.png" alt=""></div>
+            <div>
+              <p class="item-type">Arme · Dans le sac</p>
+              <h2 class="item-name" id="selected-item">Épée de la garde</h2>
+            </div>
+          </header>
+          <div class="stats-block">
+            <h3>Bonus de l’objet</h3>
+            <dl class="stat-lines">
+              <div><dt>Force</dt><dd>+6</dd></div>
+              <div><dt>Robustesse</dt><dd>+1</dd></div>
+            </dl>
+          </div>
+          <div class="comparison">
+            <h3>Après remplacement</h3>
+            <dl class="effect-lines">
+              <div><dt>Force</dt><dd><span class="before">18</span> <span class="arrow">→</span> <strong class="positive">21</strong></dd></div>
+              <div><dt>Robustesse</dt><dd><span class="before">25</span> <span class="arrow">→</span> <strong class="positive">26</strong></dd></div>
+              <div><dt>PV max</dt><dd><span class="before">141</span> <span class="arrow">→</span> <strong class="positive">146</strong></dd></div>
+            </dl>
+          </div>
+          <button type="button" class="action primary">Équiper</button>
+          <p class="action-note"><strong>Épée d’entraînement</strong> revient dans la case libérée du sac.</p>
+        </section>
+
+        <section class="pane equipment" aria-labelledby="equipment-title">
+          <header class="pane-heading"><h2 id="equipment-title">Équipement</h2><span>6 / 8</span></header>
+          <div class="wear-map">
+            <img class="wear-avatar" src="../Graphics/Battlers/001-Fighter01.png" alt="">
+            <ul class="equipment-grid">
+              <li class="equip-head"><button type="button" class="slot" aria-label="Chapeau équipé, Chapeau de cuir" title="Chapeau de cuir"><img src="../Graphics/Icons/011-Head02.png" alt=""><span class="equip-label">Chapeau</span></button></li>
+              <li class="equip-neck"><button type="button" class="slot" aria-label="Collier équipé, Pendentif de cuivre" title="Pendentif de cuivre"><img src="../Graphics/Icons/017-Accessory02.png" alt=""><span class="equip-label">Collier</span></button></li>
+              <li class="equip-weapon"><button type="button" class="slot replace" aria-label="Arme équipée, Épée d’entraînement" title="Épée d’entraînement"><img src="../Graphics/Icons/004-Weapon04.png" alt=""><span class="equip-label">Arme</span></button></li>
+              <li class="equip-body"><button type="button" class="slot" aria-label="Armure équipée, Armure de recrue" title="Armure de recrue"><img src="../Graphics/Icons/014-Body02.png" alt=""><span class="equip-label">Armure</span></button></li>
+              <li class="equip-ring-left"><button type="button" class="slot" aria-label="Anneau 1 équipé, Anneau de fer" title="Anneau de fer"><img src="../Graphics/Icons/016-Accessory01.png" alt=""><span class="equip-label">Anneau 1</span></button></li>
+              <li class="equip-ring-right"><div class="slot empty"><span class="dash" aria-hidden="true">–</span><span class="equip-label">Anneau 2 · libre</span></div></li>
+              <li class="equip-legs"><button type="button" class="slot" aria-label="Jambières équipées, Jambières de recrue" title="Jambières de recrue"><span class="leggings" aria-hidden="true"></span><span class="equip-label">Jambières</span></button></li>
+              <li class="equip-feet"><div class="slot empty"><span class="dash" aria-hidden="true">–</span><span class="equip-label">Bottes · libre</span></div></li>
+            </ul>
+          </div>
+          <section class="character" aria-labelledby="character-title">
+            <h3 id="character-title">Statistiques du personnage</h3>
+            <small>141 PV max · 8 PM max</small>
+            <dl>
+              <div><dt>Robustesse</dt><dd>25</dd></div>
+              <div><dt>Volonté</dt><dd>6</dd></div>
+              <div><dt>Force</dt><dd>18</dd></div>
+              <div><dt>Intelligence</dt><dd>5</dd></div>
+              <div><dt>Précision</dt><dd>4</dd></div>
+              <div><dt>Défense</dt><dd>8</dd></div>
+              <div><dt>Concentration</dt><dd>4</dd></div>
+            </dl>
+          </section>
+        </section>
+      </div>
+    </article>
+
+    <section class="review" aria-label="États et interactions à valider">
+      <section class="pane notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">Interactions proposées</h2>
+        <p>Maquette statique. La première fiche montre un objet du sac, la seconde une pièce équipée.</p>
+        <ul>
+          <li><strong>Un clic</strong> sur un objet du sac ou une pièce portée ouvre sa fiche avec ses bonus et l’effet sur le personnage.</li>
+          <li><strong>Équiper</strong> ou <strong>double-cliquer</strong> sur l’objet du sac l’équipe. Si la place est occupée, l’objet remplacé prend la case libérée dans le sac, même si le sac est plein.</li>
+          <li><strong>Déséquiper</strong> remet la pièce dans la première case libre. Si le sac est plein, le bouton est grisé et la fiche affiche « Sac plein ».</li>
+          <li><strong>Anneaux</strong> : le premier emplacement libre est prioritaire. Si les deux sont occupés, la fiche permet de choisir lequel remplacer. Le double-clic prend l’emplacement indiqué, Anneau 1 par défaut.</li>
+        </ul>
+      </section>
+      <section class="pane equipped-example" aria-labelledby="equipped-title">
+        <h2 id="equipped-title">Fiche d’un objet équipé</h2>
+        <header class="item-header">
+          <div class="item-icon"><img src="../Graphics/Icons/004-Weapon04.png" alt=""></div>
+          <div>
+            <p class="item-type">Arme · Équipée</p>
+            <div class="item-name">Épée d’entraînement</div>
+          </div>
+        </header>
+        <div class="stats-block">
+          <dl class="stat-lines"><div><dt>Force de l’objet</dt><dd>+3</dd></div></dl>
+        </div>
+        <div class="comparison">
+          <h3>Après retrait</h3>
+          <dl class="effect-lines"><div><dt>Force</dt><dd><span class="before">18</span> <span class="arrow">→</span> <strong class="negative">15</strong></dd></div></dl>
+        </div>
+        <button type="button" class="action secondary">Déséquiper</button>
+        <p class="action-note">L’arme revient dans le sac.</p>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+.world-map-dialog {
+  display: none;
+  border: 1px solid #d5bb7855;
+  border-radius: 6px;
+  background: #142422;
+  color: #eee8d7;
+  padding: 0;
+  width: min(94vw, 1440px);
+  height: 92dvh;
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+}
+.world-map-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.world-map-dialog::backdrop { background: #0c1719c9; }
+.world-map-header, .world-map-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  padding: 11px 16px;
+}
+.world-map-header { border-bottom: 1px solid var(--line); }
+.world-map-header h2 { font-size: 1.4rem; color: var(--gold); }
+.world-map-tools, .world-map-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.world-map-tools button {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #d5bb7855;
+  border-radius: 4px;
+  background: #243931;
+}
+.world-map-tools button:hover:not(:disabled) { background: #34493e; }
+.world-map-tools kbd { color: var(--muted); font-size: .73em; margin-left: 3px; }
+.world-map-stage { position: relative; overflow: hidden; background: #172523; cursor: grab; touch-action: none; }
+.world-map-stage:active { cursor: grabbing; }
+.world-map-stage:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.world-map-stage canvas, .world-map-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.world-map-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
+.world-map-legend { gap: 14px; }
+.world-map-legend span::before {
+  content: '';
+  display: inline-block;
+  width: .56em;
+  height: .56em;
+  border-radius: 50%;
+  margin-right: 5px;
+  background: #fff;
+}
+.world-map-legend span:nth-child(2)::before { background: #78d2b5; }
+.world-map-legend span:nth-child(3)::before { border-radius: 0; background: #eed399; transform: rotate(45deg); }
+.world-map-legend span:nth-child(4)::before { border-radius: 1px; background: #ffcf70; }
+@media (max-width: 600px) {
+  .world-map-dialog { width: 96vw; height: 94dvh; }
+  .world-map-header, .world-map-footer { padding: 8px; }
+}

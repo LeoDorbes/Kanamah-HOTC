@@ -37,7 +37,7 @@ Un jeu de survie coopératif accessible depuis un navigateur. Les joueurs se ret
 | C-27 | Le bâtiment central à protéger s'appelle « Heart of the City ». |
 | C-28 | Les monstres avancent sur la carte en direction du Heart of the City. |
 | C-29 | Les joueurs doivent intercepter les monstres pour déclencher un combat. |
-| C-30 | Le système de progression et le moyen d'obtenir des compétences restent à définir et sont hors du périmètre de la V1. |
+| C-30 | Après la V1, les personnages progressent au cours de chaque partie et gagnent des points à dépenser dans l’arbre de leur classe. |
 | C-31 | Un personnage mort réapparaît à la base après 15 secondes à sa première mort, puis 30, 45, etc. Le délai vaut `15 × (morts précédentes + 1)` secondes. |
 | C-32 | Chaque tour de combat laisse 20 secondes pour préparer son action. |
 | C-33 | La résolution suit un ordre d'initiative, destiné à dépendre d'une statistique ; pour la V1, un ordre arbitraire suffit. |
@@ -77,7 +77,7 @@ Ces hypothèses ne fixent pas la conception finale. Les autres bâtiments, les P
 
 ## Limites de définition
 
-La gestion de ressources, les classes et les règles d'exploration restent ouvertes. La construction, les améliorations, la progression pendant ou entre les parties et l'acquisition de compétences sont des enrichissements ultérieurs. Aucun gain d'expérience, montée de niveau ou déblocage de compétence n'est requis pour la V1.
+La gestion de ressources et les règles d'exploration restent ouvertes. La construction et les améliorations sont des enrichissements ultérieurs. Les classes, la progression par partie et l’acquisition de compétences sont décrites dans [Classes, statistiques et progression](09-classes-statistiques-et-progression.md) pour la suite du prototype.
 
 Le [backlog des epics](08-backlog-epics.md) détaille les fonctionnalités demandées pour la suite, dont la progression du personnage, la récolte et les bâtiments de la colonie.
 

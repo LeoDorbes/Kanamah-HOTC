@@ -6,11 +6,13 @@
   "workspaces": ["apps/*", "packages/*"],
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "dev:server": "tsx watch apps/server/src/index.ts",
+    "dev:server": "tsx watch --env-file-if-exists=.env.local apps/server/src/index.ts --dev",
     "dev:web": "vite --config apps/web/vite.config.ts",
+    "dev:map": "vite apps/map-lab --host 127.0.0.1 --port 5174 --strictPort",
     "build": "tsc --noEmit && vite build --config apps/web/vite.config.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test packages/game-core/src/game.test.ts apps/server/test/integration.test.ts",
+    "test": "node --import tsx --test packages/protocol/src/terrain.test.ts apps/map-lab/catalog-storage.test.ts apps/map-lab/biome-locator.test.ts packages/game-core/src/game.test.ts apps/server/test/integration.test.ts apps/web/src/combatPlayback.test.ts",
+    "test:map": "node --import tsx --test packages/protocol/src/terrain.test.ts apps/map-lab/catalog-storage.test.ts apps/map-lab/biome-locator.test.ts",
     "test:load": "tsx scripts/loadtest.ts",
     "start": "tsx apps/server/src/index.ts"
   },

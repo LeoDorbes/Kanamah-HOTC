@@ -3,10 +3,11 @@ import type { WorldView } from '@kanamah/protocol';
 
 export const PlayerState=schema({
   id:t.string(),name:t.string(),avatar:t.string().default('fighter'),x:t.number(),y:t.number(),
-  hp:t.number(),maxHp:t.number(),mp:t.number(),context:t.string().default('world'),combatId:t.string(),
+  level:t.number(),xp:t.float64(),skillPoints:t.number(),hp:t.number(),maxHp:t.number(),mp:t.number(),maxMp:t.number(),
+  context:t.string().default('world'),combatId:t.string(),
   deaths:t.number(),respawnAt:t.number(),connected:t.boolean().default(true),ready:t.boolean(),loaded:t.boolean(),order:t.number(),
 },'PlayerState');
-export const MonsterState=schema({id:t.string(),x:t.number(),y:t.number(),hp:t.number(),maxHp:t.number()},'MonsterState');
+export const MonsterState=schema({id:t.string(),type:t.string().default('rampant'),x:t.number(),y:t.number(),level:t.number(),hp:t.number(),maxHp:t.number()},'MonsterState');
 export const FightState=schema({id:t.string(),x:t.number(),y:t.number(),count:t.number(),turn:t.number(),phase:t.string()},'FightState');
 export const SharedState=schema({
   code:t.string(),phase:t.string().default('lobby'),hostId:t.string(),heartHp:t.number(),heartMaxHp:t.number(),

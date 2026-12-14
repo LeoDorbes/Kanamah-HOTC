@@ -1,0 +1,74 @@
+.battle-figure { display: grid; place-items: center; position: relative; max-width: 100%; }
+.actor-target.battle-acting {
+  z-index: 1;
+  border-color: #e4c47f9e;
+  background: #d7bc6926;
+}
+.actor-target.battle-impacted { z-index: 2; }
+.actor-target.player { --battle-forward: 10px; }
+.actor-target.monster { --battle-forward: -10px; }
+.battler.battle-acting-sprite { animation: battle-advance var(--effect-duration) ease-in-out both; }
+.battle-stage .initiative > span.battle-initiative-current {
+  border-color: #e4c47f;
+  color: #fff1ca;
+  background: #3a452e;
+}
+.initiative > span.battle-initiative-out { opacity: .58; text-decoration: line-through; }
+
+.battle-effect {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.battle-effect-sprite {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  width: clamp(76px, 13vw, 144px);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  animation: battle-effect-pop var(--effect-duration) ease-out both;
+}
+.battle-effect-amount {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  translate: -50%;
+  white-space: nowrap;
+  color: #ffc0a5;
+  font: 700 clamp(.85rem, 1.8vw, 1.2rem) system-ui, sans-serif;
+  text-shadow: 0 1px 3px #14281c, 0 0 5px #14281c, 0 0 6px #14281c;
+  animation: battle-amount-rise var(--effect-duration) ease-out both;
+}
+.battle-effect.heal .battle-effect-amount { color: #c1ffd2; }
+.battle-effect.guard .battle-effect-amount { color: #ffebac; }
+.battle-narration { margin-bottom: 5px; font-size: .76rem; color: #f0d093; }
+.turn-clock b.battle-action-count { font: 600 .85rem system-ui, sans-serif; min-width: 0; }
+.battle-log p.current-event { color: #f8eed5; font-weight: 600; }
+.battle-log p.current-event.heal { color: #b7e5ab; }
+.battle-log p.current-event.death { color: #ffc0a5; }
+
+@keyframes battle-advance {
+  0%, 100% { transform: none; }
+  26% { transform: translateX(var(--battle-forward)) scale(1.04); }
+}
+@keyframes battle-effect-pop {
+  0% { opacity: 0; transform: scale(.8); }
+  17%, 74% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.1); }
+}
+@keyframes battle-amount-rise {
+  0% { opacity: 0; transform: translateY(3px); }
+  18%, 78% { opacity: 1; }
+  100% { opacity: .7; transform: translateY(-13px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .battler.battle-acting-sprite,
+  .battle-effect-sprite,
+  .battle-effect-amount { animation: none; }
+  .actor-target .meter i { transition: none; }
+}

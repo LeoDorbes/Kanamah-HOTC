@@ -6,7 +6,7 @@ Mis à jour le 11 décembre 2026. Les éléments marqués **confirmé** provienn
 
 Le joueur choisit un pseudonyme et peut créer un lobby privé, rejoindre un lobby par code ou demander une partie rapide. Pour le premier essai technique, créer et rejoindre un salon privé suffit ; la partie rapide fait partie du MVP complet proposé.
 
-Un lobby affiche ses participants, sa capacité, son organisateur et l'état « prêt » de chacun. La capacité visée est de **64 joueurs par partie**, choix confirmé. La partie rapide rejoint un lobby public compatible en attente, ou en crée un s'il n'en existe pas. Elle ne recherche pas de niveau de compétence au MVP.
+Un lobby affiche ses participants, leur classe, sa capacité, son organisateur et l'état « prêt » de chacun. Chaque joueur y choisit sa classe. Un changement de classe remet le joueur en attente. La capacité visée est de **64 joueurs par partie**, choix confirmé. La partie rapide rejoint un lobby public compatible en attente, ou en crée un s'il n'en existe pas. Elle ne recherche pas de niveau de compétence au MVP.
 
 Le serveur contrôle la capacité, réserve les places et refuse les entrées de nouveaux joueurs dans une partie déjà commencée. Cette règle de lobby est distincte du renfort en combat : un joueur déjà présent dans la partie peut rejoindre un allié engagé. Une reconnexion à sa place réservée reste possible.
 
@@ -77,9 +77,9 @@ La clôture anticipée par confirmations complètes reste une proposition. Elle 
 
 Le format de combat est confirmé : sélection d'actions et de cibles. Proposition de base : attaque, défense et compétences, dont un soin. Les coûts, effets de zone, consommables et délais de réutilisation restent à concevoir. La réparation du bâtiment, si elle est retenue, constitue une interaction sur la carte commune.
 
-**Confirmé :** les actions sont exécutées selon l'initiative, qui dépendra ultérieurement d'une statistique. La V1 attribue un ordre arbitraire stable à partir de l'identifiant de chaque acteur ; les monstres et les joueurs figurent dans la même liste. Cet ordre est affiché avant les choix. Un acteur vaincu avant son passage n'agit pas. Une cible devenue invalide transforme l'action en défense sans dépenser de PM.
+**Confirmé.** Les actions sont exécutées selon l’initiative. La classe du joueur ou le type du monstre donne sa valeur d’initiative, et les égalités sont départagées par identifiant. L’ordre commun est affiché avant les choix. Un acteur vaincu avant son passage n'agit pas. Une cible devenue invalide transforme l'action en défense sans dépenser de PM.
 
-Les animations illustrent les résultats serveur et doivent pouvoir être rattrapées. Un navigateur lent ne bloque ni le prochain tour de son combat ni les autres affrontements.
+Le serveur publie le bilan ordonné du tour. Le navigateur rejoue les actions avec les planches de `Graphics/Animations`, montre l’acteur et sa cible, puis affiche les effets et l’issue du tour. Un joueur mis hors combat reçoit encore le bilan du tour fatal. Rien dans cette lecture ne bloque le prochain tour ni les autres affrontements.
 
 ### Règles du chronomètre — proposées
 
@@ -90,11 +90,9 @@ Les animations illustrent les résultats serveur et doivent pouvoir être rattra
 - La déconnexion d'un participant ne met pas son combat en pause.
 - L'arrivée d'un renfort n'allonge pas implicitement la préparation.
 
-## Actions disponibles et progression hors V1
+## Actions disponibles et progression
 
-**Confirmé :** le système de progression et le moyen d'obtenir des compétences restent à définir et sont hors V1.
-
-Proposition pour tester les combats : fournir un ensemble fixe d'actions et de compétences dès le début, sans expérience, niveau, récompense de progression ni déblocage. Les actions exactes, leurs coûts et leurs effets restent à choisir. Les futurs systèmes de progression ne bloquent pas le développement de la V1.
+Chaque classe donne accès à trois actions dès le niveau 1. La liste des actions, leurs effets et les règles prévues pour les gains d’expérience et les arbres de compétences figurent dans [Classes, statistiques et progression](09-classes-statistiques-et-progression.md).
 
 ## Heart of the City, invasions et fin de partie
 
@@ -104,7 +102,7 @@ La place accueille la forge, le comptoir, la Milice et le coffre commun. Des tro
 
 Le chargement commun se termine par 90 secondes de préparation. Les défenseurs peuvent se déplacer et prendre position pendant cette période sans apparition de monstres ni combat.
 
-La défense commence ensuite. À chaque apparition, le serveur choisit un des quatre coins de la carte et une position aléatoire praticable dans cette zone. La fréquence moyenne augmente avec le temps de jeu écoulé depuis la fin de la préparation et varie proportionnellement au nombre de joueurs connectés dans la partie.
+La défense commence ensuite. À chaque apparition, le serveur choisit l’un des quatre points tirés au début de la partie. Les points se trouvent au nord, à l’est, à l’ouest et au sud du centre, chacun dans une région à trois transitions de la région centrale. La fréquence moyenne augmente avec le temps de jeu écoulé depuis la fin de la préparation et varie proportionnellement au nombre de joueurs connectés dans la partie.
 
 Le compte à rebours annonce chaque invasion. Le réglage initial laisse cinq minutes de défense avant la première invasion, puis cinq minutes entre deux invasions. Une invasion dure 90 secondes et multiplie par cinq le rythme d'apparition en cours. Les déplacements et les chronomètres des combats continuent pendant les changements de phase. Les réglages sont détaillés dans [les paramètres de la V1](05-parametres-v1.md).
 
